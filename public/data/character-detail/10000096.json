@@ -1,0 +1,4105 @@
+{
+  "id": 10000096,
+  "name": "Arlecchino",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Polearm",
+  "icon": "UI_AvatarIcon_Arlecchino",
+  "splash": "UI_Gacha_AvatarImg_Arlecchino",
+  "description": "",
+  "welcome": "I am The Knave, Arlecchino, Fourth of the Fatui Harbingers. The children of the House of the Hearth call me \"Father.\" I do hope our partnership proves to be a pleasant one, although I would imagine that should be fairly easy. After all, there's no cause for contention between us at the moment... wouldn't you agree?",
+  "welcomeVoice": "1006",
+  "specialDish": {
+    "id": 108540,
+    "name": "Steak Tartare",
+    "icon": "UI_ItemIcon_108540",
+    "rarity": 3,
+    "description": "A dish of fresh meat that is served raw. Choice meat that has been minced and seasoned goes perfectly well with raw egg yolk. It is unknown who came up with the idea. It might be a starving adventurer's desperate attempt at keeping their belly full.",
+    "effect": "Restores 32% of Max HP and an additional 1,250 HP to the selected character."
+  },
+  "baseStats": {
+    "hp": 1020.1,
+    "atk": 26.6,
+    "def": 59.5,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Invitation to a Beheading",
+      "description": "Normal Attack\\nPerforms up to 6 consecutive spear strikes.\\n\\nCharged Attack\\nConsumes a fixed amount of Stamina, dashing toward a nearby opponent and cleaving once.\\nContinuously holding this button will cause Arlecchino to consume Stamina and engage in up to 5s of high-speed movement.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.\\n\\nMasque of the Red Death\\nWhen Arlecchino has a Bond of Life equal to or greater than 30% of her Max HP, she will enter the \"Masque of the Red Death\" state, where her Normal, Charged, and Plunging Attacks will be converted to deal Pyro DMG. This cannot be overridden.\\nWhen in the \"Masque of the Red Death\" state, Arlecchino's Normal Attacks will deal extra DMG to opponents on hit that scales off her ATK multiplied by a certain ratio of her current Bond of Life percentage. This will consume 7.5% of said current Bond of Life. Her Bond of Life can be consumed this way every 0.03s. When her Bond of Life is consumed in this manner, All Is Ash's CD will decrease by 0.8s.",
+      "icon": "Skill_A_03",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 9631,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.475004,
+            0.521057,
+            0.653858,
+            0.371451,
+            0.699816,
+            0.853782,
+            0.90816,
+            25,
+            0.639324,
+            1.278377,
+            1.596762,
+            1.204,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.513667,
+            0.563468,
+            0.707079,
+            0.401686,
+            0.756778,
+            0.923276,
+            0.98208,
+            25,
+            0.691362,
+            1.382431,
+            1.726731,
+            1.302,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104344,
+              "name": "Teachings of Order",
+              "icon": "UI_ItemIcon_104344",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.55233,
+            0.60588,
+            0.7603,
+            0.43192,
+            0.81374,
+            0.99277,
+            1.056,
+            25,
+            0.7434,
+            1.486485,
+            1.8567,
+            1.4,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.607563,
+            0.666468,
+            0.83633,
+            0.475112,
+            0.895114,
+            1.092047,
+            1.1616,
+            25,
+            0.81774,
+            1.635134,
+            2.04237,
+            1.54,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.646226,
+            0.70888,
+            0.889551,
+            0.505346,
+            0.952076,
+            1.161541,
+            1.23552,
+            25,
+            0.869778,
+            1.739187,
+            2.172339,
+            1.638,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.690412,
+            0.75735,
+            0.950375,
+            0.5399,
+            1.017175,
+            1.240962,
+            1.32,
+            25,
+            0.92925,
+            1.858106,
+            2.320875,
+            1.75,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.751169,
+            0.823997,
+            1.034008,
+            0.587411,
+            1.106686,
+            1.350167,
+            1.43616,
+            25,
+            1.011024,
+            2.02162,
+            2.525112,
+            1.904,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.811925,
+            0.890644,
+            1.117641,
+            0.634922,
+            1.196198,
+            1.459372,
+            1.55232,
+            25,
+            1.092798,
+            2.185133,
+            2.729349,
+            2.058,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.872681,
+            0.95729,
+            1.201274,
+            0.682434,
+            1.285709,
+            1.568577,
+            1.66848,
+            25,
+            1.174572,
+            2.348646,
+            2.933586,
+            2.212,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.938961,
+            1.029996,
+            1.29251,
+            0.734264,
+            1.383358,
+            1.687709,
+            1.7952,
+            25,
+            1.26378,
+            2.527025,
+            3.15639,
+            2.38,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.005241,
+            1.102702,
+            1.383746,
+            0.786094,
+            1.481007,
+            1.806841,
+            1.92192,
+            25,
+            1.352988,
+            2.705403,
+            3.379194,
+            2.548,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.07152,
+            1.175407,
+            1.474982,
+            0.837925,
+            1.578656,
+            1.925974,
+            2.04864,
+            25,
+            1.442196,
+            2.883781,
+            3.601998,
+            2.716,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1378,
+            1.248113,
+            1.566218,
+            0.889755,
+            1.676304,
+            2.045106,
+            2.17536,
+            25,
+            1.531404,
+            3.062159,
+            3.824802,
+            2.884,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.204079,
+            1.320818,
+            1.657454,
+            0.941586,
+            1.773953,
+            2.164239,
+            2.30208,
+            25,
+            1.620612,
+            3.240537,
+            4.047606,
+            3.052,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Masque of the Red Death Increase|{param12:F2P}",
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}+{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Charged Attack DMG|{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "High-Speed Movement Stamina Cost|{param15:F1}/s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:F1P}/{param11:F1P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.270359,
+            1.393524,
+            1.74869,
+            0.993416,
+            1.871602,
+            2.283371,
+            2.4288,
+            25,
+            1.70982,
+            3.418915,
+            4.27041,
+            3.22,
+            0.075,
+            0.3,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104344,
+          "name": "Teachings of Order",
+          "icon": "UI_ItemIcon_104344",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "All Is Ash",
+      "description": "Summons forth Balemoon Bloodfire, dealing Pyro DMG to multiple nearby opponents and performing a dash-cleave against one of them, dealing AoE Pyro DMG.\\nOpponents hit by the aforementioned attack will have a Blood-Debt Directive applied to them.\\n\\nBlood-Debt Directive\\n·Lasts 30s. Every 5s, it will deal 1 instance of Pyro DMG to the opponent. Max 2 instances. This DMG will be considered Elemental Skill DMG.\\n·When Arlecchino uses a Charged Attack or her Elemental Burst, Balemoon Rising, she will absorb and clear nearby Blood-Debt Directives. Each Directive absorbed grants her a Bond of Life worth 65% of her Max HP.\\n·The maximum value of the Bond of Life she can be granted through Blood-Debt Directives within 35s after using her Elemental Skill is 145% of her Max HP. Using the Elemental Skill again during this duration will restart the count on duration and the limit on the value of Bond of Life she may gain from Blood-Debt Directives.\\n\\nAs she sees it, not every grain of wheat that falls upon the earth will grow into an ear, while those who obstruct her, once burned to ashes, can certainly be used to nourish flowers.",
+      "icon": "Skill_S_Arlecchino_01",
+      "cdTime": 30,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 9632,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1484,
+            1.3356,
+            0.318,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.15953,
+            1.43577,
+            0.34185,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104344,
+              "name": "Teachings of Order",
+              "icon": "UI_ItemIcon_104344",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.17066,
+            1.53594,
+            0.3657,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1855,
+            1.6695,
+            0.3975,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.19663,
+            1.76967,
+            0.42135,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.20776,
+            1.86984,
+            0.4452,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2226,
+            2.0034,
+            0.477,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.23744,
+            2.13696,
+            0.5088,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.25228,
+            2.27052,
+            0.5406,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.26712,
+            2.40408,
+            0.5724,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.28196,
+            2.53764,
+            0.6042,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2968,
+            2.6712,
+            0.636,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.31535,
+            2.83815,
+            0.67575,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3339,
+            3.0051,
+            0.7155,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Spike DMG|{param1:F1P}",
+            "Cleave DMG|{param2:F1P}",
+            "Blood-Debt Directive DMG|{param3:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.35245,
+            3.17205,
+            0.75525,
+            2,
+            30,
+            5,
+            0.65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104344,
+          "name": "Teachings of Order",
+          "icon": "UI_ItemIcon_104344",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Balemoon Rising",
+      "description": "Arlecchino's great wing of Balemoon Bloodfire beats as she absorbs and clears Blood-Debt Directives around her. She deals AoE Pyro DMG before clearing the CD of All Is Ash and healing herself. The healing is based on her Bond of Life value and ATK.\\n\\nIt is commonly believed throughout Teyvat that moon phases other than the full moon are mere metaphors of ill-omen, used only by those who practice alchemy and astrology.\\nShe saw this crimson moon in her dreams many times. Were those portents of disaster? Indeed they were, but the destined catastrophes belonged to those who enraged her.",
+      "icon": "Skill_E_Arlecchino_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 9639,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.704,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.9818,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104344,
+              "name": "Teachings of Order",
+              "icon": "UI_ItemIcon_104344",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.2596,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.63,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.9078,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.1856,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104345,
+              "name": "Guide to Order",
+              "icon": "UI_ItemIcon_104345",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.556,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.9264,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.2968,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.6672,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104346,
+              "name": "Philosophies of Order",
+              "icon": "UI_ItemIcon_104346",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113060,
+              "name": "Fading Candle",
+              "icon": "UI_ItemIcon_113060",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.0376,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.408,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.871,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            8.334,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Amount of HP Restored|{param3:F1P} Bond of Life+{param4:F1P} ATK",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            8.797,
+            0.15,
+            1.5,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104344,
+          "name": "Teachings of Order",
+          "icon": "UI_ItemIcon_104344",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104111,
+        "name": "Agnidus Agate Sliver",
+        "icon": "UI_ItemIcon_104111",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101236,
+        "name": "Rainbow Rose",
+        "icon": "UI_ItemIcon_101236",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112032,
+        "name": "Recruit's Insignia",
+        "icon": "UI_ItemIcon_112032",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104112,
+        "name": "Agnidus Agate Fragment",
+        "icon": "UI_ItemIcon_104112",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113059,
+        "name": "Fragment of a Golden Melody",
+        "icon": "UI_ItemIcon_113059",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101236,
+        "name": "Rainbow Rose",
+        "icon": "UI_ItemIcon_101236",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112032,
+        "name": "Recruit's Insignia",
+        "icon": "UI_ItemIcon_112032",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104112,
+        "name": "Agnidus Agate Fragment",
+        "icon": "UI_ItemIcon_104112",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113059,
+        "name": "Fragment of a Golden Melody",
+        "icon": "UI_ItemIcon_113059",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101236,
+        "name": "Rainbow Rose",
+        "icon": "UI_ItemIcon_101236",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112033,
+        "name": "Sergeant's Insignia",
+        "icon": "UI_ItemIcon_112033",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104113,
+        "name": "Agnidus Agate Chunk",
+        "icon": "UI_ItemIcon_104113",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113059,
+        "name": "Fragment of a Golden Melody",
+        "icon": "UI_ItemIcon_113059",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101236,
+        "name": "Rainbow Rose",
+        "icon": "UI_ItemIcon_101236",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112033,
+        "name": "Sergeant's Insignia",
+        "icon": "UI_ItemIcon_112033",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104113,
+        "name": "Agnidus Agate Chunk",
+        "icon": "UI_ItemIcon_104113",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113059,
+        "name": "Fragment of a Golden Melody",
+        "icon": "UI_ItemIcon_113059",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101236,
+        "name": "Rainbow Rose",
+        "icon": "UI_ItemIcon_101236",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112034,
+        "name": "Lieutenant's Insignia",
+        "icon": "UI_ItemIcon_112034",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104114,
+        "name": "Agnidus Agate Gemstone",
+        "icon": "UI_ItemIcon_104114",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113059,
+        "name": "Fragment of a Golden Melody",
+        "icon": "UI_ItemIcon_113059",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101236,
+        "name": "Rainbow Rose",
+        "icon": "UI_ItemIcon_101236",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112034,
+        "name": "Lieutenant's Insignia",
+        "icon": "UI_ItemIcon_112034",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104344,
+          "name": "Teachings of Order",
+          "icon": "UI_ItemIcon_104344",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104344,
+          "name": "Teachings of Order",
+          "icon": "UI_ItemIcon_104344",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104344,
+          "name": "Teachings of Order",
+          "icon": "UI_ItemIcon_104344",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104345,
+          "name": "Guide to Order",
+          "icon": "UI_ItemIcon_104345",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104346,
+          "name": "Philosophies of Order",
+          "icon": "UI_ItemIcon_104346",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113060,
+          "name": "Fading Candle",
+          "icon": "UI_ItemIcon_113060",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Agony Alone May Be Repaid",
+      "description": "Blood-Debt Directives have the following characteristics:\\n·Arlecchino will be granted a Bond of Life worth 130% of her Max HP when an opponent to which she herself applied a Directive is defeated.\\n·5s after a Directive is applied, it will be upgraded to a Blood-Debt Due. When absorbed, it will instead grant Arlecchino a Bond of Life worth 130%.\\nA Bond of Life created in the aforementioned ways cannot exceed the original limit on the value of Bonds of Life obtained through All Is Ash.",
+      "icon": "UI_Talent_S_Arlecchino_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Strength Alone Can Defend",
+      "description": "Arlecchino gains 1% All Elemental and Physical RES for every 100 ATK she has in excess of 1,000. The maximum RES increase she can gain this way for each is 20%.",
+      "icon": "UI_Talent_S_Arlecchino_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "The Balemoon Alone May Know",
+      "description": "While in combat, Arlecchino gains a 40% Pyro DMG Bonus and can only be healed through Balemoon Rising.",
+      "icon": "UI_Talent_S_Arlecchino_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "\"All Reprisals and Arrears, Mine to Bear...\"",
+      "description": "Masque of the Red Death is further enhanced, the value of the increase is 100%. Additionally, Arlecchino's interruption resistance is increased when she performs Normal or Charged Attacks while affected by the Masque of the Red Death.",
+      "icon": "UI_Talent_S_Arlecchino_01"
+    },
+    {
+      "name": "\"All Rewards and Retribution, Mine to Bestow...\"",
+      "description": "Blood-Debt Directives are now already Blood-Debt Due when first applied.\\nWhen Arlecchino absorbs such a Due, she unleashes Balemoon Bloodfire in front of her, dealing 900% of her ATK as AoE Pyro DMG and increasing her All Elemental RES and Physical RES by 20% for 15s. This effect can trigger once every 10s.\\nYou must first unlock the Passive Talent \"Agony Alone May Be Repaid.\"",
+      "icon": "UI_Talent_S_Arlecchino_02"
+    },
+    {
+      "name": "\"You Shall Become a New Member of Our Family...\"",
+      "description": "Increases the Level of Normal Attack: Invitation to a Beheading by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Arlecchino_01"
+    },
+    {
+      "name": "\"You Shall Love and Protect Each Other Henceforth...\"",
+      "description": "When Arlecchino successfully absorbs a Blood-Debt Directive, Balemoon Rising's CD will decrease by 2s and 15 Elemental Energy will be restored to her. This effect can occur once every 10s.",
+      "icon": "UI_Talent_S_Arlecchino_03"
+    },
+    {
+      "name": "\"For Alone, We Are as Good as Dead...\"",
+      "description": "Increases the Level of Balemoon Rising by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Arlecchino_02"
+    },
+    {
+      "name": "\"From This Day On, We Shall Delight in New Life Together.\"",
+      "description": "The DMG of Balemoon Rising is increased by Arlecchino's ATK multiplied by 700% of Arlecchino's current Bond of Life percentage.\\nFor 20s after Arlecchino uses All Is Ash, both her Normal Attacks and Elemental Burst gain 10% increased CRIT Rate and 70% increased CRIT DMG. This effect can be triggered up to once every 15s.",
+      "icon": "UI_Talent_S_Arlecchino_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 874.603
+        },
+        {
+          "name": "DEF",
+          "value": 51.044
+        },
+        {
+          "name": "ATK",
+          "value": 22.828
+        }
+      ],
+      "materials": [
+        {
+          "id": 104111,
+          "name": "Agnidus Agate Sliver",
+          "icon": "UI_ItemIcon_104111",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101236,
+          "name": "Rainbow Rose",
+          "icon": "UI_ItemIcon_101236",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1496.031
+        },
+        {
+          "name": "DEF",
+          "value": 87.311
+        },
+        {
+          "name": "ATK",
+          "value": 39.048
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104112,
+          "name": "Agnidus Agate Fragment",
+          "icon": "UI_ItemIcon_104112",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113059,
+          "name": "Fragment of a Golden Melody",
+          "icon": "UI_ItemIcon_113059",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101236,
+          "name": "Rainbow Rose",
+          "icon": "UI_ItemIcon_101236",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2324.602
+        },
+        {
+          "name": "DEF",
+          "value": 135.668
+        },
+        {
+          "name": "ATK",
+          "value": 60.675
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104112,
+          "name": "Agnidus Agate Fragment",
+          "icon": "UI_ItemIcon_104112",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113059,
+          "name": "Fragment of a Golden Melody",
+          "icon": "UI_ItemIcon_113059",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101236,
+          "name": "Rainbow Rose",
+          "icon": "UI_ItemIcon_101236",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2946.03
+        },
+        {
+          "name": "DEF",
+          "value": 171.936
+        },
+        {
+          "name": "ATK",
+          "value": 76.895
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104113,
+          "name": "Agnidus Agate Chunk",
+          "icon": "UI_ItemIcon_104113",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113059,
+          "name": "Fragment of a Golden Melody",
+          "icon": "UI_ItemIcon_113059",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101236,
+          "name": "Rainbow Rose",
+          "icon": "UI_ItemIcon_101236",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3567.459
+        },
+        {
+          "name": "DEF",
+          "value": 208.204
+        },
+        {
+          "name": "ATK",
+          "value": 93.115
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104113,
+          "name": "Agnidus Agate Chunk",
+          "icon": "UI_ItemIcon_104113",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113059,
+          "name": "Fragment of a Golden Melody",
+          "icon": "UI_ItemIcon_113059",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101236,
+          "name": "Rainbow Rose",
+          "icon": "UI_ItemIcon_101236",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4188.887
+        },
+        {
+          "name": "DEF",
+          "value": 244.472
+        },
+        {
+          "name": "ATK",
+          "value": 109.335
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.384
+        }
+      ],
+      "materials": [
+        {
+          "id": 104114,
+          "name": "Agnidus Agate Gemstone",
+          "icon": "UI_ItemIcon_104114",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113059,
+          "name": "Fragment of a Golden Melody",
+          "icon": "UI_ItemIcon_113059",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101236,
+          "name": "Rainbow Rose",
+          "icon": "UI_ItemIcon_101236",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

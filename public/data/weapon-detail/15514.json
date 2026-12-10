@@ -1,0 +1,263 @@
+{
+  "id": 15514,
+  "name": "Astral Vulture's Crimson Plumage",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Qoyllorsnova",
+  "description": "An ancient longbow crested with red feathers, a sacred relic of the Flower-Feather Clan that has been passed down from generation to generation.",
+  "baseAtk": {
+    "level1": 45.936,
+    "level90": 421.375
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.144,
+    "level90": 0.662
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "The Moonring Sighted",
+      "description": "For 12s after triggering a Swirl reaction, ATK increases by 24%. In addition, when 1/2 or more characters in the party are of a different Elemental Type from the equipping character, the DMG dealt by the equipping character's Charged Attacks is increased by 20%/48% and Elemental Burst DMG dealt is increased by 10%/24%.",
+      "values": [
+        0.24,
+        12,
+        0.2,
+        0.48,
+        0.1,
+        0.24,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "The Moonring Sighted",
+      "description": "For 12s after triggering a Swirl reaction, ATK increases by 30%. In addition, when 1/2 or more characters in the party are of a different Elemental Type from the equipping character, the DMG dealt by the equipping character's Charged Attacks is increased by 25%/60% and Elemental Burst DMG dealt is increased by 12.5%/30%.",
+      "values": [
+        0.3,
+        12,
+        0.25,
+        0.6,
+        0.125,
+        0.3,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "The Moonring Sighted",
+      "description": "For 12s after triggering a Swirl reaction, ATK increases by 36%. In addition, when 1/2 or more characters in the party are of a different Elemental Type from the equipping character, the DMG dealt by the equipping character's Charged Attacks is increased by 30%/72% and Elemental Burst DMG dealt is increased by 15%/36%.",
+      "values": [
+        0.36,
+        12,
+        0.3,
+        0.72,
+        0.15,
+        0.36,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "The Moonring Sighted",
+      "description": "For 12s after triggering a Swirl reaction, ATK increases by 42%. In addition, when 1/2 or more characters in the party are of a different Elemental Type from the equipping character, the DMG dealt by the equipping character's Charged Attacks is increased by 35%/84% and Elemental Burst DMG dealt is increased by 17.5%/42%.",
+      "values": [
+        0.42,
+        12,
+        0.35,
+        0.84,
+        0.175,
+        0.42,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "The Moonring Sighted",
+      "description": "For 12s after triggering a Swirl reaction, ATK increases by 48%. In addition, when 1/2 or more characters in the party are of a different Elemental Type from the equipping character, the DMG dealt by the equipping character's Charged Attacks is increased by 40%/96% and Elemental Burst DMG dealt is increased by 20%/48%.",
+      "values": [
+        0.48,
+        12,
+        0.4,
+        0.96,
+        0.2,
+        0.48,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114069,
+          "name": "Night-Wind's Mystic Consideration",
+          "icon": "UI_ItemIcon_114069",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112116,
+          "name": "Refractive Bud",
+          "icon": "UI_ItemIcon_112116",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114070,
+          "name": "Night-Wind's Mystic Premonition",
+          "icon": "UI_ItemIcon_114070",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112116,
+          "name": "Refractive Bud",
+          "icon": "UI_ItemIcon_112116",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114070,
+          "name": "Night-Wind's Mystic Premonition",
+          "icon": "UI_ItemIcon_114070",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112117,
+          "name": "Bewildering Broadleaf",
+          "icon": "UI_ItemIcon_112117",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114071,
+          "name": "Night-Wind's Mystic Augury",
+          "icon": "UI_ItemIcon_114071",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112117,
+          "name": "Bewildering Broadleaf",
+          "icon": "UI_ItemIcon_112117",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114071,
+          "name": "Night-Wind's Mystic Augury",
+          "icon": "UI_ItemIcon_114071",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112118,
+          "name": "Illusory Leafcoil",
+          "icon": "UI_ItemIcon_112118",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114072,
+          "name": "Night-Wind's Mystic Revelation",
+          "icon": "UI_ItemIcon_114072",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112118,
+          "name": "Illusory Leafcoil",
+          "icon": "UI_ItemIcon_112118",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

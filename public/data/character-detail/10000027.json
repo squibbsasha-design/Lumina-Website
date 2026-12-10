@@ -1,0 +1,4105 @@
+{
+  "id": 10000027,
+  "name": "Ningguang",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Ningguang",
+  "splash": "UI_Gacha_AvatarImg_Ningguang",
+  "description": "The Tianquan of the Liyue Qixing. Her wealth is unsurpassed in all of Teyvat.",
+  "welcome": "I am Ningguang, Tianquan of Qixing. You wish to trade? You be my personal bodyguard, and I will show you how to get ahead in Liyue.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108093,
+    "name": "Mora Meat",
+    "icon": "UI_ItemIcon_108093",
+    "rarity": 1,
+    "description": "A large hunk of minced meat packaged inside a pastry. When you split the pastry in two, minced meat spills out. The taste of meat grease is all but gone, and the baking process has brought out the sweetness of the pastry. Such pastries are usually stamped with the word \"Mora,\" all the better to represent wealth and fortune.",
+    "effect": "Revives a character and restores 100 HP."
+  },
+  "baseStats": {
+    "hp": 820.6,
+    "atk": 17.8,
+    "def": 48.1,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Sparkling Scatter",
+      "description": "Normal Attack\\nShoots gems that deal Geo DMG.\\nUpon hit, this grants Ningguang 1 Star Jade.\\n\\nCharged Attack\\nConsumes a certain amount of stamina to fire off a giant gem that deals Geo DMG.\\nIf Ningguang has any Star Jades, unleashing a Charged Attack will cause the Star Jades to be fired at the enemy as well, dealing additional DMG.\\n\\nPlunging Attack\\nGathering the might of Geo, Ningguang plunges towards the ground from mid-air, damaging all opponents in her path. Deals AoE Geo DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 2731,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.28,
+            1.7408,
+            0.496,
+            50,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.301,
+            1.87136,
+            0.5332,
+            50,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104310,
+              "name": "Teachings of Prosperity",
+              "icon": "UI_ItemIcon_104310",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.322,
+            2.00192,
+            0.5704,
+            50,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.35,
+            2.176,
+            0.62,
+            50,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.371,
+            2.30656,
+            0.6572,
+            50,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.392,
+            2.43712,
+            0.6944,
+            50,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.42,
+            2.6112,
+            0.744,
+            50,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.448,
+            2.78528,
+            0.7936,
+            50,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.476,
+            2.95936,
+            0.8432,
+            50,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.504,
+            3.13344,
+            0.8928,
+            50,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:F1P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.53312,
+            3.314483,
+            0.944384,
+            50,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5712,
+            3.551232,
+            1.01184,
+            50,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.60928,
+            3.787981,
+            1.079296,
+            50,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.64736,
+            4.02473,
+            1.146752,
+            50,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Normal Attack DMG|{param1:F1P}",
+            "Charged Attack DMG|{param2:P}",
+            "DMG per Star Jade|{param3:P}",
+            "Charged Attack Stamina Cost|{param4:F1}",
+            "Plunge DMG|{param5:F1P}",
+            "Low/High Plunge DMG|{param6:P}/{param7:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.68544,
+            4.261478,
+            1.214208,
+            50,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Jade Screen",
+      "description": "Ningguang creates a Jade Screen out of gold, obsidian, and her great opulence, dealing AoE Geo DMG.\\n\\nJade Screen\\n·Blocks opponents' projectiles.\\n·Endurance scales based on Ningguang's Max HP.\\n\\nJade Screen is considered a Geo Construct and can be used to block certain attacks, but cannot be climbed. Only one Jade Screen may exist at any one time.\\n\\nThe canvas of stars is written upon this jade screen.",
+      "icon": "Skill_S_Ningguang_01",
+      "cdTime": 12,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 2732,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.499,
+            2.304,
+            0.501,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.469,
+            2.4768,
+            0.531,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104310,
+              "name": "Teachings of Prosperity",
+              "icon": "UI_ItemIcon_104310",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.439,
+            2.6496,
+            0.561,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.4,
+            2.88,
+            0.6,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.37,
+            3.0528,
+            0.63,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.34,
+            3.2256,
+            0.66,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.301,
+            3.456,
+            0.699,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.262,
+            3.6864,
+            0.738,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.223,
+            3.9168,
+            0.777,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.184,
+            4.1472,
+            0.816,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.145,
+            4.3776,
+            0.855,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.106,
+            4.608,
+            0.894,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.067,
+            4.896,
+            0.933,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            -0.028,
+            5.184,
+            0.972,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Inherited HP|{param3:F1P}",
+            "Skill DMG|{param2:P}",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.011,
+            5.472,
+            1.011,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Starshatter",
+      "description": "Gathering a great number of gems, Ningguang scatters them all at once, sending homing projectiles at her opponents that deal massive Geo DMG.\\nIf Starshatter is cast when a Jade Screen is nearby, the Jade Screen will fire additional gem projectiles at the same time.\\n\\nStars shatter. Silence falls.",
+      "icon": "Skill_E_Ningguang_01",
+      "cdTime": 12,
+      "costElemVal": 40,
+      "costStamina": 0,
+      "proudSkillGroupId": 2739,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "DMG Per Gem|{param1:F1P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8696,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "DMG Per Gem|{param1:F1P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.93482,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104310,
+              "name": "Teachings of Prosperity",
+              "icon": "UI_ItemIcon_104310",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.00004,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.087,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.15222,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.21744,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3044,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.39136,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.47832,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.56528,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.65224,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7392,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.8479,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9566,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "DMG Per Gem|{param1:P}",
+            "CD|{param2:F1}s",
+            "Energy Cost|{param3:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0653,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104171,
+        "name": "Prithiva Topaz Sliver",
+        "icon": "UI_ItemIcon_104171",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112032,
+        "name": "Recruit's Insignia",
+        "icon": "UI_ItemIcon_112032",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112032,
+        "name": "Recruit's Insignia",
+        "icon": "UI_ItemIcon_112032",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112033,
+        "name": "Sergeant's Insignia",
+        "icon": "UI_ItemIcon_112033",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112033,
+        "name": "Sergeant's Insignia",
+        "icon": "UI_ItemIcon_112033",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112034,
+        "name": "Lieutenant's Insignia",
+        "icon": "UI_ItemIcon_112034",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104174,
+        "name": "Prithiva Topaz Gemstone",
+        "icon": "UI_ItemIcon_104174",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112034,
+        "name": "Lieutenant's Insignia",
+        "icon": "UI_ItemIcon_112034",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Backup Plan",
+      "description": "When Ningguang is in possession of Star Jades, her Charged Attack does not consume Stamina.",
+      "icon": "UI_Talent_S_Ningguang_02",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Strategic Reserve",
+      "description": "A character that passes through the Jade Screen will gain a 12% Geo DMG Bonus for 10s.",
+      "icon": "UI_Talent_S_Ningguang_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Trove of Marvelous Treasures",
+      "description": "Displays the location of nearby ore veins used in forging on the mini-map.",
+      "icon": "UI_Talent_Collect_Ore",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Piercing Fragments",
+      "description": "When a Normal Attack hits, it deals AoE DMG.",
+      "icon": "UI_Talent_S_Ningguang_01"
+    },
+    {
+      "name": "Shock Effect",
+      "description": "When Jade Screen is shattered, its CD will reset.\\nCan occur once every 6s.",
+      "icon": "UI_Talent_S_Ningguang_05"
+    },
+    {
+      "name": "Majesty Be the Array of Stars",
+      "description": "Increases the Level of Starshatter by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Ningguang_02"
+    },
+    {
+      "name": "Exquisite be the Jade, Outshining All Beneath",
+      "description": "Jade Screen increases nearby characters' Elemental RES by 10%.",
+      "icon": "UI_Talent_S_Ningguang_03"
+    },
+    {
+      "name": "Invincible Be the Jade Screen",
+      "description": "Increases the Level of Jade Screen by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Ningguang_01"
+    },
+    {
+      "name": "Grandeur Be the Seven Stars",
+      "description": "When Starshatter is used, Ningguang gains 7 Star Jades.",
+      "icon": "UI_Talent_S_Ningguang_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 613.039
+        },
+        {
+          "name": "DEF",
+          "value": 35.91
+        },
+        {
+          "name": "ATK",
+          "value": 13.304
+        }
+      ],
+      "materials": [
+        {
+          "id": 104171,
+          "name": "Prithiva Topaz Sliver",
+          "icon": "UI_ItemIcon_104171",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1048.62
+        },
+        {
+          "name": "DEF",
+          "value": 61.425
+        },
+        {
+          "name": "ATK",
+          "value": 22.757
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1629.393
+        },
+        {
+          "name": "DEF",
+          "value": 95.445
+        },
+        {
+          "name": "ATK",
+          "value": 35.36
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2064.974
+        },
+        {
+          "name": "DEF",
+          "value": 120.96
+        },
+        {
+          "name": "ATK",
+          "value": 44.813
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2500.554
+        },
+        {
+          "name": "DEF",
+          "value": 146.475
+        },
+        {
+          "name": "ATK",
+          "value": 54.266
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2936.135
+        },
+        {
+          "name": "DEF",
+          "value": 171.99
+        },
+        {
+          "name": "ATK",
+          "value": 63.718
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104174,
+          "name": "Prithiva Topaz Gemstone",
+          "icon": "UI_ItemIcon_104174",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

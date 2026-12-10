@@ -1,0 +1,263 @@
+{
+  "id": 15412,
+  "name": "Mitternachts Waltz",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Nachtblind",
+  "description": "A bow painted the color of transgression and nights of illusion.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "Physical DMG",
+    "level1": 0.113,
+    "level90": 0.517
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Evernight Duet",
+      "description": "Normal Attack hits on opponents increase Elemental Skill DMG by 20% for 5s. Elemental Skill hits on opponents increase Normal Attack DMG by 20% for 5s.",
+      "values": [
+        0.2,
+        5,
+        0.2,
+        5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Evernight Duet",
+      "description": "Normal Attack hits on opponents increase Elemental Skill DMG by 25% for 5s. Elemental Skill hits on opponents increase Normal Attack DMG by 25% for 5s.",
+      "values": [
+        0.25,
+        5,
+        0.25,
+        5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Evernight Duet",
+      "description": "Normal Attack hits on opponents increase Elemental Skill DMG by 30% for 5s. Elemental Skill hits on opponents increase Normal Attack DMG by 30% for 5s.",
+      "values": [
+        0.3,
+        5,
+        0.3,
+        5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Evernight Duet",
+      "description": "Normal Attack hits on opponents increase Elemental Skill DMG by 35% for 5s. Elemental Skill hits on opponents increase Normal Attack DMG by 35% for 5s.",
+      "values": [
+        0.35,
+        5,
+        0.35,
+        5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Evernight Duet",
+      "description": "Normal Attack hits on opponents increase Elemental Skill DMG by 40% for 5s. Elemental Skill hits on opponents increase Normal Attack DMG by 40% for 5s.",
+      "values": [
+        0.4,
+        5,
+        0.4,
+        5,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114001,
+          "name": "Tile of Decarabian's Tower",
+          "icon": "UI_ItemIcon_114001",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114004,
+          "name": "Scattered Piece of Decarabian's Dream",
+          "icon": "UI_ItemIcon_114004",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

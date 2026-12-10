@@ -1,0 +1,263 @@
+{
+  "id": 12513,
+  "name": "Fang of the Mountain King",
+  "rarity": 5,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_EmeraldSword",
+  "description": "A giant sword forged from pure turquoise. Due to its greater weight than most ordinary weapons, it was named for Kongomato the Mountain King.",
+  "baseAtk": {
+    "level1": 49.138,
+    "level90": 553.88
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.024,
+    "level90": 0.11
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Turquoise Hunt",
+      "description": "Gain 1 stack of Canopy's Favor after hitting an opponent with an Elemental Skill. This can be triggered once every 0.5s. After a nearby party member triggers a Burning or Burgeon reaction, the equipping character will gain 3 stacks. This effect can be triggered once every 2s and can be triggered even when the triggering party member is off-field. Canopy's Favor: Elemental Skill and Burst DMG is increased by 10% for 6s. Max 6 stacks. Each stack is counted independently.",
+      "values": [
+        0.5,
+        2,
+        0.1,
+        6,
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Turquoise Hunt",
+      "description": "Gain 1 stack of Canopy's Favor after hitting an opponent with an Elemental Skill. This can be triggered once every 0.5s. After a nearby party member triggers a Burning or Burgeon reaction, the equipping character will gain 3 stacks. This effect can be triggered once every 2s and can be triggered even when the triggering party member is off-field. Canopy's Favor: Elemental Skill and Burst DMG is increased by 12.5% for 6s. Max 6 stacks. Each stack is counted independently.",
+      "values": [
+        0.5,
+        2,
+        0.125,
+        6,
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Turquoise Hunt",
+      "description": "Gain 1 stack of Canopy's Favor after hitting an opponent with an Elemental Skill. This can be triggered once every 0.5s. After a nearby party member triggers a Burning or Burgeon reaction, the equipping character will gain 3 stacks. This effect can be triggered once every 2s and can be triggered even when the triggering party member is off-field. Canopy's Favor: Elemental Skill and Burst DMG is increased by 15% for 6s. Max 6 stacks. Each stack is counted independently.",
+      "values": [
+        0.5,
+        2,
+        0.15,
+        6,
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Turquoise Hunt",
+      "description": "Gain 1 stack of Canopy's Favor after hitting an opponent with an Elemental Skill. This can be triggered once every 0.5s. After a nearby party member triggers a Burning or Burgeon reaction, the equipping character will gain 3 stacks. This effect can be triggered once every 2s and can be triggered even when the triggering party member is off-field. Canopy's Favor: Elemental Skill and Burst DMG is increased by 17.5% for 6s. Max 6 stacks. Each stack is counted independently.",
+      "values": [
+        0.5,
+        2,
+        0.175,
+        6,
+        6,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Turquoise Hunt",
+      "description": "Gain 1 stack of Canopy's Favor after hitting an opponent with an Elemental Skill. This can be triggered once every 0.5s. After a nearby party member triggers a Burning or Burgeon reaction, the equipping character will gain 3 stacks. This effect can be triggered once every 2s and can be triggered even when the triggering party member is off-field. Canopy's Favor: Elemental Skill and Burst DMG is increased by 20% for 6s. Max 6 stacks. Each stack is counted independently.",
+      "values": [
+        0.5,
+        2,
+        0.2,
+        6,
+        6,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114065,
+          "name": "Delirious Decadence of the Sacred Lord",
+          "icon": "UI_ItemIcon_114065",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112110,
+          "name": "Ignited Stone",
+          "icon": "UI_ItemIcon_112110",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114066,
+          "name": "Delirious Desolation of the Sacred Lord",
+          "icon": "UI_ItemIcon_114066",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112110,
+          "name": "Ignited Stone",
+          "icon": "UI_ItemIcon_112110",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114066,
+          "name": "Delirious Desolation of the Sacred Lord",
+          "icon": "UI_ItemIcon_114066",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112111,
+          "name": "Ignited Seed of Life",
+          "icon": "UI_ItemIcon_112111",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114067,
+          "name": "Delirious Demeanor of the Sacred Lord",
+          "icon": "UI_ItemIcon_114067",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112111,
+          "name": "Ignited Seed of Life",
+          "icon": "UI_ItemIcon_112111",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114067,
+          "name": "Delirious Demeanor of the Sacred Lord",
+          "icon": "UI_ItemIcon_114067",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112112,
+          "name": "Ignited Seeing Eye",
+          "icon": "UI_ItemIcon_112112",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114068,
+          "name": "Delirious Divinity of the Sacred Lord",
+          "icon": "UI_ItemIcon_114068",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112112,
+          "name": "Ignited Seeing Eye",
+          "icon": "UI_ItemIcon_112112",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

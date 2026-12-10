@@ -1,0 +1,581 @@
+{
+  "id": 10000130,
+  "name": "Linnea",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Bow",
+  "icon": "UI_AvatarIcon_Linnea",
+  "splash": "UI_Gacha_AvatarImg_Linnea",
+  "description": "",
+  "welcome": "",
+  "welcomeVoice": 0,
+  "specialDish": {
+    "id": 108910,
+    "name": "Unnamed Special Dish",
+    "icon": "UI_ItemIcon_108845",
+    "rarity": 3,
+    "description": "",
+    "effect": ""
+  },
+  "baseStats": {
+    "hp": 770.3,
+    "atk": 11.2,
+    "def": 70.6,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_A_02",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 0,
+      "levels": [],
+      "maxMaterials": []
+    },
+    "skill": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_S_Ambor_01",
+      "cdTime": 9,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 0,
+      "levels": [],
+      "maxMaterials": []
+    },
+    "burst": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_E_Beidou_01",
+      "cdTime": 25,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 0,
+      "levels": [],
+      "maxMaterials": []
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104151,
+        "name": "Vayuda Turquoise Sliver",
+        "icon": "UI_ItemIcon_104151",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104154,
+        "name": "Vayuda Turquoise Gemstone",
+        "icon": "UI_ItemIcon_104154",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [],
+      "skill": [],
+      "burst": []
+    }
+  },
+  "passives": [
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_07",
+      "unlockPromote": 0
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_08",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_01"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_02"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_U_Linnea_01"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_03"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_U_Linnea_02"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Linnea_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 660.448
+        },
+        {
+          "name": "DEF",
+          "value": 60.534
+        },
+        {
+          "name": "ATK",
+          "value": 9.578
+        }
+      ],
+      "materials": [
+        {
+          "id": 104151,
+          "name": "Vayuda Turquoise Sliver",
+          "icon": "UI_ItemIcon_104151",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1129.713
+        },
+        {
+          "name": "DEF",
+          "value": 103.545
+        },
+        {
+          "name": "ATK",
+          "value": 16.384
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1755.4
+        },
+        {
+          "name": "DEF",
+          "value": 160.893
+        },
+        {
+          "name": "ATK",
+          "value": 25.458
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2224.666
+        },
+        {
+          "name": "DEF",
+          "value": 203.904
+        },
+        {
+          "name": "ATK",
+          "value": 32.264
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2693.931
+        },
+        {
+          "name": "DEF",
+          "value": 246.915
+        },
+        {
+          "name": "ATK",
+          "value": 39.069
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3163.197
+        },
+        {
+          "name": "DEF",
+          "value": 289.926
+        },
+        {
+          "name": "ATK",
+          "value": 45.875
+        }
+      ],
+      "materials": [
+        {
+          "id": 104154,
+          "name": "Vayuda Turquoise Gemstone",
+          "icon": "UI_ItemIcon_104154",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

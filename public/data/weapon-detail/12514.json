@@ -1,0 +1,263 @@
+{
+  "id": 12514,
+  "name": "A Thousand Blazing Suns",
+  "rarity": 5,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_RadianceSword",
+  "description": "A greatsword that dazzles like the rising sun. It has witnessed the extinguishing and rekindling of innumerable suns.",
+  "baseAtk": {
+    "level1": 49.138,
+    "level90": 553.88
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.024,
+    "level90": 0.11
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Sunset Reignites the Dawn",
+      "description": "Gain the \"Scorching Brilliance\" effect when using an Elemental Skill or Burst: CRIT DMG increased by 20% and ATK increased by 28% for 6s. This effect can trigger once every 10s.\\nWhile a \"Scorching Brilliance\" instance is active, its duration is increased by 2s after Normal or Charged attacks deal Elemental DMG. This effect can trigger once every second, and the max duration increase is 6s.\\nAdditionally, when the equipping character is in the Nightsoul's Blessing state, \"Scorching Brilliance\" effects are increased by 75%, and its duration will not count down when the equipping character is off-field.",
+      "values": [
+        0.2,
+        0.28,
+        0.75,
+        6,
+        10,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Sunset Reignites the Dawn",
+      "description": "Gain the \"Scorching Brilliance\" effect when using an Elemental Skill or Burst: CRIT DMG increased by 25% and ATK increased by 35% for 6s. This effect can trigger once every 10s.\\nWhile a \"Scorching Brilliance\" instance is active, its duration is increased by 2s after Normal or Charged attacks deal Elemental DMG. This effect can trigger once every second, and the max duration increase is 6s.\\nAdditionally, when the equipping character is in the Nightsoul's Blessing state, \"Scorching Brilliance\" effects are increased by 75%, and its duration will not count down when the equipping character is off-field.",
+      "values": [
+        0.25,
+        0.35,
+        0.75,
+        6,
+        10,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Sunset Reignites the Dawn",
+      "description": "Gain the \"Scorching Brilliance\" effect when using an Elemental Skill or Burst: CRIT DMG increased by 30% and ATK increased by 42% for 6s. This effect can trigger once every 10s.\\nWhile a \"Scorching Brilliance\" instance is active, its duration is increased by 2s after Normal or Charged attacks deal Elemental DMG. This effect can trigger once every second, and the max duration increase is 6s.\\nAdditionally, when the equipping character is in the Nightsoul's Blessing state, \"Scorching Brilliance\" effects are increased by 75%, and its duration will not count down when the equipping character is off-field.",
+      "values": [
+        0.3,
+        0.42,
+        0.75,
+        6,
+        10,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Sunset Reignites the Dawn",
+      "description": "Gain the \"Scorching Brilliance\" effect when using an Elemental Skill or Burst: CRIT DMG increased by 35% and ATK increased by 49% for 6s. This effect can trigger once every 10s.\\nWhile a \"Scorching Brilliance\" instance is active, its duration is increased by 2s after Normal or Charged attacks deal Elemental DMG. This effect can trigger once every second, and the max duration increase is 6s.\\nAdditionally, when the equipping character is in the Nightsoul's Blessing state, \"Scorching Brilliance\" effects are increased by 75%, and its duration will not count down when the equipping character is off-field.",
+      "values": [
+        0.35,
+        0.49,
+        0.75,
+        6,
+        10,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Sunset Reignites the Dawn",
+      "description": "Gain the \"Scorching Brilliance\" effect when using an Elemental Skill or Burst: CRIT DMG increased by 40% and ATK increased by 56% for 6s. This effect can trigger once every 10s.\\nWhile a \"Scorching Brilliance\" instance is active, its duration is increased by 2s after Normal or Charged attacks deal Elemental DMG. This effect can trigger once every second, and the max duration increase is 6s.\\nAdditionally, when the equipping character is in the Nightsoul's Blessing state, \"Scorching Brilliance\" effects are increased by 75%, and its duration will not count down when the equipping character is off-field.",
+      "values": [
+        0.4,
+        0.56,
+        0.75,
+        6,
+        10,
+        2,
+        1,
+        3
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114061,
+          "name": "Blazing Sacrificial Heart's Terror",
+          "icon": "UI_ItemIcon_114061",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112113,
+          "name": "Axis of the Secret Source",
+          "icon": "UI_ItemIcon_112113",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112113,
+          "name": "Axis of the Secret Source",
+          "icon": "UI_ItemIcon_112113",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112114,
+          "name": "Sheath of the Secret Source",
+          "icon": "UI_ItemIcon_112114",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112114,
+          "name": "Sheath of the Secret Source",
+          "icon": "UI_ItemIcon_112114",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112115,
+          "name": "Heart of the Secret Source",
+          "icon": "UI_ItemIcon_112115",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114064,
+          "name": "Blazing Sacrificial Heart's Splendor",
+          "icon": "UI_ItemIcon_114064",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112115,
+          "name": "Heart of the Secret Source",
+          "icon": "UI_ItemIcon_112115",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

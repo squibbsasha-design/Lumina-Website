@@ -1,0 +1,263 @@
+{
+  "id": 11304,
+  "name": "Dark Iron Sword",
+  "rarity": 3,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Darker",
+  "description": "A perfectly ordinary iron sword, just slightly darker than most.",
+  "baseAtk": {
+    "level1": 38.741,
+    "level90": 284.594
+  },
+  "subStat": {
+    "name": "Elemental Mastery",
+    "level1": 30.6,
+    "level90": 140.576
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Overloaded",
+      "description": "Upon causing an Overloaded, Superconduct, Electro-Charged, Quicken, Aggravate, Hyperbloom, or Electro-infused Swirl reaction, ATK is increased by 20% for 12s.",
+      "values": [
+        0.2,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Overloaded",
+      "description": "Upon causing an Overloaded, Superconduct, Electro-Charged, Quicken, Aggravate, Hyperbloom, or Electro-infused Swirl reaction, ATK is increased by 25% for 12s.",
+      "values": [
+        0.25,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Overloaded",
+      "description": "Upon causing an Overloaded, Superconduct, Electro-Charged, Quicken, Aggravate, Hyperbloom, or Electro-infused Swirl reaction, ATK is increased by 30% for 12s.",
+      "values": [
+        0.3,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Overloaded",
+      "description": "Upon causing an Overloaded, Superconduct, Electro-Charged, Quicken, Aggravate, Hyperbloom, or Electro-infused Swirl reaction, ATK is increased by 35% for 12s.",
+      "values": [
+        0.35,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Overloaded",
+      "description": "Upon causing an Overloaded, Superconduct, Electro-Charged, Quicken, Aggravate, Hyperbloom, or Electro-infused Swirl reaction, ATK is increased by 40% for 12s.",
+      "values": [
+        0.4,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114013,
+          "name": "Luminous Sands from Guyun",
+          "icon": "UI_ItemIcon_114013",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 8
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 8
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114016,
+          "name": "Divine Body from Guyun",
+          "icon": "UI_ItemIcon_114016",
+          "rarity": 5,
+          "count": 3
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

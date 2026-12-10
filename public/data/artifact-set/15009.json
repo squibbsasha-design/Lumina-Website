@@ -1,0 +1,20 @@
+{
+  "id": 15009,
+  "name": "Prayers for Illumination",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15009_3",
+  "pieces": [
+    {
+      "type": "Circlet",
+      "name": "Tiara of Flame",
+      "icon": "UI_RelicIcon_15009_3",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 1,
+      "description": "Affected by Pyro for 40% less time."
+    }
+  ]
+}

@@ -1,0 +1,1618 @@
+{
+  "id": 10000005,
+  "name": "Aether",
+  "rarity": 5,
+  "element": "",
+  "weaponType": "Sword",
+  "icon": "UI_AvatarIcon_PlayerBoy",
+  "splash": "UI_Gacha_AvatarImg_PlayerBoy",
+  "description": "A traveler from another world who had their only kin taken away, forcing them to embark on a journey to find The Seven.",
+  "welcome": "",
+  "welcomeVoice": 0,
+  "specialDish": null,
+  "baseStats": {
+    "hp": 911.8,
+    "atk": 17.8,
+    "def": 57.2,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Past Memories",
+      "description": "Normal Attack\\nPerforms up to 5 rapid strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to unleash 2 rapid sword strikes.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_01",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 730,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.44462,
+            0.4343,
+            0.52976,
+            0.58308,
+            0.70778,
+            0.559,
+            0.60716,
+            20,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.48081,
+            0.46965,
+            0.57288,
+            0.63054,
+            0.76539,
+            0.6045,
+            0.65658,
+            20,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.517,
+            0.505,
+            0.616,
+            0.678,
+            0.823,
+            0.65,
+            0.706,
+            20,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104305,
+              "name": "Guide to Resistance",
+              "icon": "UI_ItemIcon_104305",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5687,
+            0.5555,
+            0.6776,
+            0.7458,
+            0.9053,
+            0.715,
+            0.7766,
+            20,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.60489,
+            0.59085,
+            0.72072,
+            0.79326,
+            0.96291,
+            0.7605,
+            0.82602,
+            20,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.64625,
+            0.63125,
+            0.77,
+            0.8475,
+            1.02875,
+            0.8125,
+            0.8825,
+            20,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104305,
+              "name": "Guide to Resistance",
+              "icon": "UI_ItemIcon_104305",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.70312,
+            0.6868,
+            0.83776,
+            0.92208,
+            1.11928,
+            0.884,
+            0.96016,
+            20,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.75999,
+            0.74235,
+            0.90552,
+            0.99666,
+            1.20981,
+            0.9555,
+            1.03782,
+            20,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.81686,
+            0.7979,
+            0.97328,
+            1.07124,
+            1.30034,
+            1.027,
+            1.11548,
+            20,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104306,
+              "name": "Philosophies of Resistance",
+              "icon": "UI_ItemIcon_104306",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8789,
+            0.8585,
+            1.0472,
+            1.1526,
+            1.3991,
+            1.105,
+            1.2002,
+            20,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.94094,
+            0.9191,
+            1.12112,
+            1.23396,
+            1.49786,
+            1.183,
+            1.28492,
+            20,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.00298,
+            0.9797,
+            1.19504,
+            1.31532,
+            1.59662,
+            1.261,
+            1.36964,
+            20,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.06502,
+            1.0403,
+            1.26896,
+            1.39668,
+            1.69538,
+            1.339,
+            1.45436,
+            20,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.12706,
+            1.1009,
+            1.34288,
+            1.47804,
+            1.79414,
+            1.417,
+            1.53908,
+            20,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1891,
+            1.1615,
+            1.4168,
+            1.5594,
+            1.8929,
+            1.495,
+            1.6238,
+            20,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104305,
+          "name": "Guide to Resistance",
+          "icon": "UI_ItemIcon_104305",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104305,
+          "name": "Guide to Resistance",
+          "icon": "UI_ItemIcon_104305",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104306,
+          "name": "Philosophies of Resistance",
+          "icon": "UI_ItemIcon_104306",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": null,
+    "burst": null
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104101,
+        "name": "Brilliant Diamond Sliver",
+        "icon": "UI_ItemIcon_104101",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104102,
+        "name": "Brilliant Diamond Fragment",
+        "icon": "UI_ItemIcon_104102",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104102,
+        "name": "Brilliant Diamond Fragment",
+        "icon": "UI_ItemIcon_104102",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104103,
+        "name": "Brilliant Diamond Chunk",
+        "icon": "UI_ItemIcon_104103",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104103,
+        "name": "Brilliant Diamond Chunk",
+        "icon": "UI_ItemIcon_104103",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104104,
+        "name": "Brilliant Diamond Gemstone",
+        "icon": "UI_ItemIcon_104104",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104305,
+          "name": "Guide to Resistance",
+          "icon": "UI_ItemIcon_104305",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104305,
+          "name": "Guide to Resistance",
+          "icon": "UI_ItemIcon_104305",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104306,
+          "name": "Philosophies of Resistance",
+          "icon": "UI_ItemIcon_104306",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [],
+      "burst": []
+    }
+  },
+  "passives": [],
+  "constellations": [],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 681.155
+        },
+        {
+          "name": "DEF",
+          "value": 42.75
+        },
+        {
+          "name": "ATK",
+          "value": 13.304
+        }
+      ],
+      "materials": [
+        {
+          "id": 104101,
+          "name": "Brilliant Diamond Sliver",
+          "icon": "UI_ItemIcon_104101",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1165.133
+        },
+        {
+          "name": "DEF",
+          "value": 73.125
+        },
+        {
+          "name": "ATK",
+          "value": 22.757
+        },
+        {
+          "name": "ATK",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104102,
+          "name": "Brilliant Diamond Fragment",
+          "icon": "UI_ItemIcon_104102",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1810.437
+        },
+        {
+          "name": "DEF",
+          "value": 113.625
+        },
+        {
+          "name": "ATK",
+          "value": 35.36
+        },
+        {
+          "name": "ATK",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104102,
+          "name": "Brilliant Diamond Fragment",
+          "icon": "UI_ItemIcon_104102",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2294.415
+        },
+        {
+          "name": "DEF",
+          "value": 144
+        },
+        {
+          "name": "ATK",
+          "value": 44.813
+        },
+        {
+          "name": "ATK",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104103,
+          "name": "Brilliant Diamond Chunk",
+          "icon": "UI_ItemIcon_104103",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2778.394
+        },
+        {
+          "name": "DEF",
+          "value": 174.375
+        },
+        {
+          "name": "ATK",
+          "value": 54.266
+        },
+        {
+          "name": "ATK",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104103,
+          "name": "Brilliant Diamond Chunk",
+          "icon": "UI_ItemIcon_104103",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3262.372
+        },
+        {
+          "name": "DEF",
+          "value": 204.75
+        },
+        {
+          "name": "ATK",
+          "value": 63.718
+        },
+        {
+          "name": "ATK",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104104,
+          "name": "Brilliant Diamond Gemstone",
+          "icon": "UI_ItemIcon_104104",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

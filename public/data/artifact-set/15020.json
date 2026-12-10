@@ -1,0 +1,48 @@
+{
+  "id": 15020,
+  "name": "Emblem of Severed Fate",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15020_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Scarlet Vessel",
+      "icon": "UI_RelicIcon_15020_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Sundered Feather",
+      "icon": "UI_RelicIcon_15020_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Ornate Kabuto",
+      "icon": "UI_RelicIcon_15020_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Magnificent Tsuba",
+      "icon": "UI_RelicIcon_15020_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Storm Cage",
+      "icon": "UI_RelicIcon_15020_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Energy Recharge +20%"
+    },
+    {
+      "pieces": 4,
+      "description": "Increases Elemental Burst DMG by 25% of Energy Recharge. A maximum of 75% bonus DMG can be obtained in this way."
+    }
+  ]
+}

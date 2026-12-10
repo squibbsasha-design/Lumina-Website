@@ -1,0 +1,263 @@
+{
+  "id": 12402,
+  "name": "The Bell",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Troupe",
+  "description": "A heavy greatsword. A clock is embedded within it, though its internal mechanisms have long been damaged.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.09,
+    "level90": 0.413
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Rebellious Guardian",
+      "description": "Taking DMG generates a shield which absorbs DMG up to 20% of Max HP. This shield lasts for 10s or until broken, and can only be triggered once every 45s. While protected by a shield, the character gains 12% increased DMG.",
+      "values": [
+        0.2,
+        45,
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Rebellious Guardian",
+      "description": "Taking DMG generates a shield which absorbs DMG up to 23% of Max HP. This shield lasts for 10s or until broken, and can only be triggered once every 45s. While protected by a shield, the character gains 15% increased DMG.",
+      "values": [
+        0.23,
+        45,
+        0.15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Rebellious Guardian",
+      "description": "Taking DMG generates a shield which absorbs DMG up to 26% of Max HP. This shield lasts for 10s or until broken, and can only be triggered once every 45s. While protected by a shield, the character gains 18% increased DMG.",
+      "values": [
+        0.26,
+        45,
+        0.18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Rebellious Guardian",
+      "description": "Taking DMG generates a shield which absorbs DMG up to 29% of Max HP. This shield lasts for 10s or until broken, and can only be triggered once every 45s. While protected by a shield, the character gains 21% increased DMG.",
+      "values": [
+        0.29,
+        45,
+        0.21,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Rebellious Guardian",
+      "description": "Taking DMG generates a shield which absorbs DMG up to 32% of Max HP. This shield lasts for 10s or until broken, and can only be triggered once every 45s. While protected by a shield, the character gains 24% increased DMG.",
+      "values": [
+        0.32,
+        45,
+        0.24,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114001,
+          "name": "Tile of Decarabian's Tower",
+          "icon": "UI_ItemIcon_114001",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114004,
+          "name": "Scattered Piece of Decarabian's Dream",
+          "icon": "UI_ItemIcon_114004",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

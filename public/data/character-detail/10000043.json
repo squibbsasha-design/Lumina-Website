@@ -1,0 +1,4105 @@
+{
+  "id": 10000043,
+  "name": "Sucrose",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Sucrose",
+  "splash": "UI_Gacha_AvatarImg_Sucrose",
+  "description": "An alchemist filled with curiosity about all things. She researches bio-alchemy.",
+  "welcome": "I'm Sucrose, a researcher of alchemy. I heard you've been to a lot of places, so I was wondering if you... Ah, what am I saying! It's only our first time meeting, I shouldn't trouble you. But... if you're willing, I'd love to hear any stories you have about your adventures. I'd... really like that.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108066,
+    "name": "Crab, Ham & Veggie Bake",
+    "icon": "UI_ItemIcon_Recipe_2006",
+    "rarity": 3,
+    "description": "A luxurious bake. Cracks through the golden outer skin reveal a medley of rosy ham and bright vegetables. How tantalizing!",
+    "effect": "Revives a character and restores 1,200 HP."
+  },
+  "baseStats": {
+    "hp": 775,
+    "atk": 14.2,
+    "def": 58.9,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Wind Spirit Creation",
+      "description": "Normal Attack\\nPerforms up to 4 attacks using Wind Spirits, dealing Anemo DMG.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina and deals AoE Anemo DMG after a short casting time.\\n\\nPlunging Attack\\nCalling upon the power of her Wind Spirits, Sucrose plunges towards the ground from mid-air, damaging all opponents in her path. Deals AoE Anemo DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 4331,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.33464,
+            0.30616,
+            0.38448,
+            0.479176,
+            1.2016,
+            50,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.359738,
+            0.329122,
+            0.413316,
+            0.515114,
+            1.29172,
+            50,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112038,
+              "name": "Whopperflower Nectar",
+              "icon": "UI_ItemIcon_112038",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.384836,
+            0.352084,
+            0.442152,
+            0.551052,
+            1.38184,
+            50,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4183,
+            0.3827,
+            0.4806,
+            0.59897,
+            1.502,
+            50,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.443398,
+            0.405662,
+            0.509436,
+            0.634908,
+            1.59212,
+            50,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.468496,
+            0.428624,
+            0.538272,
+            0.670846,
+            1.68224,
+            50,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.50196,
+            0.45924,
+            0.57672,
+            0.718764,
+            1.8024,
+            50,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.535424,
+            0.489856,
+            0.615168,
+            0.766682,
+            1.92256,
+            50,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.568888,
+            0.520472,
+            0.653616,
+            0.814599,
+            2.04272,
+            50,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.602352,
+            0.551088,
+            0.692064,
+            0.862517,
+            2.16288,
+            50,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.635816,
+            0.581704,
+            0.730512,
+            0.910434,
+            2.28304,
+            50,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.66928,
+            0.61232,
+            0.76896,
+            0.958352,
+            2.4032,
+            50,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.71111,
+            0.65059,
+            0.81702,
+            1.018249,
+            2.5534,
+            50,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.75294,
+            0.68886,
+            0.86508,
+            1.078146,
+            2.7036,
+            50,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "Charged Attack DMG|{param5:P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.79477,
+            0.72713,
+            0.91314,
+            1.138043,
+            2.8538,
+            50,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Astable Anemohypostasis Creation - 6308",
+      "description": "Creates a small Wind Spirit that pulls opponents and objects towards its location, launches opponents within its AoE, and deals Anemo DMG.\\n\\nThis is a little embarrassing, but though the elemental lifeforms birthed through this procedure dissipate very rapidly, they are incredibly useful when adventuring. Even failed experiments can have practical applications.",
+      "icon": "Skill_S_Sucrose_01",
+      "cdTime": 15,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 4332,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.112,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.2704,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112038,
+              "name": "Whopperflower Nectar",
+              "icon": "UI_ItemIcon_112038",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.4288,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.64,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.7984,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.9568,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.168,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.3792,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.5904,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.8016,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.0128,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.224,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.488,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.752,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.016,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Forbidden Creation - Isomer 75 / Type II",
+      "description": "Sucrose hurls an unstable concoction that creates a Large Wind Spirit.\\nWhile it persists, the Large Wind Spirit will continuously pull in surrounding opponents and objects, launch nearby opponents, and deal Anemo DMG.\\n\\nElemental Absorption\\nIf the Wind Spirit comes into contact with Hydro/Pyro/Cryo/Electro energy, it will deal additional elemental DMG of that type.\\nElemental Absorption may only occur once per use.\\n\\nSucrose used to give names to her volatile Anemo Hypostases, but their line of heirs quickly grew to surpass Baron Bunny the 893rd.",
+      "icon": "Skill_E_Sucrose_01",
+      "cdTime": 20,
+      "costElemVal": 80,
+      "costStamina": 0,
+      "proudSkillGroupId": 4339,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.48,
+            0.44,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.591,
+            0.473,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112038,
+              "name": "Whopperflower Nectar",
+              "icon": "UI_ItemIcon_112038",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.702,
+            0.506,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.85,
+            0.55,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.961,
+            0.583,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.072,
+            0.616,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.22,
+            0.66,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.368,
+            0.704,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.516,
+            0.748,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.664,
+            0.792,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.812,
+            0.836,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.96,
+            0.88,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.145,
+            0.935,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:F1P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.33,
+            0.99,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "DoT|{param1:P}",
+            "Additional Elemental DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.515,
+            1.045,
+            6,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104151,
+        "name": "Vayuda Turquoise Sliver",
+        "icon": "UI_ItemIcon_104151",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112038,
+        "name": "Whopperflower Nectar",
+        "icon": "UI_ItemIcon_112038",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112038,
+        "name": "Whopperflower Nectar",
+        "icon": "UI_ItemIcon_112038",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112039,
+        "name": "Shimmering Nectar",
+        "icon": "UI_ItemIcon_112039",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112039,
+        "name": "Shimmering Nectar",
+        "icon": "UI_ItemIcon_112039",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112040,
+        "name": "Energy Nectar",
+        "icon": "UI_ItemIcon_112040",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104154,
+        "name": "Vayuda Turquoise Gemstone",
+        "icon": "UI_ItemIcon_104154",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100024,
+        "name": "Windwheel Aster",
+        "icon": "UI_ItemIcon_100024",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112040,
+        "name": "Energy Nectar",
+        "icon": "UI_ItemIcon_112040",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Catalyst Conversion",
+      "description": "When Sucrose triggers a Swirl reaction, all characters in the party with the matching element (excluding Sucrose) have their Elemental Mastery increased by 50 for 8s.",
+      "icon": "UI_Talent_S_Sucrose_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Mollis Favonius",
+      "description": "When Astable Anemohypostasis Creation - 6308 or Forbidden Creation - Isomer 75 / Type II hits an opponent, increases all party members' (excluding Sucrose) Elemental Mastery by an amount equal to 20% of Sucrose's Elemental Mastery for 8s.",
+      "icon": "UI_Talent_S_Sucrose_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Astable Invention",
+      "description": "When Sucrose crafts Character and Weapon Enhancement Materials, she has a 10% chance to obtain double the product.",
+      "icon": "UI_Talent_Combine_Material",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Clustered Vacuum Field",
+      "description": "Astable Anemohypostasis Creation - 6308 gains 1 additional charge.",
+      "icon": "UI_Talent_S_Sucrose_01"
+    },
+    {
+      "name": "Beth: Unbound Form",
+      "description": "The duration of Forbidden Creation - Isomer 75 / Type II is increased by 2s.",
+      "icon": "UI_Talent_S_Sucrose_02"
+    },
+    {
+      "name": "Flawless Alchemistress",
+      "description": "Increases the Level of Astable Anemohypostasis Creation - 6308 by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Sucrose_01"
+    },
+    {
+      "name": "Alchemania",
+      "description": "Sucrose will reduce the CD of Astable Anemohypostasis Creation - 6308 by 1-7s for every 7 Normal or Charged Attack hits she scores against opponents.\\nOne hit may be counted every 0.1s.",
+      "icon": "UI_Talent_S_Sucrose_03"
+    },
+    {
+      "name": "Caution: Standard Flask",
+      "description": "Increases the Level of Forbidden Creation - Isomer 75 / Type II by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Sucrose_02"
+    },
+    {
+      "name": "Chaotic Entropy",
+      "description": "If Forbidden Creation - Isomer 75 / Type II triggers an Elemental Absorption, all party members gain a 20% Elemental DMG Bonus for the corresponding absorbed element during its duration.",
+      "icon": "UI_Talent_S_Sucrose_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 578.981
+        },
+        {
+          "name": "DEF",
+          "value": 44.033
+        },
+        {
+          "name": "ATK",
+          "value": 10.643
+        }
+      ],
+      "materials": [
+        {
+          "id": 104151,
+          "name": "Vayuda Turquoise Sliver",
+          "icon": "UI_ItemIcon_104151",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 990.363
+        },
+        {
+          "name": "DEF",
+          "value": 75.319
+        },
+        {
+          "name": "ATK",
+          "value": 18.205
+        },
+        {
+          "name": "Anemo DMG",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1538.872
+        },
+        {
+          "name": "DEF",
+          "value": 117.034
+        },
+        {
+          "name": "ATK",
+          "value": 28.288
+        },
+        {
+          "name": "Anemo DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1950.253
+        },
+        {
+          "name": "DEF",
+          "value": 148.32
+        },
+        {
+          "name": "ATK",
+          "value": 35.85
+        },
+        {
+          "name": "Anemo DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2361.635
+        },
+        {
+          "name": "DEF",
+          "value": 179.606
+        },
+        {
+          "name": "ATK",
+          "value": 43.412
+        },
+        {
+          "name": "Anemo DMG",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2773.016
+        },
+        {
+          "name": "DEF",
+          "value": 210.893
+        },
+        {
+          "name": "ATK",
+          "value": 50.975
+        },
+        {
+          "name": "Anemo DMG",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104154,
+          "name": "Vayuda Turquoise Gemstone",
+          "icon": "UI_ItemIcon_104154",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100024,
+          "name": "Windwheel Aster",
+          "icon": "UI_ItemIcon_100024",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

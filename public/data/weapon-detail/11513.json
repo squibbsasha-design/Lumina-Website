@@ -1,0 +1,263 @@
+{
+  "id": 11513,
+  "name": "Splendor of Tranquil Waters",
+  "rarity": 5,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Regalis",
+  "description": "A scepter around which swirls pure water. In days long past, it once symbolized the highest authority over the seas.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.192,
+    "level90": 0.882
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Dawn and Dusk by the Lake",
+      "description": "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by 8% for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by 14% for 6s. Max 2 stacks. This effect can be triggered once every 0.2s. The aforementioned effects can be triggered even if the wielder is off-field.",
+      "values": [
+        0.08,
+        6,
+        0.2,
+        0.14,
+        6,
+        0.2,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Dawn and Dusk by the Lake",
+      "description": "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by 10% for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by 17.5% for 6s. Max 2 stacks. This effect can be triggered once every 0.2s. The aforementioned effects can be triggered even if the wielder is off-field.",
+      "values": [
+        0.1,
+        6,
+        0.2,
+        0.175,
+        6,
+        0.2,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Dawn and Dusk by the Lake",
+      "description": "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by 12% for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by 21% for 6s. Max 2 stacks. This effect can be triggered once every 0.2s. The aforementioned effects can be triggered even if the wielder is off-field.",
+      "values": [
+        0.12,
+        6,
+        0.2,
+        0.21,
+        6,
+        0.2,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Dawn and Dusk by the Lake",
+      "description": "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by 14% for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by 24.5% for 6s. Max 2 stacks. This effect can be triggered once every 0.2s. The aforementioned effects can be triggered even if the wielder is off-field.",
+      "values": [
+        0.14,
+        6,
+        0.2,
+        0.245,
+        6,
+        0.2,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Dawn and Dusk by the Lake",
+      "description": "When the equipping character's current HP increases or decreases, Elemental Skill DMG dealt will be increased by 16% for 6s. Max 3 stacks. This effect can be triggered once every 0.2s. When other party members' current HP increases or decreases, the equipping character's Max HP will be increased by 28% for 6s. Max 2 stacks. This effect can be triggered once every 0.2s. The aforementioned effects can be triggered even if the wielder is off-field.",
+      "values": [
+        0.16,
+        6,
+        0.2,
+        0.28,
+        6,
+        0.2,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114053,
+          "name": "Dross of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114053",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114056,
+          "name": "Essence of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114056",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

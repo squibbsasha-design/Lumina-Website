@@ -1,0 +1,48 @@
+{
+  "id": 15031,
+  "name": "Marechaussee Hunter",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15031_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Forgotten Vessel",
+      "icon": "UI_RelicIcon_15031_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Masterpiece's Overture",
+      "icon": "UI_RelicIcon_15031_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Veteran's Visage",
+      "icon": "UI_RelicIcon_15031_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Hunter's Brooch",
+      "icon": "UI_RelicIcon_15031_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Moment of Judgment",
+      "icon": "UI_RelicIcon_15031_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Normal and Charged Attack DMG +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "When current HP increases or decreases, CRIT Rate will be increased by 12% for 5s. Max 3 stacks."
+    }
+  ]
+}

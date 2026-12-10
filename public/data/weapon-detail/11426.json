@@ -1,0 +1,263 @@
+{
+  "id": 11426,
+  "name": "Fleuve Cendre Ferryman",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Machination",
+  "description": "A handy length of abandoned copper pipe that was once used as a weapon. It was famous — or infamous, depending — in some circles.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.1,
+    "level90": 0.459
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Ironbone",
+      "description": "Increases Elemental Skill CRIT Rate by 8%. Additionally, increases Energy Recharge by 16% for 5s after using an Elemental Skill.",
+      "values": [
+        0.08,
+        0.16,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Ironbone",
+      "description": "Increases Elemental Skill CRIT Rate by 10%. Additionally, increases Energy Recharge by 20% for 5s after using an Elemental Skill.",
+      "values": [
+        0.1,
+        0.2,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Ironbone",
+      "description": "Increases Elemental Skill CRIT Rate by 12%. Additionally, increases Energy Recharge by 24% for 5s after using an Elemental Skill.",
+      "values": [
+        0.12,
+        0.24,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Ironbone",
+      "description": "Increases Elemental Skill CRIT Rate by 14%. Additionally, increases Energy Recharge by 28% for 5s after using an Elemental Skill.",
+      "values": [
+        0.14,
+        0.28,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Ironbone",
+      "description": "Increases Elemental Skill CRIT Rate by 16%. Additionally, increases Energy Recharge by 32% for 5s after using an Elemental Skill.",
+      "values": [
+        0.16,
+        0.32,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114049,
+          "name": "Fragment of an Ancient Chord",
+          "icon": "UI_ItemIcon_114049",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114052,
+          "name": "Echo of an Ancient Chord",
+          "icon": "UI_ItemIcon_114052",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

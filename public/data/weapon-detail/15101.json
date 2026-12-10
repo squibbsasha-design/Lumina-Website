@@ -1,0 +1,133 @@
+{
+  "id": 15101,
+  "name": "Hunter's Bow",
+  "rarity": 1,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Hunters",
+  "description": "A hunter's music consists of but two sounds: the twang of the bowstring and the whoosh of soaring arrows.",
+  "baseAtk": {
+    "level1": 23.245,
+    "level90": 170.758
+  },
+  "subStat": {
+    "name": "FIGHT_PROP_NONE",
+    "level1": 0,
+    "level90": 0
+  },
+  "refinement": [],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114005,
+          "name": "Boreal Wolf's Milk Tooth",
+          "icon": "UI_ItemIcon_114005",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 1
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 1
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

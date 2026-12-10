@@ -1,0 +1,4105 @@
+{
+  "id": 10000069,
+  "name": "Tighnari",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Bow",
+  "icon": "UI_AvatarIcon_Tighnari",
+  "splash": "UI_Gacha_AvatarImg_Tighnari",
+  "description": "A young researcher well-versed in botany who currently serves as a Forest Watcher in Avidya Forest. He is a straight shooter with a warm heart — and a dab hand at guiding even the dullest of pupils.",
+  "welcome": "Hi there. I'm Tighnari, Forest Watcher of the Avidya Forest. My duty is to preserve both the rainforest's ecosystem and the safety of its visitors. If this is your first time here, I suggest you first peruse the Avidya Forest Survival Guide, paying particular attention to the chapter \"Distinguishing Between Edible and Poisonous Mushrooms.\"",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108404,
+    "name": "Mushroom Hodgepodge",
+    "icon": "UI_ItemIcon_108404",
+    "rarity": 2,
+    "description": "An Aranara-style dish that Paimon has drained her brain juice dry to improve. But in fact, it only requires a few common mushrooms from Sumeru, along with some extra seasonings. Paimon selected three types of mushrooms, and they were prepared and then cooked in a simple way, but the texture and flavor aren't bad at all.",
+    "effect": "Increases all party members' DEF by 107 for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 844.6,
+    "atk": 20.9,
+    "def": 49.1,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Khanda Barrier-Buster",
+      "description": "Normal Attack\\nPerforms up to 4 consecutive shots with a bow.\\n\\nCharged Attack\\nPerforms a more precise Aimed Shot with increased DMG.\\nWhile aiming, the power of Dendro will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:\\n·Charge Level 1: Fires off an arrow carrying the power of flora that deals Dendro DMG.\\n·Charge Level 2: Fires off a Wreath Arrow that deals Dendro DMG. Upon hit, the Wreath Arrow will create 4 Clusterbloom Arrows that will track nearby opponents automatically and deal Dendro DMG.\\n\\nPlunging Attack\\nFires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+      "icon": "Skill_A_02",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 6931,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.44634,
+            0.41968,
+            0.26445,
+            0.68628,
+            0.4386,
+            1.24,
+            0.872,
+            0.386,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.48267,
+            0.45384,
+            0.285975,
+            0.74214,
+            0.4743,
+            1.333,
+            0.9374,
+            0.41495,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104329,
+              "name": "Teachings of Admonition",
+              "icon": "UI_ItemIcon_104329",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112059,
+              "name": "Fungal Spores",
+              "icon": "UI_ItemIcon_112059",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.519,
+            0.488,
+            0.3075,
+            0.798,
+            0.51,
+            1.426,
+            1.0028,
+            0.4439,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5709,
+            0.5368,
+            0.33825,
+            0.8778,
+            0.561,
+            1.55,
+            1.09,
+            0.4825,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.60723,
+            0.57096,
+            0.359775,
+            0.93366,
+            0.5967,
+            1.643,
+            1.1554,
+            0.51145,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.64875,
+            0.61,
+            0.384375,
+            0.9975,
+            0.6375,
+            1.736,
+            1.2208,
+            0.5404,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.70584,
+            0.66368,
+            0.4182,
+            1.08528,
+            0.6936,
+            1.86,
+            1.308,
+            0.579,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.76293,
+            0.71736,
+            0.452025,
+            1.17306,
+            0.7497,
+            1.984,
+            1.3952,
+            0.6176,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.82002,
+            0.77104,
+            0.48585,
+            1.26084,
+            0.8058,
+            2.108,
+            1.4824,
+            0.6562,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8823,
+            0.8296,
+            0.52275,
+            1.3566,
+            0.867,
+            2.232,
+            1.5696,
+            0.6948,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.94458,
+            0.88816,
+            0.55965,
+            1.45236,
+            0.9282,
+            2.356,
+            1.6568,
+            0.7334,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.00686,
+            0.94672,
+            0.59655,
+            1.54812,
+            0.9894,
+            2.48,
+            1.744,
+            0.772,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.06914,
+            1.00528,
+            0.63345,
+            1.64388,
+            1.0506,
+            2.635,
+            1.853,
+            0.82025,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.13142,
+            1.06384,
+            0.67035,
+            1.73964,
+            1.1118,
+            2.79,
+            1.962,
+            0.8685,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "Aimed Shot|{param5:F1P}",
+            "Level 1 Aimed Shot|{param6:P}",
+            "Wreath Arrow DMG|{param7:F1P}",
+            "Clusterbloom Arrow DMG|{param8:F1P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1937,
+            1.1224,
+            0.70725,
+            1.8354,
+            1.173,
+            2.945,
+            2.071,
+            0.91675,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Vijnana-Phala Mine",
+      "description": "Tighnari throws a Vijnana Stormheart ahead that deals AoE Dendro DMG, creating a Vijnana-Khanda Field that creates mysterious illusions that taunt opponents and draw their fire.\\nAdditionally, Tighnari gains the Vijnana Suffusion effect, which will decrease the Wreath Arrow's charging time by 2.4s. This effect will dissipate once the skill duration ends or after Tighnari has fired 3 Wreath Arrows.\\n\\n\"If seeds wither apart from the soil, they will remain a single seed. But if returned to the soil, they shall multiply ten-million fold.\"",
+      "icon": "Skill_S_Tighnari_01",
+      "cdTime": 12,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 6932,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.496,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.6082,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104329,
+              "name": "Teachings of Admonition",
+              "icon": "UI_ItemIcon_104329",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112059,
+              "name": "Fungal Spores",
+              "icon": "UI_ItemIcon_112059",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7204,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.87,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9822,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0944,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.244,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.3936,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.5432,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.6928,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.8424,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.992,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.179,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.366,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Vijnana-Khanda Field Duration|{param2:F1}s",
+            "Vijnana Suffusion Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.553,
+            8,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Fashioner's Tanglevine Shaft",
+      "description": "Combines the power of all seeds to fire 6 Tanglevine Shafts that can track opponents and deal Dendro DMG.\\nAfter they hit, the Tanglevine Shafts will create a secondary wave of Tanglevine Shafts that can also track nearby opponents and deal Dendro DMG on hit.\\n\\n\"Do not seek to escape so easily. The vines grow and regrow ever on. Things might get dicey if you don't clear every last one of them out.\"",
+      "icon": "Skill_E_Tighnari_01",
+      "cdTime": 12,
+      "costElemVal": 40,
+      "costStamina": 0,
+      "proudSkillGroupId": 6939,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5562,
+            0.6798,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.597915,
+            0.730785,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104329,
+              "name": "Teachings of Admonition",
+              "icon": "UI_ItemIcon_104329",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112059,
+              "name": "Fungal Spores",
+              "icon": "UI_ItemIcon_112059",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.63963,
+            0.78177,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.69525,
+            0.84975,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.736965,
+            0.900735,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.77868,
+            0.95172,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8343,
+            1.0197,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.88992,
+            1.08768,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.94554,
+            1.15566,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.00116,
+            1.22364,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.05678,
+            1.29162,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1124,
+            1.3596,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.181925,
+            1.444575,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.25145,
+            1.52955,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Tanglevine Shaft DMG|{param1:F1P}",
+            "Secondary Tanglevine Shaft DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.320975,
+            1.614525,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104131,
+        "name": "Nagadus Emerald Sliver",
+        "icon": "UI_ItemIcon_104131",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101215,
+        "name": "Nilotpala Lotus",
+        "icon": "UI_ItemIcon_101215",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112059,
+        "name": "Fungal Spores",
+        "icon": "UI_ItemIcon_112059",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104132,
+        "name": "Nagadus Emerald Fragment",
+        "icon": "UI_ItemIcon_104132",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113036,
+        "name": "Majestic Hooked Beak",
+        "icon": "UI_ItemIcon_113036",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101215,
+        "name": "Nilotpala Lotus",
+        "icon": "UI_ItemIcon_101215",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112059,
+        "name": "Fungal Spores",
+        "icon": "UI_ItemIcon_112059",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104132,
+        "name": "Nagadus Emerald Fragment",
+        "icon": "UI_ItemIcon_104132",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113036,
+        "name": "Majestic Hooked Beak",
+        "icon": "UI_ItemIcon_113036",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101215,
+        "name": "Nilotpala Lotus",
+        "icon": "UI_ItemIcon_101215",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112060,
+        "name": "Luminescent Pollen",
+        "icon": "UI_ItemIcon_112060",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104133,
+        "name": "Nagadus Emerald Chunk",
+        "icon": "UI_ItemIcon_104133",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113036,
+        "name": "Majestic Hooked Beak",
+        "icon": "UI_ItemIcon_113036",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101215,
+        "name": "Nilotpala Lotus",
+        "icon": "UI_ItemIcon_101215",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112060,
+        "name": "Luminescent Pollen",
+        "icon": "UI_ItemIcon_112060",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104133,
+        "name": "Nagadus Emerald Chunk",
+        "icon": "UI_ItemIcon_104133",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113036,
+        "name": "Majestic Hooked Beak",
+        "icon": "UI_ItemIcon_113036",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101215,
+        "name": "Nilotpala Lotus",
+        "icon": "UI_ItemIcon_101215",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112061,
+        "name": "Crystalline Cyst Dust",
+        "icon": "UI_ItemIcon_112061",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104134,
+        "name": "Nagadus Emerald Gemstone",
+        "icon": "UI_ItemIcon_104134",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113036,
+        "name": "Majestic Hooked Beak",
+        "icon": "UI_ItemIcon_113036",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101215,
+        "name": "Nilotpala Lotus",
+        "icon": "UI_ItemIcon_101215",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112061,
+        "name": "Crystalline Cyst Dust",
+        "icon": "UI_ItemIcon_112061",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Keen Sight",
+      "description": "After Tighnari fires a Wreath Arrow, his Elemental Mastery is increased by 50 for 4s.",
+      "icon": "UI_Talent_S_Tighnari_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Scholarly Blade",
+      "description": "For every point of Elemental Mastery Tighnari possesses, his Charged Attack and Fashioner's Tanglevine Shaft DMG are increased by 0.06%.\\nThe maximum DMG Bonus obtainable this way is 60%.",
+      "icon": "UI_Talent_S_Tighnari_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Encyclopedic Knowledge",
+      "description": "Displays the location of nearby resources unique to Sumeru on the mini-map.",
+      "icon": "UI_Talent_S_Tighnari_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Beginnings Determined at the Roots",
+      "description": "Tighnari's Charged Attack CRIT Rate is increased by 15%.",
+      "icon": "UI_Talent_S_Tighnari_01"
+    },
+    {
+      "name": "Origins Known From the Stem",
+      "description": "When there are opponents within the Vijnana-Khanda Field created by Vijnana-Phala Mine, Tighnari gains 20% Dendro DMG Bonus.\\nThe effect will last up to 6s if the field's duration ends or if it no longer has opponents within it.",
+      "icon": "UI_Talent_S_Tighnari_02"
+    },
+    {
+      "name": "Fortunes Read Amongst the Branches",
+      "description": "Increases the Level of Fashioner's Tanglevine Shaft by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Tighnari_01"
+    },
+    {
+      "name": "Withering Glimpsed in the Leaves",
+      "description": "When Fashioner's Tanglevine Shaft is unleashed, all nearby party members gain 60 Elemental Mastery for 8s. If the Fashioner's Tanglevine Shaft triggers a Burning, Bloom, Quicken, or Spread reaction, their Elemental Mastery will be further increased by 60. This latter case will also refresh the buff state's duration.",
+      "icon": "UI_Talent_S_Tighnari_03"
+    },
+    {
+      "name": "Comprehension Amidst the Flowers",
+      "description": "Increases the Level of Vijnana-Phala Mine by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Tighnari_02"
+    },
+    {
+      "name": "Karma Adjudged From the Leaden Fruit",
+      "description": "Wreath Arrow's charging time is decreased by 0.9s, and will produce 1 additional Clusterbloom Arrow upon hit. This arrow deals 150% of Tighnari's ATK as DMG.",
+      "icon": "UI_Talent_S_Tighnari_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 724.204
+        },
+        {
+          "name": "DEF",
+          "value": 42.066
+        },
+        {
+          "name": "ATK",
+          "value": 17.879
+        }
+      ],
+      "materials": [
+        {
+          "id": 104131,
+          "name": "Nagadus Emerald Sliver",
+          "icon": "UI_ItemIcon_104131",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101215,
+          "name": "Nilotpala Lotus",
+          "icon": "UI_ItemIcon_101215",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1238.77
+        },
+        {
+          "name": "DEF",
+          "value": 71.955
+        },
+        {
+          "name": "ATK",
+          "value": 30.583
+        },
+        {
+          "name": "Dendro DMG",
+          "value": 0.072
+        }
+      ],
+      "materials": [
+        {
+          "id": 104132,
+          "name": "Nagadus Emerald Fragment",
+          "icon": "UI_ItemIcon_104132",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113036,
+          "name": "Majestic Hooked Beak",
+          "icon": "UI_ItemIcon_113036",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101215,
+          "name": "Nilotpala Lotus",
+          "icon": "UI_ItemIcon_101215",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1924.857
+        },
+        {
+          "name": "DEF",
+          "value": 111.807
+        },
+        {
+          "name": "ATK",
+          "value": 47.522
+        },
+        {
+          "name": "Dendro DMG",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104132,
+          "name": "Nagadus Emerald Fragment",
+          "icon": "UI_ItemIcon_104132",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113036,
+          "name": "Majestic Hooked Beak",
+          "icon": "UI_ItemIcon_113036",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101215,
+          "name": "Nilotpala Lotus",
+          "icon": "UI_ItemIcon_101215",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2439.423
+        },
+        {
+          "name": "DEF",
+          "value": 141.696
+        },
+        {
+          "name": "ATK",
+          "value": 60.226
+        },
+        {
+          "name": "Dendro DMG",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104133,
+          "name": "Nagadus Emerald Chunk",
+          "icon": "UI_ItemIcon_104133",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113036,
+          "name": "Majestic Hooked Beak",
+          "icon": "UI_ItemIcon_113036",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101215,
+          "name": "Nilotpala Lotus",
+          "icon": "UI_ItemIcon_101215",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2953.989
+        },
+        {
+          "name": "DEF",
+          "value": 171.585
+        },
+        {
+          "name": "ATK",
+          "value": 72.929
+        },
+        {
+          "name": "Dendro DMG",
+          "value": 0.216
+        }
+      ],
+      "materials": [
+        {
+          "id": 104133,
+          "name": "Nagadus Emerald Chunk",
+          "icon": "UI_ItemIcon_104133",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113036,
+          "name": "Majestic Hooked Beak",
+          "icon": "UI_ItemIcon_113036",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101215,
+          "name": "Nilotpala Lotus",
+          "icon": "UI_ItemIcon_101215",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3468.555
+        },
+        {
+          "name": "DEF",
+          "value": 201.474
+        },
+        {
+          "name": "ATK",
+          "value": 85.633
+        },
+        {
+          "name": "Dendro DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104134,
+          "name": "Nagadus Emerald Gemstone",
+          "icon": "UI_ItemIcon_104134",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113036,
+          "name": "Majestic Hooked Beak",
+          "icon": "UI_ItemIcon_113036",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101215,
+          "name": "Nilotpala Lotus",
+          "icon": "UI_ItemIcon_101215",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

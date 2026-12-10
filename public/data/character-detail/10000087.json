@@ -1,0 +1,4105 @@
+{
+  "id": 10000087,
+  "name": "Neuvillette",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Neuvillette",
+  "splash": "UI_Gacha_AvatarImg_Neuvillette",
+  "description": "The Chief Justice of Fontaine, known as the Iudex, is renowned for his unassailable impartiality.",
+  "welcome": "Greetings. I am the Chief Justice, or \"Iudex\" of Fontaine, but you may simply address me by using my surname, \"Neuvillette.\" Not because I wish to keep my distance from you... No, I am merely conscious that being overly familiar may bring the impartiality of the judiciary into question in some people's eyes.\\nIf you have any requests or concerns, then — to the extent permissible by law, at least — we can sit down and discuss them together as we partake of some imported water from Qiaoying Village.",
+  "welcomeVoice": "1006",
+  "specialDish": {
+    "id": 108592,
+    "name": "Consommé",
+    "icon": "UI_ItemIcon_108592",
+    "rarity": 3,
+    "description": "A soup with a recipe involving many steps. Mash ingredients, then stew the mash in broth, and finally serve only the clear soup from the stew. Mysterious gossip on the streets in Fontaine claims that a writer suffering from writer's block had a sudden burst of inspiration after slurping this soup down... But how can one be sure that such stupendous effects are really not false advertising cooked up by some restaurant?",
+    "effect": "Increases all party members' CRIT Rate by 15% for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 1144,
+    "atk": 16.2,
+    "def": 44.9,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: As Water Seeks Equilibrium",
+      "description": "Normal Attack\\nWith light flourishes, Neuvillette commands the tides to unleash a maximum of 3 attacks, dealing Hydro DMG.\\n\\nCharged Attack Empowerment: Legal Evaluation\\nWhile charging up, Neuvillette will gather the power of water, forming it into a Seal of Arbitration. In this state, Neuvillette can move and change facing, and also absorb any Sourcewater Droplets in a certain AoE.\\nEvery Droplet he absorbs will increase the formation speed of the Seal, and will heal Neuvillette.\\nWhen the charging is stopped, if the Symbol has yet to be formed, then a Charged Attack will be unleashed. If it has been formed, then a Charged Attack: Equitable Judgment will be unleashed.\\n\\nCharged Attack\\nConsumes a fixed amount of Stamina to attack opponents with a rupturing blast of water, dealing AoE Hydro DMG.\\n\\nCharged Attack: Equitable Judgment\\nUnleashes surging torrents, dealing continuous AoE Hydro DMG to all opponents in a straight-line area in front of him.\\nEquitable Judgment will not consume any Stamina and lasts 3s.\\nIf Neuvillette's HP is above 50%, he will continuously lose HP while using this attack.\\n\\nPlunging Attack\\nGathering the might of Hydro, Neuvillette plunges towards the ground from mid-air, damaging all opponents in his path. Deals AoE Hydro DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 8731,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.545768,
+            0.462456,
+            0.723376,
+            1.368,
+            0.073186,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.586701,
+            0.49714,
+            0.777629,
+            1.4706,
+            0.079143,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104338,
+              "name": "Teachings of Equity",
+              "icon": "UI_ItemIcon_104338",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112080,
+              "name": "Transoceanic Pearl",
+              "icon": "UI_ItemIcon_112080",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.627633,
+            0.531824,
+            0.831882,
+            1.5732,
+            0.0851,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.68221,
+            0.57807,
+            0.90422,
+            1.71,
+            0.09361,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.723143,
+            0.612754,
+            0.958473,
+            1.8126,
+            0.099567,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.764075,
+            0.647438,
+            1.012726,
+            1.9152,
+            0.106375,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.818652,
+            0.693684,
+            1.085064,
+            2.052,
+            0.115736,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.873229,
+            0.73993,
+            1.157402,
+            2.1888,
+            0.125097,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.927806,
+            0.786175,
+            1.229739,
+            2.3256,
+            0.134458,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.982382,
+            0.832421,
+            1.302077,
+            2.4624,
+            0.14467,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.036959,
+            0.878666,
+            1.374414,
+            2.5992,
+            0.154882,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.091536,
+            0.924912,
+            1.446752,
+            2.736,
+            0.165094,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.159757,
+            0.982719,
+            1.537174,
+            2.907,
+            0.175306,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.227978,
+            1.040526,
+            1.627596,
+            3.078,
+            0.185518,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Charged Attack: Equitable Judgment|{param5:F2P} Max HP",
+            "HP Restored|{param7:F1P} Max HP/Droplet",
+            "HP Loss|{param8:F1P} Max HP/{param9:F1}s",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.296199,
+            1.098333,
+            1.718018,
+            3.249,
+            0.19573,
+            50,
+            0.16,
+            0.08,
+            0.5,
+            0.5,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104338,
+          "name": "Teachings of Equity",
+          "icon": "UI_ItemIcon_104338",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "O Tears, I Shall Repay",
+      "description": "Summons a Raging Waterfall that will deal AoE Hydro DMG to opponents in front of Neuvillette based on his Max HP. After hitting an opponent, this skill will generate 3 Sourcewater Droplets near that opponent.\\n\\nArkhe: Pneuma\\nAt certain intervals, when the Raging Waterfall descends, a Spiritbreath Thorn will descend that will pierce opponents, dealing Pneuma-aligned Hydro DMG.\\n\\n\"The law can restrict all manner of crimes, but it cannot extirpate evil itself.",
+      "icon": "Skill_S_Neuvillette_01",
+      "cdTime": 12,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 8732,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.12864,
+            0.208,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.138288,
+            0.2236,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104338,
+              "name": "Teachings of Equity",
+              "icon": "UI_ItemIcon_104338",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112080,
+              "name": "Transoceanic Pearl",
+              "icon": "UI_ItemIcon_112080",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.147936,
+            0.2392,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1608,
+            0.26,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.170448,
+            0.2756,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.180096,
+            0.2912,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.19296,
+            0.312,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.205824,
+            0.3328,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.218688,
+            0.3536,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.231552,
+            0.3744,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.244416,
+            0.3952,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.25728,
+            0.416,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.27336,
+            0.442,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.28944,
+            0.468,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Spiritbreath Thorn DMG|{param2:F1P}",
+            "Spiritbreath Thorn Interval|{param5:F1}s",
+            "Sourcewater Droplet Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.30552,
+            0.494,
+            15,
+            12,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104338,
+          "name": "Teachings of Equity",
+          "icon": "UI_ItemIcon_104338",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "O Tides, I Have Returned",
+      "description": "Unleashes waves that will deal AoE Hydro DMG based on Neuvillette's Max HP. After a short interval, 2 waterfalls will descend and deal Hydro DMG in a somewhat smaller AoE, and will generate 6 Sourcewater Droplets within an area in front.\\n\\n\"The law is only established after its publication, and above that, the laws of nature have governed all species and eras since ancient times.",
+      "icon": "Skill_E_Neuvillette_01",
+      "cdTime": 18,
+      "costElemVal": 70,
+      "costStamina": 0,
+      "proudSkillGroupId": 8739,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.222578,
+            0.091055,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.239272,
+            0.097884,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104338,
+              "name": "Teachings of Equity",
+              "icon": "UI_ItemIcon_104338",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112080,
+              "name": "Transoceanic Pearl",
+              "icon": "UI_ItemIcon_112080",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.255965,
+            0.104713,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.278223,
+            0.113818,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.294916,
+            0.120647,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.31161,
+            0.127477,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104339,
+              "name": "Guide to Equity",
+              "icon": "UI_ItemIcon_104339",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.333868,
+            0.136582,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.356125,
+            0.145688,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.378383,
+            0.154793,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.400641,
+            0.163898,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104340,
+              "name": "Philosophies of Equity",
+              "icon": "UI_ItemIcon_104340",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.422899,
+            0.173004,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.445157,
+            0.182109,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.472979,
+            0.193491,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.500801,
+            0.204873,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F2P} Max HP",
+            "Waterfall DMG|{param2:F2P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.528624,
+            0.216255,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104338,
+          "name": "Teachings of Equity",
+          "icon": "UI_ItemIcon_104338",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104121,
+        "name": "Varunada Lazurite Sliver",
+        "icon": "UI_ItemIcon_104121",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112080,
+        "name": "Transoceanic Pearl",
+        "icon": "UI_ItemIcon_112080",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104122,
+        "name": "Varunada Lazurite Fragment",
+        "icon": "UI_ItemIcon_104122",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112080,
+        "name": "Transoceanic Pearl",
+        "icon": "UI_ItemIcon_112080",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104122,
+        "name": "Varunada Lazurite Fragment",
+        "icon": "UI_ItemIcon_104122",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112081,
+        "name": "Transoceanic Chunk",
+        "icon": "UI_ItemIcon_112081",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104123,
+        "name": "Varunada Lazurite Chunk",
+        "icon": "UI_ItemIcon_104123",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112081,
+        "name": "Transoceanic Chunk",
+        "icon": "UI_ItemIcon_112081",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104123,
+        "name": "Varunada Lazurite Chunk",
+        "icon": "UI_ItemIcon_104123",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112082,
+        "name": "Xenochromatic Crystal",
+        "icon": "UI_ItemIcon_112082",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104124,
+        "name": "Varunada Lazurite Gemstone",
+        "icon": "UI_ItemIcon_104124",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112082,
+        "name": "Xenochromatic Crystal",
+        "icon": "UI_ItemIcon_112082",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104338,
+          "name": "Teachings of Equity",
+          "icon": "UI_ItemIcon_104338",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104338,
+          "name": "Teachings of Equity",
+          "icon": "UI_ItemIcon_104338",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104338,
+          "name": "Teachings of Equity",
+          "icon": "UI_ItemIcon_104338",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104339,
+          "name": "Guide to Equity",
+          "icon": "UI_ItemIcon_104339",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104340,
+          "name": "Philosophies of Equity",
+          "icon": "UI_ItemIcon_104340",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Heir to the Ancient Sea's Authority",
+      "description": "When a party member triggers a Vaporize, Frozen, Electro-Charged, Bloom, Hydro Swirl, or a Hydro Crystallize reaction on opponents, 1 stack of Past Draconic Glories will be granted to Neuvillette for 30s. Max 3 stacks. Past Draconic Glories causes Charged Attack: Equitable Judgment to deal 110%/125%/160% of its original DMG.\\nThe stacks of Past Draconic Glories created by each kind of Elemental Reaction exist independently.",
+      "icon": "UI_Talent_S_Neuvillette_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Discipline of the Supreme Arbitration",
+      "description": "For each 1% of Neuvillette's current HP greater than 30% of Max HP, he will gain 0.6% Hydro DMG Bonus. A maximum bonus of 30% can be obtained this way.",
+      "icon": "UI_Talent_S_Neuvillette_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Gather Like the Tide",
+      "description": "Increases underwater Sprint SPD for your own party members by 15%.\\nNot stackable with Passive Talents that provide the exact same effects.",
+      "icon": "UI_Talent_S_Neuvillette_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Venerable Institution",
+      "description": "When Neuvillette takes the field, he will obtain 1 stack of Past Draconic Glories from the Passive Talent \"Heir to the Ancient Sea's Authority.\" You must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"\\nAdditionally, his interruption resistance will be increased while using the Charged Attack Empowerment: Legal Evaluation and the Charged Attack: Equitable Judgment.",
+      "icon": "UI_Talent_S_Neuvillette_01"
+    },
+    {
+      "name": "Juridical Exhortation",
+      "description": "The Passive Talent \"Heir to the Ancient Sea's Authority\" will be enhanced: Each stack of Past Draconic Glories will increase the CRIT DMG of Charged Attack: Equitable Judgment by 14%. The maximum increase that can be achieved this way is 42%.\\nYou must first unlock the Passive Talent \"Heir to the Ancient Sea's Authority.\"",
+      "icon": "UI_Talent_S_Neuvillette_02"
+    },
+    {
+      "name": "Ancient Postulation",
+      "description": "Increases the Level of Normal Attack: As Water Seeks Equilibrium by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Neuvillette_01"
+    },
+    {
+      "name": "Crown of Commiseration",
+      "description": "When Neuvillette is on the field and is healed, 1 Sourcewater Droplet will be generated. This effect can occur once every 4s.",
+      "icon": "UI_Talent_S_Neuvillette_03"
+    },
+    {
+      "name": "Axiomatic Judgment",
+      "description": "Increases the Level of O Tides, I Have Returned by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Neuvillette_02"
+    },
+    {
+      "name": "Wrathful Recompense",
+      "description": "When using Charged Attack: Equitable Judgment, Neuvillette can absorb nearby Sourcewater Droplets in an AoE. Each absorbed Droplet will increase the duration of Charged Attack: Equitable Judgment by 1s.\\nAdditionally, when Equitable Judgment hits opponents, it will fire off 2 additional currents every 2s, each of which will deal 10% of Neuvillette's Max HP as Hydro DMG. DMG dealt this way will count as DMG dealt by Equitable Judgment.",
+      "icon": "UI_Talent_S_Neuvillette_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 980.863
+        },
+        {
+          "name": "DEF",
+          "value": 38.475
+        },
+        {
+          "name": "ATK",
+          "value": 13.904
+        }
+      ],
+      "materials": [
+        {
+          "id": 104121,
+          "name": "Varunada Lazurite Sliver",
+          "icon": "UI_ItemIcon_104121",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1677.792
+        },
+        {
+          "name": "DEF",
+          "value": 65.813
+        },
+        {
+          "name": "ATK",
+          "value": 23.784
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104122,
+          "name": "Varunada Lazurite Fragment",
+          "icon": "UI_ItemIcon_104122",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2607.03
+        },
+        {
+          "name": "DEF",
+          "value": 102.263
+        },
+        {
+          "name": "ATK",
+          "value": 36.957
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104122,
+          "name": "Varunada Lazurite Fragment",
+          "icon": "UI_ItemIcon_104122",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3303.959
+        },
+        {
+          "name": "DEF",
+          "value": 129.6
+        },
+        {
+          "name": "ATK",
+          "value": 46.836
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104123,
+          "name": "Varunada Lazurite Chunk",
+          "icon": "UI_ItemIcon_104123",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4000.888
+        },
+        {
+          "name": "DEF",
+          "value": 156.938
+        },
+        {
+          "name": "ATK",
+          "value": 56.716
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104123,
+          "name": "Varunada Lazurite Chunk",
+          "icon": "UI_ItemIcon_104123",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4697.817
+        },
+        {
+          "name": "DEF",
+          "value": 184.275
+        },
+        {
+          "name": "ATK",
+          "value": 66.595
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.384
+        }
+      ],
+      "materials": [
+        {
+          "id": 104124,
+          "name": "Varunada Lazurite Gemstone",
+          "icon": "UI_ItemIcon_104124",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

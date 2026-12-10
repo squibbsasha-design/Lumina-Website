@@ -1,0 +1,263 @@
+{
+  "id": 11512,
+  "name": "Light of Foliar Incision",
+  "rarity": 5,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Ayus",
+  "description": "This gilded blade was made using precious white branches. It was once used to destroy countless poisons that infested the forest.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.192,
+    "level90": 0.882
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Whitemoon Bristle",
+      "description": "CRIT Rate is increased by 4%. After Normal Attacks deal Elemental DMG, the Foliar Incision effect will be obtained, increasing DMG dealt by Normal Attacks and Elemental Skills by 120% of Elemental Mastery. This effect will disappear after 28 DMG instances or 12s. You can obtain Foliar Incision once every 12s.",
+      "values": [
+        0.04,
+        1.2,
+        28,
+        12,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Whitemoon Bristle",
+      "description": "CRIT Rate is increased by 5%. After Normal Attacks deal Elemental DMG, the Foliar Incision effect will be obtained, increasing DMG dealt by Normal Attacks and Elemental Skills by 150% of Elemental Mastery. This effect will disappear after 28 DMG instances or 12s. You can obtain Foliar Incision once every 12s.",
+      "values": [
+        0.05,
+        1.5,
+        28,
+        12,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Whitemoon Bristle",
+      "description": "CRIT Rate is increased by 6%. After Normal Attacks deal Elemental DMG, the Foliar Incision effect will be obtained, increasing DMG dealt by Normal Attacks and Elemental Skills by 180% of Elemental Mastery. This effect will disappear after 28 DMG instances or 12s. You can obtain Foliar Incision once every 12s.",
+      "values": [
+        0.06,
+        1.8,
+        28,
+        12,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Whitemoon Bristle",
+      "description": "CRIT Rate is increased by 7%. After Normal Attacks deal Elemental DMG, the Foliar Incision effect will be obtained, increasing DMG dealt by Normal Attacks and Elemental Skills by 210% of Elemental Mastery. This effect will disappear after 28 DMG instances or 12s. You can obtain Foliar Incision once every 12s.",
+      "values": [
+        0.07,
+        2.1,
+        28,
+        12,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Whitemoon Bristle",
+      "description": "CRIT Rate is increased by 8%. After Normal Attacks deal Elemental DMG, the Foliar Incision effect will be obtained, increasing DMG dealt by Normal Attacks and Elemental Skills by 240% of Elemental Mastery. This effect will disappear after 28 DMG instances or 12s. You can obtain Foliar Incision once every 12s.",
+      "values": [
+        0.08,
+        2.4,
+        28,
+        12,
+        12,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114037,
+          "name": "Copper Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114037",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114040,
+          "name": "Golden Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114040",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

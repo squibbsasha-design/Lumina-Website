@@ -1,0 +1,48 @@
+{
+  "id": 15006,
+  "name": "Crimson Witch of Flames",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15006_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Witch's Heart Flames",
+      "icon": "UI_RelicIcon_15006_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Witch's Ever-Burning Plume",
+      "icon": "UI_RelicIcon_15006_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Witch's Scorching Hat",
+      "icon": "UI_RelicIcon_15006_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Witch's Flower of Blaze",
+      "icon": "UI_RelicIcon_15006_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Witch's End Time",
+      "icon": "UI_RelicIcon_15006_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Pyro DMG Bonus +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "Increases Overloaded, Burning, and Burgeon DMG by 40%. Increases Vaporize and Melt DMG by 15%. Using Elemental Skill increases the 2-Piece Set Bonus by 50% of its starting value for 10s. Max 3 stacks."
+    }
+  ]
+}

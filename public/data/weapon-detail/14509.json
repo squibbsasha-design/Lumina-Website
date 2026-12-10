@@ -1,0 +1,263 @@
+{
+  "id": 14509,
+  "name": "Kagura's Verity",
+  "rarity": 5,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Narukami",
+  "description": "The bells used when performing the Kagura Dance, blessed by the Guuji herself. The scent of the Sacred Sakura tree lingers on it.",
+  "baseAtk": {
+    "level1": 45.936,
+    "level90": 421.375
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.144,
+    "level90": 0.662
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Kagura Dance of the Sacred Sakura",
+      "description": "Gains the Kagura Dance effect when using an Elemental Skill, causing the Elemental Skill DMG of the character wielding this weapon to increase by 12% for 16s. Max 3 stacks. This character will gain 12% All Elemental DMG Bonus when they possess 3 stacks.",
+      "values": [
+        0.12,
+        16,
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Kagura Dance of the Sacred Sakura",
+      "description": "Gains the Kagura Dance effect when using an Elemental Skill, causing the Elemental Skill DMG of the character wielding this weapon to increase by 15% for 16s. Max 3 stacks. This character will gain 15% All Elemental DMG Bonus when they possess 3 stacks.",
+      "values": [
+        0.15,
+        16,
+        0.15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Kagura Dance of the Sacred Sakura",
+      "description": "Gains the Kagura Dance effect when using an Elemental Skill, causing the Elemental Skill DMG of the character wielding this weapon to increase by 18% for 16s. Max 3 stacks. This character will gain 18% All Elemental DMG Bonus when they possess 3 stacks.",
+      "values": [
+        0.18,
+        16,
+        0.18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Kagura Dance of the Sacred Sakura",
+      "description": "Gains the Kagura Dance effect when using an Elemental Skill, causing the Elemental Skill DMG of the character wielding this weapon to increase by 21% for 16s. Max 3 stacks. This character will gain 21% All Elemental DMG Bonus when they possess 3 stacks.",
+      "values": [
+        0.21,
+        16,
+        0.21,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Kagura Dance of the Sacred Sakura",
+      "description": "Gains the Kagura Dance effect when using an Elemental Skill, causing the Elemental Skill DMG of the character wielding this weapon to increase by 24% for 16s. Max 3 stacks. This character will gain 24% All Elemental DMG Bonus when they possess 3 stacks.",
+      "values": [
+        0.24,
+        16,
+        0.24,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114033,
+          "name": "Mask of the Wicked Lieutenant",
+          "icon": "UI_ItemIcon_114033",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112056,
+          "name": "Concealed Claw",
+          "icon": "UI_ItemIcon_112056",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114034,
+          "name": "Mask of the Tiger's Bite",
+          "icon": "UI_ItemIcon_114034",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112056,
+          "name": "Concealed Claw",
+          "icon": "UI_ItemIcon_112056",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114034,
+          "name": "Mask of the Tiger's Bite",
+          "icon": "UI_ItemIcon_114034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112057,
+          "name": "Concealed Unguis",
+          "icon": "UI_ItemIcon_112057",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114035,
+          "name": "Mask of the One-Horned",
+          "icon": "UI_ItemIcon_114035",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112057,
+          "name": "Concealed Unguis",
+          "icon": "UI_ItemIcon_112057",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114035,
+          "name": "Mask of the One-Horned",
+          "icon": "UI_ItemIcon_114035",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112058,
+          "name": "Concealed Talon",
+          "icon": "UI_ItemIcon_112058",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114036,
+          "name": "Mask of the Kijin",
+          "icon": "UI_ItemIcon_114036",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112058,
+          "name": "Concealed Talon",
+          "icon": "UI_ItemIcon_112058",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

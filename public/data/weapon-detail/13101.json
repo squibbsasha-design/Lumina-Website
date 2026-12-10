@@ -1,0 +1,133 @@
+{
+  "id": 13101,
+  "name": "Beginner's Protector",
+  "rarity": 1,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Gewalt",
+  "description": "A polearm as straight as a flag pole. Well suited to most combat situations, it has an imposing presence when swung.",
+  "baseAtk": {
+    "level1": 23.245,
+    "level90": 170.758
+  },
+  "subStat": {
+    "name": "FIGHT_PROP_NONE",
+    "level1": 0,
+    "level90": 0
+  },
+  "refinement": [],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114009,
+          "name": "Fetters of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114009",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 1
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 1
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

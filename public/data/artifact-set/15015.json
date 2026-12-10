@@ -1,0 +1,48 @@
+{
+  "id": 15015,
+  "name": "Retracing Bolide",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15015_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Summer Night's Waterballoon",
+      "icon": "UI_RelicIcon_15015_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Summer Night's Finale",
+      "icon": "UI_RelicIcon_15015_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Summer Night's Mask",
+      "icon": "UI_RelicIcon_15015_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Summer Night's Bloom",
+      "icon": "UI_RelicIcon_15015_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Summer Night's Moment",
+      "icon": "UI_RelicIcon_15015_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Increases Shield Strength by 35%."
+    },
+    {
+      "pieces": 4,
+      "description": "While protected by a shield, gain an additional 40% Normal and Charged Attack DMG."
+    }
+  ]
+}

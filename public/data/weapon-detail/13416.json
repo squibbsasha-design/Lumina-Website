@@ -1,0 +1,263 @@
+{
+  "id": 13416,
+  "name": "Wavebreaker's Fin",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Maria",
+  "description": "A naginata forged from luminescent material deep in the ocean depths. It was once the possession of the tengu race.",
+  "baseAtk": {
+    "level1": 45.069,
+    "level90": 464.433
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.03,
+    "level90": 0.138
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Watatsumi Wavewalker",
+      "description": "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by 0.12%. A maximum of 40% increased Elemental Burst DMG can be achieved this way.",
+      "values": [
+        0.12,
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Watatsumi Wavewalker",
+      "description": "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by 0.15%. A maximum of 50% increased Elemental Burst DMG can be achieved this way.",
+      "values": [
+        0.15,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Watatsumi Wavewalker",
+      "description": "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by 0.18%. A maximum of 60% increased Elemental Burst DMG can be achieved this way.",
+      "values": [
+        0.18,
+        0.6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Watatsumi Wavewalker",
+      "description": "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by 0.21%. A maximum of 70% increased Elemental Burst DMG can be achieved this way.",
+      "values": [
+        0.21,
+        0.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Watatsumi Wavewalker",
+      "description": "For every point of the entire party's combined maximum Energy capacity, the Elemental Burst DMG of the character equipping this weapon is increased by 0.24%. A maximum of 80% increased Elemental Burst DMG can be achieved this way.",
+      "values": [
+        0.24,
+        0.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114033,
+          "name": "Mask of the Wicked Lieutenant",
+          "icon": "UI_ItemIcon_114033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112056,
+          "name": "Concealed Claw",
+          "icon": "UI_ItemIcon_112056",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114034,
+          "name": "Mask of the Tiger's Bite",
+          "icon": "UI_ItemIcon_114034",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112056,
+          "name": "Concealed Claw",
+          "icon": "UI_ItemIcon_112056",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114034,
+          "name": "Mask of the Tiger's Bite",
+          "icon": "UI_ItemIcon_114034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112057,
+          "name": "Concealed Unguis",
+          "icon": "UI_ItemIcon_112057",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114035,
+          "name": "Mask of the One-Horned",
+          "icon": "UI_ItemIcon_114035",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112057,
+          "name": "Concealed Unguis",
+          "icon": "UI_ItemIcon_112057",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114035,
+          "name": "Mask of the One-Horned",
+          "icon": "UI_ItemIcon_114035",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112058,
+          "name": "Concealed Talon",
+          "icon": "UI_ItemIcon_112058",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114036,
+          "name": "Mask of the Kijin",
+          "icon": "UI_ItemIcon_114036",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112058,
+          "name": "Concealed Talon",
+          "icon": "UI_ItemIcon_112058",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

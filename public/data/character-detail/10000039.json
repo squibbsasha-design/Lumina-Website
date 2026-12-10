@@ -1,0 +1,4105 @@
+{
+  "id": 10000039,
+  "name": "Diona",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "icon": "UI_AvatarIcon_Diona",
+  "splash": "UI_Gacha_AvatarImg_Diona",
+  "description": "A young lady who has inherited trace amounts of non-human blood. She is the incredibly popular bartender of the Cat's Tail tavern.",
+  "welcome": "Diona, bartender of the Cat's Tail! I charge a hefty fee for private events. Huh? You didn't come here for a drink? Hmm... Then I accept your invitation... I suppose...",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108096,
+    "name": "Mondstadt Grilled Fish",
+    "icon": "UI_ItemIcon_108096",
+    "rarity": 1,
+    "description": "Fish grilled thoroughly with moderate fire, making it completely dry and crispy. The sprinkled pepper on top brings out the freshness of the fish.",
+    "effect": "Revives a character and restores 100 HP."
+  },
+  "baseStats": {
+    "hp": 802.4,
+    "atk": 17.8,
+    "def": 50.4,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Kätzlein Style",
+      "description": "Normal Attack\\nPerforms up to 5 consecutive shots with a bow.\\n\\nCharged Attack\\nPerforms a more precise Aimed Shot with increased DMG.\\nWhile aiming, biting frost will accumulate on the arrowhead. A fully charged frost arrow will deal Cryo DMG.\\n\\nPlunging Attack\\nFires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+      "icon": "Skill_A_02",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 3931,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3612,
+            0.3354,
+            0.4558,
+            0.43,
+            0.5375,
+            0,
+            0.4386,
+            1.24,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3906,
+            0.3627,
+            0.4929,
+            0.465,
+            0.58125,
+            0,
+            0.4743,
+            1.333,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112011,
+              "name": "Firm Arrowhead",
+              "icon": "UI_ItemIcon_112011",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.42,
+            0.39,
+            0.53,
+            0.5,
+            0.625,
+            0,
+            0.51,
+            1.426,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.462,
+            0.429,
+            0.583,
+            0.55,
+            0.6875,
+            0,
+            0.561,
+            1.55,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4914,
+            0.4563,
+            0.6201,
+            0.585,
+            0.73125,
+            0,
+            0.5967,
+            1.643,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.525,
+            0.4875,
+            0.6625,
+            0.625,
+            0.78125,
+            0,
+            0.6375,
+            1.736,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5712,
+            0.5304,
+            0.7208,
+            0.68,
+            0.85,
+            0,
+            0.6936,
+            1.86,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6174,
+            0.5733,
+            0.7791,
+            0.735,
+            0.91875,
+            0,
+            0.7497,
+            1.984,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6636,
+            0.6162,
+            0.8374,
+            0.79,
+            0.9875,
+            0,
+            0.8058,
+            2.108,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.714,
+            0.663,
+            0.901,
+            0.85,
+            1.0625,
+            0,
+            0.867,
+            2.232,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.77175,
+            0.716625,
+            0.973875,
+            0.91875,
+            1.148438,
+            0,
+            0.937125,
+            2.36096,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.839664,
+            0.779688,
+            1.059576,
+            0.9996,
+            1.2495,
+            0,
+            1.019592,
+            2.5296,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.907578,
+            0.842751,
+            1.145277,
+            1.08045,
+            1.350562,
+            0,
+            1.102059,
+            2.69824,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.975492,
+            0.905814,
+            1.230978,
+            1.1613,
+            1.451625,
+            0,
+            1.184526,
+            2.86688,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Fully-Charged Aimed Shot|{param8:P}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.04958,
+            0.97461,
+            1.32447,
+            1.2495,
+            1.561875,
+            0,
+            1.27449,
+            3.03552,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Icy Paws",
+      "description": "#Fires an Icy Paw that deals Cryo DMG to opponents and forms a shield on hit.\\nThe shield's DMG Absorption scales based on Diona's Max HP, and its duration scales off the number of Icy Paws that hit their target.\\n\\n{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press}\\nRapidly fires off 2 Icy Paws.\\n\\nHold\\nDashes back quickly before firing 5 Icy Paws.\\nThe shield created by a Hold attack will gain a 75% DMG Absorption Bonus.\\n\\nThe shield has a 250% Cryo DMG Absorption Bonus, and will cause your active character to become affected by Cryo at the point of formation for a short duration.\\n\\nWhen she first started bartending, Diona found that no matter how much ice she put in her cocktails, it would never do a drunkard any harm. That all changed when she received her Vision — now she can form ice cold enough to cause severe brainfreeze. Five out of five stars!",
+      "icon": "Skill_S_Diona_01",
+      "cdTime": 6,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 3932,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4192,
+            0.072,
+            692.8066,
+            6,
+            15,
+            1.8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.45064,
+            0.0774,
+            762.09686,
+            6,
+            15,
+            1.9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112011,
+              "name": "Firm Arrowhead",
+              "icon": "UI_ItemIcon_112011",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.48208,
+            0.0828,
+            837.1613,
+            6,
+            15,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.524,
+            0.09,
+            918,
+            6,
+            15,
+            2.1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.55544,
+            0.0954,
+            1004.61285,
+            6,
+            15,
+            2.2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.58688,
+            0.1008,
+            1096.9999,
+            6,
+            15,
+            2.3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6288,
+            0.108,
+            1195.1611,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.67072,
+            0.1152,
+            1299.0966,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.71264,
+            0.1224,
+            1408.8062,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.75456,
+            0.1296,
+            1524.29,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.79648,
+            0.1368,
+            1645.548,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8384,
+            0.144,
+            1772.5802,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8908,
+            0.153,
+            1905.3866,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9432,
+            0.162,
+            2043.9672,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Icy Paw DMG|{param1:F1P} per Paw",
+            "Base Shield DMG Absorption|{param2:F1P} Max HP+{param3:I}",
+            "Duration|{param6:F1}s per Paw",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param4:F1}s",
+            "Hold CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9956,
+            0.171,
+            2188.322,
+            6,
+            15,
+            2.4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Signature Mix",
+      "description": "Tosses out a special cold brew that deals AoE Cryo DMG and creates a Drunken Mist in an AoE.\\n\\nDrunken Mist\\n·Deals continuous Cryo DMG to opponents within the AoE.\\n·Continuously regenerates the HP of characters within the AoE.\\n\\nA horrific mix that even Diona considers inhumane. The horrifying foretaste should be left for one's opponents. It has a crisp aftertaste, but unfortunately, one can only feel it on one's nose and skin.",
+      "icon": "Skill_E_Diona_01",
+      "cdTime": 20,
+      "costElemVal": 80,
+      "costStamina": 0,
+      "proudSkillGroupId": 3939,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8,
+            0.5264,
+            0.05336,
+            513.19006,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.86,
+            0.56588,
+            0.057362,
+            564.5162,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104301,
+              "name": "Teachings of Freedom",
+              "icon": "UI_ItemIcon_104301",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112011,
+              "name": "Firm Arrowhead",
+              "icon": "UI_ItemIcon_112011",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.92,
+            0.60536,
+            0.061364,
+            620.1195,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1,
+            0.658,
+            0.0667,
+            680,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.06,
+            0.69748,
+            0.070702,
+            744.15765,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.12,
+            0.73696,
+            0.074704,
+            812.5925,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104302,
+              "name": "Guide to Freedom",
+              "icon": "UI_ItemIcon_104302",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112012,
+              "name": "Sharp Arrowhead",
+              "icon": "UI_ItemIcon_112012",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2,
+            0.7896,
+            0.08004,
+            885.30457,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.28,
+            0.84224,
+            0.085376,
+            962.29376,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.36,
+            0.89488,
+            0.090712,
+            1043.5602,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.44,
+            0.94752,
+            0.096048,
+            1129.1038,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104303,
+              "name": "Philosophies of Freedom",
+              "icon": "UI_ItemIcon_104303",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112013,
+              "name": "Weathered Arrowhead",
+              "icon": "UI_ItemIcon_112013",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113014,
+              "name": "Shard of a Foul Legacy",
+              "icon": "UI_ItemIcon_113014",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.52,
+            1.00016,
+            0.101384,
+            1218.9244,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.6,
+            1.0528,
+            0.10672,
+            1313.0223,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7,
+            1.1186,
+            0.11339,
+            1411.3975,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.8,
+            1.1844,
+            0.12006,
+            1514.0498,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Continuous Field DMG|{param2:F1P}",
+            "HP Regeneration Over Time|{param3:F2P} Max HP+{param4:I}",
+            "Duration|{param7:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9,
+            1.2502,
+            0.12673,
+            1620.9792,
+            20,
+            80,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104161,
+        "name": "Shivada Jade Sliver",
+        "icon": "UI_ItemIcon_104161",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112011,
+        "name": "Firm Arrowhead",
+        "icon": "UI_ItemIcon_112011",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112011,
+        "name": "Firm Arrowhead",
+        "icon": "UI_ItemIcon_112011",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112012,
+        "name": "Sharp Arrowhead",
+        "icon": "UI_ItemIcon_112012",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112012,
+        "name": "Sharp Arrowhead",
+        "icon": "UI_ItemIcon_112012",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112013,
+        "name": "Weathered Arrowhead",
+        "icon": "UI_ItemIcon_112013",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104164,
+        "name": "Shivada Jade Gemstone",
+        "icon": "UI_ItemIcon_104164",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112013,
+        "name": "Weathered Arrowhead",
+        "icon": "UI_ItemIcon_112013",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104301,
+          "name": "Teachings of Freedom",
+          "icon": "UI_ItemIcon_104301",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104302,
+          "name": "Guide to Freedom",
+          "icon": "UI_ItemIcon_104302",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104303,
+          "name": "Philosophies of Freedom",
+          "icon": "UI_ItemIcon_104303",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113014,
+          "name": "Shard of a Foul Legacy",
+          "icon": "UI_ItemIcon_113014",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Cat's Tail Secret Menu",
+      "description": "Characters shielded by Icy Paws have their Movement SPD increased by 10% and their Stamina Consumption decreased by 10%.",
+      "icon": "UI_Talent_S_Diona_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Drunkards' Farce",
+      "description": "Opponents who enter the AoE of Signature Mix have 10% decreased ATK for 15s.",
+      "icon": "UI_Talent_S_Diona_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Complimentary Bar Food",
+      "description": "When a Perfect Cooking is achieved on a dish with restorative effects, there is a 12% chance to obtain double the product.",
+      "icon": "UI_Talent_Cook_Heal",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "A Lingering Flavor",
+      "description": "Regenerates 15 Energy for Diona after the effects of Signature Mix end.",
+      "icon": "UI_Talent_S_Diona_01"
+    },
+    {
+      "name": "Shaken, Not Purred",
+      "description": "Increases Icy Paws' DMG by 15%, and increases its shield's DMG Absorption by 15%.\\nAdditionally, when paws hit their targets, creates a shield for other nearby characters on the field with 50% of the Icy Paws shield's DMG Absorption for 5s.",
+      "icon": "UI_Talent_S_Diona_02"
+    },
+    {
+      "name": "A—Another Round?",
+      "description": "Increases the Level of Signature Mix by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Diona_01"
+    },
+    {
+      "name": "Wine Industry Slayer",
+      "description": "Within the radius of Signature Mix, Diona's charge time for aimed shots is reduced by 60%",
+      "icon": "UI_Talent_S_Diona_03"
+    },
+    {
+      "name": "Double Shot, on the Rocks",
+      "description": "Increases the Level of Icy Paws by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Diona_02"
+    },
+    {
+      "name": "Cat's Tail Closing Time",
+      "description": "Characters within Signature Mix's radius will gain the following effects based on their HP amounts:\\n·Increases Incoming Healing Bonus by 30% when HP falls below or is equal to 50%.\\n·Elemental Mastery increased by 200 when HP is above 50%.",
+      "icon": "UI_Talent_S_Diona_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 599.416
+        },
+        {
+          "name": "DEF",
+          "value": 37.62
+        },
+        {
+          "name": "ATK",
+          "value": 13.304
+        }
+      ],
+      "materials": [
+        {
+          "id": 104161,
+          "name": "Shivada Jade Sliver",
+          "icon": "UI_ItemIcon_104161",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1025.317
+        },
+        {
+          "name": "DEF",
+          "value": 64.35
+        },
+        {
+          "name": "ATK",
+          "value": 22.757
+        },
+        {
+          "name": "Cryo DMG",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1593.185
+        },
+        {
+          "name": "DEF",
+          "value": 99.99
+        },
+        {
+          "name": "ATK",
+          "value": 35.36
+        },
+        {
+          "name": "Cryo DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2019.085
+        },
+        {
+          "name": "DEF",
+          "value": 126.72
+        },
+        {
+          "name": "ATK",
+          "value": 44.813
+        },
+        {
+          "name": "Cryo DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2444.986
+        },
+        {
+          "name": "DEF",
+          "value": 153.45
+        },
+        {
+          "name": "ATK",
+          "value": 54.266
+        },
+        {
+          "name": "Cryo DMG",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2870.887
+        },
+        {
+          "name": "DEF",
+          "value": 180.18
+        },
+        {
+          "name": "ATK",
+          "value": 63.718
+        },
+        {
+          "name": "Cryo DMG",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104164,
+          "name": "Shivada Jade Gemstone",
+          "icon": "UI_ItemIcon_104164",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 15011,
+  "name": "Prayers for Wisdom",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15011_3",
+  "pieces": [
+    {
+      "type": "Circlet",
+      "name": "Tiara of Thunder",
+      "icon": "UI_RelicIcon_15011_3",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 1,
+      "description": "Affected by Electro for 40% less time."
+    }
+  ]
+}

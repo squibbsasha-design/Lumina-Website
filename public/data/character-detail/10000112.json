@@ -1,0 +1,4085 @@
+{
+  "id": 10000112,
+  "name": "Escoffier",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "icon": "UI_AvatarIcon_Escoffier",
+  "splash": "UI_Gacha_AvatarImg_Escoffier",
+  "description": "",
+  "welcome": "Well met. I am Escoffier, Patissiere Supreme and master of precision gastronomy. As an esteemed guest of the divine, you deserve the finest cuisine Teyvat has to offer. I hope my work is to your satisfaction.\nIf you have an interest in the culinary arts, allow me to introduce you to the wonderful world of haute cuisine. I just hope you're mentally prepared for the undertaking. I don't tolerate a quitter.",
+  "welcomeVoice": 0,
+  "specialDish": {
+    "id": 108815,
+    "name": "Gateau Debord: Magnifique",
+    "icon": "UI_ItemIcon_108802",
+    "rarity": 4,
+    "description": "Escoffier's specialty. Its lavish appearance is even more dazzling than any gateau you've seen before. It has an aura that captivates at first glance and a taste that is impossible not to love, like a soft, warm blanket that envelops every tastebud and suffuses your body with joy... Without a doubt, Escoffier's culinary talents have quietly reached new heights.",
+    "effect": "Increases all party members' ATK by 384 and CRIT Rate by 14% for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 1039.1,
+    "atk": 27,
+    "def": 57,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_A_03",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 11231,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.51551,
+            0.475933,
+            0.329995,
+            0.403327,
+            1.15412,
+            25,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.55747,
+            0.514671,
+            0.356855,
+            0.436156,
+            1.24806,
+            25,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104341,
+              "name": "Teachings of Justice",
+              "icon": "UI_ItemIcon_104341",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112083,
+              "name": "Meshing Gear",
+              "icon": "UI_ItemIcon_112083",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.59943,
+            0.55341,
+            0.383715,
+            0.468985,
+            1.342,
+            25,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.659373,
+            0.608751,
+            0.422087,
+            0.515884,
+            1.4762,
+            25,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.701333,
+            0.64749,
+            0.448947,
+            0.548712,
+            1.57014,
+            25,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.749287,
+            0.691762,
+            0.479644,
+            0.586231,
+            1.6775,
+            25,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.815225,
+            0.752638,
+            0.521852,
+            0.63782,
+            1.82512,
+            25,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.881162,
+            0.813513,
+            0.564061,
+            0.689408,
+            1.97274,
+            25,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.947099,
+            0.874388,
+            0.60627,
+            0.740996,
+            2.12036,
+            25,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.019031,
+            0.940797,
+            0.652316,
+            0.797274,
+            2.2814,
+            25,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.090963,
+            1.007206,
+            0.698361,
+            0.853553,
+            2.44244,
+            25,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.162894,
+            1.073615,
+            0.744407,
+            0.909831,
+            2.60348,
+            25,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.234826,
+            1.140025,
+            0.790453,
+            0.966109,
+            2.76452,
+            25,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.306757,
+            1.206434,
+            0.836499,
+            1.022387,
+            2.92556,
+            25,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.378689,
+            1.272843,
+            0.882544,
+            1.078666,
+            3.0866,
+            25,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_S_Escoffier_01",
+      "cdTime": 15,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 11232,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.504,
+            1.2,
+            20,
+            0.336,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5418,
+            1.29,
+            20,
+            0.3612,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104341,
+              "name": "Teachings of Justice",
+              "icon": "UI_ItemIcon_104341",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112083,
+              "name": "Meshing Gear",
+              "icon": "UI_ItemIcon_112083",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5796,
+            1.38,
+            20,
+            0.3864,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.63,
+            1.5,
+            20,
+            0.42,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6678,
+            1.59,
+            20,
+            0.4452,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7056,
+            1.68,
+            20,
+            0.4704,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.756,
+            1.8,
+            20,
+            0.504,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8064,
+            1.92,
+            20,
+            0.5376,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8568,
+            2.04,
+            20,
+            0.5712,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9072,
+            2.16,
+            20,
+            0.6048,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9576,
+            2.28,
+            20,
+            0.6384,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.008,
+            2.4,
+            20,
+            0.672,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.071,
+            2.55,
+            20,
+            0.714,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.134,
+            2.7,
+            20,
+            0.756,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.197,
+            2.85,
+            20,
+            0.798,
+            10,
+            15,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_E_Escoffier_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 11239,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.928,
+            1.72032,
+            1078.5255,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.3726,
+            1.849344,
+            1186.3931,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104341,
+              "name": "Teachings of Justice",
+              "icon": "UI_ItemIcon_104341",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112083,
+              "name": "Meshing Gear",
+              "icon": "UI_ItemIcon_112083",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.8172,
+            1.978368,
+            1303.2495,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.41,
+            2.1504,
+            1429.095,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.8546,
+            2.279424,
+            1563.9294,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            8.2992,
+            2.408448,
+            1707.7528,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112084,
+              "name": "Mechanical Spur Gear",
+              "icon": "UI_ItemIcon_112084",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            8.892,
+            2.58048,
+            1860.5652,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            9.4848,
+            2.752512,
+            2022.3665,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            10.0776,
+            2.924544,
+            2193.1567,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            10.6704,
+            3.096576,
+            2372.936,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112085,
+              "name": "Artificed Dynamic Gear",
+              "icon": "UI_ItemIcon_112085",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113068,
+              "name": "Eroded Horn",
+              "icon": "UI_ItemIcon_113068",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            11.2632,
+            3.268608,
+            2561.704,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            11.856,
+            3.44064,
+            2759.4614,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            12.597,
+            3.65568,
+            2966.2075,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            13.338,
+            3.87072,
+            3181.9426,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            14.079,
+            4.08576,
+            3406.6665,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104151,
+        "name": "Vayuda Turquoise Sliver",
+        "icon": "UI_ItemIcon_104151",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104154,
+        "name": "Vayuda Turquoise Gemstone",
+        "icon": "UI_ItemIcon_104154",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113068,
+          "name": "Eroded Horn",
+          "icon": "UI_ItemIcon_113068",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_08",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_01"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_02"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_U_Escoffier_01"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_03"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_U_Escoffier_02"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Escoffier_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 890.95
+        },
+        {
+          "name": "DEF",
+          "value": 48.838
+        },
+        {
+          "name": "ATK",
+          "value": 23.148
+        }
+      ],
+      "materials": [
+        {
+          "id": 104151,
+          "name": "Vayuda Turquoise Sliver",
+          "icon": "UI_ItemIcon_104151",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1523.994
+        },
+        {
+          "name": "DEF",
+          "value": 83.538
+        },
+        {
+          "name": "ATK",
+          "value": 39.594
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2368.053
+        },
+        {
+          "name": "DEF",
+          "value": 129.805
+        },
+        {
+          "name": "ATK",
+          "value": 61.524
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3001.096
+        },
+        {
+          "name": "DEF",
+          "value": 164.506
+        },
+        {
+          "name": "ATK",
+          "value": 77.971
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3634.14
+        },
+        {
+          "name": "DEF",
+          "value": 199.206
+        },
+        {
+          "name": "ATK",
+          "value": 94.417
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4267.184
+        },
+        {
+          "name": "DEF",
+          "value": 233.906
+        },
+        {
+          "name": "ATK",
+          "value": 110.864
+        }
+      ],
+      "materials": [
+        {
+          "id": 104154,
+          "name": "Vayuda Turquoise Gemstone",
+          "icon": "UI_ItemIcon_104154",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

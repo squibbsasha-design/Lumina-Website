@@ -1,0 +1,263 @@
+{
+  "id": 12431,
+  "name": "Earth Shaker",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Isikhulu",
+  "description": "A heavy blade that people claim was beloved by the hero known as the Firethief. They say that even the Lord of Cinder Keep's flames could not burn it away.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Oath of Qhapaq Nan",
+      "description": "After a party member triggers a Pyro-related reaction, the equipping character's Elemental Skill DMG is increased by 16% for 8s. This effect can be triggered even when the triggering party member is not on the field.",
+      "values": [
+        0.16,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Oath of Qhapaq Nan",
+      "description": "After a party member triggers a Pyro-related reaction, the equipping character's Elemental Skill DMG is increased by 20% for 8s. This effect can be triggered even when the triggering party member is not on the field.",
+      "values": [
+        0.2,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Oath of Qhapaq Nan",
+      "description": "After a party member triggers a Pyro-related reaction, the equipping character's Elemental Skill DMG is increased by 24% for 8s. This effect can be triggered even when the triggering party member is not on the field.",
+      "values": [
+        0.24,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Oath of Qhapaq Nan",
+      "description": "After a party member triggers a Pyro-related reaction, the equipping character's Elemental Skill DMG is increased by 28% for 8s. This effect can be triggered even when the triggering party member is not on the field.",
+      "values": [
+        0.28,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Oath of Qhapaq Nan",
+      "description": "After a party member triggers a Pyro-related reaction, the equipping character's Elemental Skill DMG is increased by 32% for 8s. This effect can be triggered even when the triggering party member is not on the field.",
+      "values": [
+        0.32,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114061,
+          "name": "Blazing Sacrificial Heart's Terror",
+          "icon": "UI_ItemIcon_114061",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112110,
+          "name": "Ignited Stone",
+          "icon": "UI_ItemIcon_112110",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112110,
+          "name": "Ignited Stone",
+          "icon": "UI_ItemIcon_112110",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112111,
+          "name": "Ignited Seed of Life",
+          "icon": "UI_ItemIcon_112111",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112111,
+          "name": "Ignited Seed of Life",
+          "icon": "UI_ItemIcon_112111",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112112,
+          "name": "Ignited Seeing Eye",
+          "icon": "UI_ItemIcon_112112",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114064,
+          "name": "Blazing Sacrificial Heart's Splendor",
+          "icon": "UI_ItemIcon_114064",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112112,
+          "name": "Ignited Seeing Eye",
+          "icon": "UI_ItemIcon_112112",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

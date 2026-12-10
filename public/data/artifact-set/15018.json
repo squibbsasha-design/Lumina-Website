@@ -1,0 +1,48 @@
+{
+  "id": 15018,
+  "name": "Pale Flame",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15018_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Surpassing Cup",
+      "icon": "UI_RelicIcon_15018_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Wise Doctor's Pinion",
+      "icon": "UI_RelicIcon_15018_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Mocking Mask",
+      "icon": "UI_RelicIcon_15018_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Stainless Bloom",
+      "icon": "UI_RelicIcon_15018_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Moment of Cessation",
+      "icon": "UI_RelicIcon_15018_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Physical DMG is increased by 25%."
+    },
+    {
+      "pieces": 4,
+      "description": "When an Elemental Skill hits an opponent, ATK is increased by 9% for 7s. This effect stacks up to 2 times and can be triggered once every 0.3s. Once 2 stacks are reached, the 2-set effect is increased by 100%."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 10013,
+  "name": "Traveling Doctor",
+  "rarity": 4,
+  "icon": "UI_RelicIcon_10013_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Traveling Doctor's Medicine Pot",
+      "icon": "UI_RelicIcon_10013_1",
+      "rarity": 4
+    },
+    {
+      "type": "Plume",
+      "name": "Traveling Doctor's Owl Feather",
+      "icon": "UI_RelicIcon_10013_2",
+      "rarity": 4
+    },
+    {
+      "type": "Circlet",
+      "name": "Traveling Doctor's Handkerchief",
+      "icon": "UI_RelicIcon_10013_3",
+      "rarity": 4
+    },
+    {
+      "type": "Flower",
+      "name": "Traveling Doctor's Silver Lotus",
+      "icon": "UI_RelicIcon_10013_4",
+      "rarity": 4
+    },
+    {
+      "type": "Sands",
+      "name": "Traveling Doctor's Pocket Watch",
+      "icon": "UI_RelicIcon_10013_5",
+      "rarity": 4
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Increases incoming healing by 20%."
+    },
+    {
+      "pieces": 4,
+      "description": "Using Elemental Burst restores 20% HP."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 11414,
+  "name": "Amenoma Kageuchi",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Bakufu",
+  "description": "A blade custom made for a famed samurai who could strike down a tengu warrior, known for their incredible agility, in midair.",
+  "baseAtk": {
+    "level1": 41.067,
+    "level90": 298.763
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.12,
+    "level90": 0.551
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Iwakura Succession",
+      "description": "After casting an Elemental Skill, gain 1 Succession Seed. This effect can be triggered once every 5s. The Succession Seed lasts for 30s. Up to 3 Succession Seeds may exist simultaneously. After using an Elemental Burst, all Succession Seeds are consumed and after 2s, the character regenerates 6 Energy for each seed consumed.",
+      "values": [
+        30,
+        3,
+        5,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Iwakura Succession",
+      "description": "After casting an Elemental Skill, gain 1 Succession Seed. This effect can be triggered once every 5s. The Succession Seed lasts for 30s. Up to 3 Succession Seeds may exist simultaneously. After using an Elemental Burst, all Succession Seeds are consumed and after 2s, the character regenerates 7.5 Energy for each seed consumed.",
+      "values": [
+        30,
+        3,
+        5,
+        7.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Iwakura Succession",
+      "description": "After casting an Elemental Skill, gain 1 Succession Seed. This effect can be triggered once every 5s. The Succession Seed lasts for 30s. Up to 3 Succession Seeds may exist simultaneously. After using an Elemental Burst, all Succession Seeds are consumed and after 2s, the character regenerates 9 Energy for each seed consumed.",
+      "values": [
+        30,
+        3,
+        5,
+        9,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Iwakura Succession",
+      "description": "After casting an Elemental Skill, gain 1 Succession Seed. This effect can be triggered once every 5s. The Succession Seed lasts for 30s. Up to 3 Succession Seeds may exist simultaneously. After using an Elemental Burst, all Succession Seeds are consumed and after 2s, the character regenerates 10.5 Energy for each seed consumed.",
+      "values": [
+        30,
+        3,
+        5,
+        10.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Iwakura Succession",
+      "description": "After casting an Elemental Skill, gain 1 Succession Seed. This effect can be triggered once every 5s. The Succession Seed lasts for 30s. Up to 3 Succession Seeds may exist simultaneously. After using an Elemental Burst, all Succession Seeds are consumed and after 2s, the character regenerates 12 Energy for each seed consumed.",
+      "values": [
+        30,
+        3,
+        5,
+        12,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114025,
+          "name": "Coral Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114025",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112047,
+          "name": "Chaos Gear",
+          "icon": "UI_ItemIcon_112047",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114026,
+          "name": "Jeweled Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114026",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112047,
+          "name": "Chaos Gear",
+          "icon": "UI_ItemIcon_112047",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114026,
+          "name": "Jeweled Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114026",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112048,
+          "name": "Chaos Axis",
+          "icon": "UI_ItemIcon_112048",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114027,
+          "name": "Jade Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114027",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112048,
+          "name": "Chaos Axis",
+          "icon": "UI_ItemIcon_112048",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114027,
+          "name": "Jade Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114027",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112049,
+          "name": "Chaos Oculus",
+          "icon": "UI_ItemIcon_112049",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114028,
+          "name": "Golden Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114028",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112049,
+          "name": "Chaos Oculus",
+          "icon": "UI_ItemIcon_112049",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

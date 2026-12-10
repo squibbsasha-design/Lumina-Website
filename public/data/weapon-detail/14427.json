@@ -1,0 +1,263 @@
+{
+  "id": 14427,
+  "name": "Ash-Graven Drinking Horn",
+  "rarity": 4,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_ConchSprayer",
+  "description": "A ritual vessel passed down amongst the Meztli. They say that this was once a treasure much-valued, yet never used, by the hero \"Giant\" Tupac.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.09,
+    "level90": 0.413
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Tupac's Grip",
+      "description": "When an attack hits an opponent, deal AoE DMG equal to 40% of Max HP at the target location. This effect can be triggered once every 15s.",
+      "values": [
+        0.4,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Tupac's Grip",
+      "description": "When an attack hits an opponent, deal AoE DMG equal to 50% of Max HP at the target's location. This effect can be triggered once every 15s.",
+      "values": [
+        0.5,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Tupac's Grip",
+      "description": "When an attack hits an opponent, deal AoE DMG equal to 60% of Max HP at the target's location. This effect can be triggered once every 15s.",
+      "values": [
+        0.6,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Tupac's Grip",
+      "description": "When an attack hits an opponent, deal AoE DMG equal to 70% of Max HP at the target's location. This effect can be triggered once every 15s.",
+      "values": [
+        0.7,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Tupac's Grip",
+      "description": "When an attack hits an opponent, deal AoE DMG equal to 80% of Max HP at the target's location. This effect can be triggered once every 15s.",
+      "values": [
+        0.8,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114069,
+          "name": "Night-Wind's Mystic Consideration",
+          "icon": "UI_ItemIcon_114069",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112113,
+          "name": "Axis of the Secret Source",
+          "icon": "UI_ItemIcon_112113",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114070,
+          "name": "Night-Wind's Mystic Premonition",
+          "icon": "UI_ItemIcon_114070",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112113,
+          "name": "Axis of the Secret Source",
+          "icon": "UI_ItemIcon_112113",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114070,
+          "name": "Night-Wind's Mystic Premonition",
+          "icon": "UI_ItemIcon_114070",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112114,
+          "name": "Sheath of the Secret Source",
+          "icon": "UI_ItemIcon_112114",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114071,
+          "name": "Night-Wind's Mystic Augury",
+          "icon": "UI_ItemIcon_114071",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112114,
+          "name": "Sheath of the Secret Source",
+          "icon": "UI_ItemIcon_112114",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114071,
+          "name": "Night-Wind's Mystic Augury",
+          "icon": "UI_ItemIcon_114071",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112115,
+          "name": "Heart of the Secret Source",
+          "icon": "UI_ItemIcon_112115",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114072,
+          "name": "Night-Wind's Mystic Revelation",
+          "icon": "UI_ItemIcon_114072",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112115,
+          "name": "Heart of the Secret Source",
+          "icon": "UI_ItemIcon_112115",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 15003,
+  "name": "Wanderer's Troupe",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15003_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Wanderer's String-Kettle",
+      "icon": "UI_RelicIcon_15003_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Bard's Arrow Feather",
+      "icon": "UI_RelicIcon_15003_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Conductor's Top Hat",
+      "icon": "UI_RelicIcon_15003_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Troupe's Dawnlight",
+      "icon": "UI_RelicIcon_15003_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Concert's Final Hour",
+      "icon": "UI_RelicIcon_15003_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Increases Elemental Mastery by 80."
+    },
+    {
+      "pieces": 4,
+      "description": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
+    }
+  ]
+}

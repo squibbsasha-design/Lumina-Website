@@ -1,0 +1,4105 @@
+{
+  "id": 10000093,
+  "name": "Xianyun",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Liuyun",
+  "splash": "UI_Gacha_AvatarImg_Liuyun",
+  "description": "One of the Mighty and Illuminated Adepti of Jueyun, known as \"Cloud Retainer.\" Expert in all kinds of mechanical contraptions, her heart now turns towards the affairs of the mortal world, through which she walks under the name \"Xianyun.\"",
+  "welcome": "What? A cursory change in one's appearance, and you barely recognize me? Hah, then let one dispel any doubt — one is in all things unconstrained and unabashed, free to live as one pleases, go where one desires, and journey with whomsoever one wishes. Nevertheless, ahem... In light of one's considerable renown... please call me \"Xianyun\" in public.",
+  "welcomeVoice": "1006",
+  "specialDish": {
+    "id": 108643,
+    "name": "Braised Meatball",
+    "icon": "UI_ItemIcon_108643",
+    "rarity": 3,
+    "description": "A classic Liyue dish. Fatty and lean chunks of meat are mixed with crunchy bamboo shoots before being kneaded into a ball, fried, and then boiled. The finished dish is very popular, finding a place at home meals or banquets alike.",
+    "effect": "Increases all party members' ATK by 194 for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 810.3,
+    "atk": 26.1,
+    "def": 44.6,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Word of Wind and Flower",
+      "description": "Normal Attack\\nSummons swirling winds to perform up to 4 attacks, dealing Anemo DMG.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina and launches a Breeze Bolt in a straight line that deals Anemo DMG to opponents along its path.\\n\\nPlunging Attack\\nGathers the power of Anemo and plunges towards the ground from mid-air, damaging all opponents in her path. Deals AoE Anemo DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 9331,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.403024,
+            0.388552,
+            0.488776,
+            0.649168,
+            1.2312,
+            50,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.433251,
+            0.417693,
+            0.525434,
+            0.697856,
+            1.32354,
+            50,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.463478,
+            0.446835,
+            0.562092,
+            0.746543,
+            1.41588,
+            50,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.50378,
+            0.48569,
+            0.61097,
+            0.81146,
+            1.539,
+            50,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.534007,
+            0.514831,
+            0.647628,
+            0.860148,
+            1.63134,
+            50,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.564234,
+            0.543973,
+            0.684286,
+            0.908835,
+            1.72368,
+            50,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.604536,
+            0.582828,
+            0.733164,
+            0.973752,
+            1.8468,
+            50,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.644838,
+            0.621683,
+            0.782042,
+            1.038669,
+            1.96992,
+            50,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.685141,
+            0.660538,
+            0.830919,
+            1.103586,
+            2.09304,
+            50,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.725443,
+            0.699394,
+            0.879797,
+            1.168502,
+            2.21616,
+            50,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.765746,
+            0.738249,
+            0.928674,
+            1.233419,
+            2.33928,
+            50,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.806048,
+            0.777104,
+            0.977552,
+            1.298336,
+            2.4624,
+            50,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.856426,
+            0.825673,
+            1.038649,
+            1.379482,
+            2.6163,
+            50,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.906804,
+            0.874242,
+            1.099746,
+            1.460628,
+            2.7702,
+            50,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.957182,
+            0.922811,
+            1.160843,
+            1.541774,
+            2.9241,
+            50,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "White Clouds at Dawn",
+      "description": "Xianyun enters the Cloud Transmogrification state, in which she will not take Fall DMG, and uses Skyladder once.\\nIn this state, her Plunging Attack will be converted into Driftcloud Wave instead, which deals AoE Anemo DMG and ends the Cloud Transmogrification state. This DMG is considered Plunging Attack DMG.\\nEach use of Skyladder while in this state increases the DMG and AoE of the next Driftcloud Wave used.\\n\\nSkyladder\\nCan be used while in mid-air. Xianyun leaps forward, dealing Anemo DMG to targets along her path.\\nDuring each Cloud Transmogrification state Xianyun enters, Skyladder may be used up to 3 times and only 1 instance of Skyladder DMG can be dealt to any one opponent.\\nIf Skyladder is not used again in a short period, the Cloud Transmogrification state will be canceled.\\n\\nIf Xianyun does not use Driftcloud Wave while in this state, the next CD of White Clouds at Dawn will be decreased by 3s.\\n\\nDo not shake Cloud Retainer's hand too tightly; cranes are quite adept at gripping.",
+      "icon": "Skill_S_Liuyun_01",
+      "cdTime": 12,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 9332,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.248,
+            1.16,
+            1.48,
+            3.376,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2666,
+            1.247,
+            1.591,
+            3.6292,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2852,
+            1.334,
+            1.702,
+            3.8824,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.31,
+            1.45,
+            1.85,
+            4.22,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3286,
+            1.537,
+            1.961,
+            4.4732,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3472,
+            1.624,
+            2.072,
+            4.7264,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.372,
+            1.74,
+            2.22,
+            5.064,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3968,
+            1.856,
+            2.368,
+            5.4016,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4216,
+            1.972,
+            2.516,
+            5.7392,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4464,
+            2.088,
+            2.664,
+            6.0768,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4712,
+            2.204,
+            2.812,
+            6.4144,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.496,
+            2.32,
+            2.96,
+            6.752,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.527,
+            2.465,
+            3.145,
+            7.174,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.558,
+            2.61,
+            3.33,
+            7.596,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F2P}",
+            "Driftcloud Wave DMG|{param2:F1P}/{param3:F1P}/{param4:F1P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.589,
+            2.755,
+            3.515,
+            8.018,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Stars Gather at Dusk",
+      "description": "Brings forth a sacred breeze that deals AoE Anemo DMG and heals all nearby characters based on Xianyun's ATK. It will also summon the \"Starwicker\" mechanism.\\n\\nStarwicker\\n·Continuously follows the active character and periodically heals all nearby party members based on Xianyun's ATK.\\n·Starts with 8 stacks of Adeptal Assistance. While Adeptal Assistance is active, nearby active characters in the party will have their jump height increased.\\n·When the active character completes a Plunging Attack, Starwicker will consume 1 stack of Adeptal Assistance and deal AoE Anemo DMG.\\nOnly 1 Starwicker can exist simultaneously.\\n\\nThis is the newest invention in the \"Lunastar Artifices\" series, of which previous creations include the Supreme Cuisine Machine, the Snowdrift Mechanism, the Supreme Housekeeping Machine, the Floating Toting Device, and the Bloom Pruner. This series was intended for young humans Cloud Retainer held in great esteem, and so was not designed with a certain half-adeptus in mind. However, when offered Starwicker, a certain female disciple of hers had these emotionless words to say: \"No thank you.\"\\nCloud Retainer thus had no choice but to keep it herself.",
+      "icon": "Skill_E_Liuyun_01",
+      "cdTime": 18,
+      "costElemVal": 70,
+      "costStamina": 0,
+      "proudSkillGroupId": 9339,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.08,
+            0.392,
+            577.7816,
+            0.9216,
+            269.6314,
+            0.43008,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.161,
+            0.4214,
+            635.5678,
+            0.99072,
+            296.59833,
+            0.462336,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.242,
+            0.4508,
+            698.1695,
+            1.05984,
+            325.81244,
+            0.494592,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.35,
+            0.49,
+            765.58673,
+            1.152,
+            357.2738,
+            0.5376,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.431,
+            0.5194,
+            837.8195,
+            1.22112,
+            390.98242,
+            0.569856,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.512,
+            0.5488,
+            914.86774,
+            1.29024,
+            426.9383,
+            0.602112,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.62,
+            0.588,
+            996.7315,
+            1.3824,
+            465.1414,
+            0.64512,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.728,
+            0.6272,
+            1083.4108,
+            1.47456,
+            505.5917,
+            0.688128,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.836,
+            0.6664,
+            1174.9056,
+            1.56672,
+            548.2893,
+            0.731136,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.944,
+            0.7056,
+            1271.216,
+            1.65888,
+            593.23413,
+            0.774144,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113055,
+              "name": "Lightless Eye of the Maelstrom",
+              "icon": "UI_ItemIcon_113055",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.052,
+            0.7448,
+            1372.3418,
+            1.75104,
+            640.42615,
+            0.817152,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.16,
+            0.784,
+            1478.2831,
+            1.8432,
+            689.8655,
+            0.86016,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.295,
+            0.833,
+            1589.04,
+            1.9584,
+            741.552,
+            0.91392,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.43,
+            0.882,
+            1704.6124,
+            2.0736,
+            795.4858,
+            0.96768,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "Starwicker DMG|{param2:F1P}",
+            "Healing|{param4:F1P} ATK+{param3:I}",
+            "Continuous Healing|{param6:F1P} ATK+{param5:I}",
+            "Duration|{param9:F1}s",
+            "CD|{param10:F1}s",
+            "Energy Cost|{param11:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.565,
+            0.931,
+            1825.0002,
+            2.1888,
+            851.6668,
+            1.02144,
+            2.5,
+            8,
+            16,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104151,
+        "name": "Vayuda Turquoise Sliver",
+        "icon": "UI_ItemIcon_104151",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101241,
+        "name": "Clearwater Jade",
+        "icon": "UI_ItemIcon_101241",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112008,
+        "name": "Divining Scroll",
+        "icon": "UI_ItemIcon_112008",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113058,
+        "name": "Cloudseam Scale",
+        "icon": "UI_ItemIcon_113058",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101241,
+        "name": "Clearwater Jade",
+        "icon": "UI_ItemIcon_101241",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112008,
+        "name": "Divining Scroll",
+        "icon": "UI_ItemIcon_112008",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113058,
+        "name": "Cloudseam Scale",
+        "icon": "UI_ItemIcon_113058",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101241,
+        "name": "Clearwater Jade",
+        "icon": "UI_ItemIcon_101241",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112009,
+        "name": "Sealed Scroll",
+        "icon": "UI_ItemIcon_112009",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113058,
+        "name": "Cloudseam Scale",
+        "icon": "UI_ItemIcon_113058",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101241,
+        "name": "Clearwater Jade",
+        "icon": "UI_ItemIcon_101241",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112009,
+        "name": "Sealed Scroll",
+        "icon": "UI_ItemIcon_112009",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113058,
+        "name": "Cloudseam Scale",
+        "icon": "UI_ItemIcon_113058",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101241,
+        "name": "Clearwater Jade",
+        "icon": "UI_ItemIcon_101241",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112010,
+        "name": "Forbidden Curse Scroll",
+        "icon": "UI_ItemIcon_112010",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104154,
+        "name": "Vayuda Turquoise Gemstone",
+        "icon": "UI_ItemIcon_104154",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113058,
+        "name": "Cloudseam Scale",
+        "icon": "UI_ItemIcon_113058",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101241,
+        "name": "Clearwater Jade",
+        "icon": "UI_ItemIcon_101241",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112010,
+        "name": "Forbidden Curse Scroll",
+        "icon": "UI_ItemIcon_112010",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113055,
+          "name": "Lightless Eye of the Maelstrom",
+          "icon": "UI_ItemIcon_113055",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Galefeather Pursuit",
+      "description": "Each opponent hit by Driftcloud Waves from White Clouds at Dawn will grant all nearby party members 1 stack of Storm Pinion for 20s. Max 4 stacks. These will cause the characters' Plunging Attack CRIT Rate to increase by 4%/6%/8%/10% respectively.\\nEach Storm Pinion created by hitting an opponent has an independent duration.",
+      "icon": "UI_Talent_S_Liuyun_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Consider, the Adeptus in Her Realm",
+      "description": "When the Starwicker created by Stars Gather at Dusk has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 200% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 9,000.\\nEach Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.",
+      "icon": "UI_Talent_S_Liuyun_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Crane Form",
+      "description": "Increases gliding SPD for your own party members by 15%.\\nNot stackable with Passive Talents that provide the exact same effects.",
+      "icon": "UI_Talent_S_Liuyun_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Purifying Wind",
+      "description": "White Clouds at Dawn gains 1 additional charge.",
+      "icon": "UI_Talent_S_Liuyun_01"
+    },
+    {
+      "name": "Aloof From the World",
+      "description": "After using a Skyladder from White Clouds at Dawn, Xianyun's ATK will be increased by 20% for 15s.\\nAdditionally, the effects of the Passive Talent \"Consider, the Adeptus in Her Realm\" will be enhanced: When the Starwicker created by Stars Gather at Dusk has Adeptal Assistance stacks, nearby active characters' Plunging Attack shockwave DMG will be increased by 400% of Xianyun's ATK. The maximum DMG increase that can be achieved this way is 18,000.\\nEach Plunging Attack shockwave DMG instance can only apply this increased DMG effect to a single opponent. Each character can trigger this effect once every 0.4s.\\nYou must first unlock the Passive Talent \"Consider, the Adeptus in Her Realm.\"",
+      "icon": "UI_Talent_S_Liuyun_02"
+    },
+    {
+      "name": "Creations of Star and Moon",
+      "description": "Increases the Level of Stars Gather at Dusk by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Liuyun_02"
+    },
+    {
+      "name": "Mystery Millet Gourmet",
+      "description": "After using Skyladder 1/2/3 times during one White Clouds at Dawn Cloud Transmogrification state, when a Driftcloud Wave unleashed during that instance hits an opponent, it will heal all nearby party members for 50%/80%/150% of Xianyun's ATK. This effect can be triggered once every 5s.",
+      "icon": "UI_Talent_S_Liuyun_03"
+    },
+    {
+      "name": "Astride Rose-Colored Clouds",
+      "description": "Increases the Level of White Clouds at Dawn by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Liuyun_01"
+    },
+    {
+      "name": "They Call Her Cloud Retainer",
+      "description": "After Xianyun uses 1/2/3 Skyladders within one Cloud Transmogrification caused by White Clouds at Dawn, the CRIT DMG of a Driftcloud Wave created in this instance of Cloud Transmogrification will be increased by 15%/35%/70%.\\nWithin 16s after Xianyun has used Stars Gather at Dusk, White Clouds at Dawn will not enter CD. This effect will be canceled once she has used White Clouds at Dawn 8 times.",
+      "icon": "UI_Talent_S_Liuyun_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 694.778
+        },
+        {
+          "name": "DEF",
+          "value": 38.219
+        },
+        {
+          "name": "ATK",
+          "value": 22.349
+        }
+      ],
+      "materials": [
+        {
+          "id": 104151,
+          "name": "Vayuda Turquoise Sliver",
+          "icon": "UI_ItemIcon_104151",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101241,
+          "name": "Clearwater Jade",
+          "icon": "UI_ItemIcon_101241",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1188.436
+        },
+        {
+          "name": "DEF",
+          "value": 65.374
+        },
+        {
+          "name": "ATK",
+          "value": 38.229
+        },
+        {
+          "name": "ATK",
+          "value": 0.072
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113058,
+          "name": "Cloudseam Scale",
+          "icon": "UI_ItemIcon_113058",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101241,
+          "name": "Clearwater Jade",
+          "icon": "UI_ItemIcon_101241",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1846.646
+        },
+        {
+          "name": "DEF",
+          "value": 101.581
+        },
+        {
+          "name": "ATK",
+          "value": 59.402
+        },
+        {
+          "name": "ATK",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113058,
+          "name": "Cloudseam Scale",
+          "icon": "UI_ItemIcon_113058",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101241,
+          "name": "Clearwater Jade",
+          "icon": "UI_ItemIcon_101241",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2340.304
+        },
+        {
+          "name": "DEF",
+          "value": 128.736
+        },
+        {
+          "name": "ATK",
+          "value": 75.282
+        },
+        {
+          "name": "ATK",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113058,
+          "name": "Cloudseam Scale",
+          "icon": "UI_ItemIcon_113058",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101241,
+          "name": "Clearwater Jade",
+          "icon": "UI_ItemIcon_101241",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2833.962
+        },
+        {
+          "name": "DEF",
+          "value": 155.891
+        },
+        {
+          "name": "ATK",
+          "value": 91.162
+        },
+        {
+          "name": "ATK",
+          "value": 0.216
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113058,
+          "name": "Cloudseam Scale",
+          "icon": "UI_ItemIcon_113058",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101241,
+          "name": "Clearwater Jade",
+          "icon": "UI_ItemIcon_101241",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3327.62
+        },
+        {
+          "name": "DEF",
+          "value": 183.047
+        },
+        {
+          "name": "ATK",
+          "value": 107.041
+        },
+        {
+          "name": "ATK",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104154,
+          "name": "Vayuda Turquoise Gemstone",
+          "icon": "UI_ItemIcon_104154",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113058,
+          "name": "Cloudseam Scale",
+          "icon": "UI_ItemIcon_113058",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101241,
+          "name": "Clearwater Jade",
+          "icon": "UI_ItemIcon_101241",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

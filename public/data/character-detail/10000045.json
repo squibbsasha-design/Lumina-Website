@@ -1,0 +1,4105 @@
+{
+  "id": 10000045,
+  "name": "Rosaria",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "icon": "UI_AvatarIcon_Rosaria",
+  "splash": "UI_Gacha_AvatarImg_Rosaria",
+  "description": "A sister of the church, though you wouldn't know it if it weren't for her attire. Known for her sharp, cold words and manner, she often works alone.",
+  "welcome": "Listen disciple, if you've got a problem you can't handle, then I'm the one for the job. But if you're looking for prayer, you'd better find some other Sister\\n...Huh? You're not a disciple?",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108032,
+    "name": "Sweet Madame",
+    "icon": "UI_ItemIcon_Recipe_1004",
+    "rarity": 2,
+    "description": "Honey-roasted fowl. The honey and sweet flowers come together to complement the tender fowl meat.",
+    "effect": "Restores 22% of Max HP and an additional 1,200 HP to the selected character."
+  },
+  "baseStats": {
+    "hp": 1030.3,
+    "atk": 20.1,
+    "def": 59.5,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Spear of the Church",
+      "description": "Normal Attack\\nPerforms up to 5 consecutive spear strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_03",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 4531,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5246,
+            0.516,
+            0.3182,
+            0.6966,
+            0.41624,
+            0.43,
+            1.3674,
+            25,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5673,
+            0.558,
+            0.3441,
+            0.7533,
+            0.45012,
+            0.465,
+            1.4787,
+            25,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.61,
+            0.6,
+            0.37,
+            0.81,
+            0.484,
+            0.5,
+            1.59,
+            25,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.671,
+            0.66,
+            0.407,
+            0.891,
+            0.5324,
+            0.55,
+            1.749,
+            25,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7137,
+            0.702,
+            0.4329,
+            0.9477,
+            0.56628,
+            0.585,
+            1.8603,
+            25,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7625,
+            0.75,
+            0.4625,
+            1.0125,
+            0.605,
+            0.625,
+            1.9875,
+            25,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8296,
+            0.816,
+            0.5032,
+            1.1016,
+            0.65824,
+            0.68,
+            2.1624,
+            25,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8967,
+            0.882,
+            0.5439,
+            1.1907,
+            0.71148,
+            0.735,
+            2.3373,
+            25,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9638,
+            0.948,
+            0.5846,
+            1.2798,
+            0.76472,
+            0.79,
+            2.5122,
+            25,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.037,
+            1.02,
+            0.629,
+            1.377,
+            0.8228,
+            0.85,
+            2.703,
+            25,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1102,
+            1.092,
+            0.6734,
+            1.4742,
+            0.88088,
+            0.91,
+            2.8938,
+            25,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1834,
+            1.164,
+            0.7178,
+            1.5714,
+            0.93896,
+            0.97,
+            3.0846,
+            25,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2566,
+            1.236,
+            0.7622,
+            1.6686,
+            0.99704,
+            1.03,
+            3.2754,
+            25,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3298,
+            1.308,
+            0.8066,
+            1.7658,
+            1.05512,
+            1.09,
+            3.4662,
+            25,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}×2",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "Charged Attack DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.403,
+            1.38,
+            0.851,
+            1.863,
+            1.1132,
+            1.15,
+            3.657,
+            25,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Ravaging Confession",
+      "description": "Rosaria swiftly shifts her position to appear behind her opponent, then stabs and slashes them with her polearm, dealing Cryo DMG.\\nThis ability cannot be used to travel behind opponents of a larger build.\\n\\nThose who confess to Sister Rosaria will be granted no absolution. All sinners shall be met with the piercing cold of punishment proportionate to the weight of their sins.",
+      "icon": "Skill_S_Rosaria_01",
+      "cdTime": 6,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 4532,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.584,
+            1.36,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6278,
+            1.462,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6716,
+            1.564,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.73,
+            1.7,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7738,
+            1.802,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8176,
+            1.904,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.876,
+            2.04,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9344,
+            2.176,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9928,
+            2.312,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0512,
+            2.448,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1096,
+            2.584,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.168,
+            2.72,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.241,
+            2.89,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.314,
+            3.06,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.387,
+            3.23,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Rites of Termination",
+      "description": "Rosaria's unique take on this prayer ritual: First, she swings her weapon to slash surrounding opponents; then, she summons a frigid Ice Lance that strikes the ground. Both actions deal Cryo DMG.\\nWhile active, the Ice Lance periodically releases a blast of cold air, dealing Cryo DMG to surrounding opponents.\\n\\nJudgment is such a tedious ordeal — much easier to skip that phase and get straight to the last rites. Rosaria was never very devoted to the Anemo God anyway, which makes performing them all too easy.",
+      "icon": "Skill_E_Rosaria_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 4539,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.04,
+            1.52,
+            1.32,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.118,
+            1.634,
+            1.419,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112032,
+              "name": "Recruit's Insignia",
+              "icon": "UI_ItemIcon_112032",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.196,
+            1.748,
+            1.518,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3,
+            1.9,
+            1.65,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.378,
+            2.014,
+            1.749,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.456,
+            2.128,
+            1.848,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112033,
+              "name": "Sergeant's Insignia",
+              "icon": "UI_ItemIcon_112033",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.56,
+            2.28,
+            1.98,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.664,
+            2.432,
+            2.112,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.768,
+            2.584,
+            2.244,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.872,
+            2.736,
+            2.376,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112034,
+              "name": "Lieutenant's Insignia",
+              "icon": "UI_ItemIcon_112034",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.976,
+            2.888,
+            2.508,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.08,
+            3.04,
+            2.64,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.21,
+            3.23,
+            2.805,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.34,
+            3.42,
+            2.97,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}+{param2:P}",
+            "Ice Lance DoT|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.47,
+            3.61,
+            3.135,
+            8,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104161,
+        "name": "Shivada Jade Sliver",
+        "icon": "UI_ItemIcon_104161",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100022,
+        "name": "Valberry",
+        "icon": "UI_ItemIcon_100022",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112032,
+        "name": "Recruit's Insignia",
+        "icon": "UI_ItemIcon_112032",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100022,
+        "name": "Valberry",
+        "icon": "UI_ItemIcon_100022",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112032,
+        "name": "Recruit's Insignia",
+        "icon": "UI_ItemIcon_112032",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100022,
+        "name": "Valberry",
+        "icon": "UI_ItemIcon_100022",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112033,
+        "name": "Sergeant's Insignia",
+        "icon": "UI_ItemIcon_112033",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100022,
+        "name": "Valberry",
+        "icon": "UI_ItemIcon_100022",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112033,
+        "name": "Sergeant's Insignia",
+        "icon": "UI_ItemIcon_112033",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100022,
+        "name": "Valberry",
+        "icon": "UI_ItemIcon_100022",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112034,
+        "name": "Lieutenant's Insignia",
+        "icon": "UI_ItemIcon_112034",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104164,
+        "name": "Shivada Jade Gemstone",
+        "icon": "UI_ItemIcon_104164",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100022,
+        "name": "Valberry",
+        "icon": "UI_ItemIcon_100022",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112034,
+        "name": "Lieutenant's Insignia",
+        "icon": "UI_ItemIcon_112034",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Regina Probationum",
+      "description": "When Rosaria strikes an opponent from behind using Ravaging Confession, Rosaria's CRIT Rate increases by 12% for 5s.",
+      "icon": "UI_Talent_S_Rosaria_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Shadow Samaritan",
+      "description": "Casting Rites of Termination increases CRIT Rate of all nearby party members (except Rosaria herself) by 15% of Rosaria's CRIT Rate for 10s.\\nCRIT Rate Bonus gained this way cannot exceed 15%.",
+      "icon": "UI_Talent_S_Rosaria_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Night Walk",
+      "description": "At night (18:00 – 06:00), your party members gain the Swift Stride effect: Movement SPD increased by 10%.\\nDoes not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack.",
+      "icon": "UI_Talent_Rosaria_NightRunner",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Unholy Revelation",
+      "description": "When Rosaria deals a CRIT Hit, her ATK SPD increases by 10% and her Normal Attack DMG increases by 10% for 4s.",
+      "icon": "UI_Talent_S_Rosaria_01"
+    },
+    {
+      "name": "Land Without Promise",
+      "description": "The duration of the Ice Lance created by Rites of Termination is increased by 4s.",
+      "icon": "UI_Talent_S_Rosaria_02"
+    },
+    {
+      "name": "The Wages of Sin",
+      "description": "Increases the Level of Ravaging Confession by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Rosaria_01"
+    },
+    {
+      "name": "Painful Grace",
+      "description": "Ravaging Confession's CRIT Hits regenerate 5 Energy for Rosaria.\\nCan only be triggered once each time Ravaging Confession is cast.",
+      "icon": "UI_Talent_S_Rosaria_03"
+    },
+    {
+      "name": "Last Rites",
+      "description": "Increases the Level of Rites of Termination by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Rosaria_02"
+    },
+    {
+      "name": "Divine Retribution",
+      "description": "Rites of Termination's attack decreases opponents' Physical RES by 20% for 10s.",
+      "icon": "UI_Talent_S_Rosaria_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 769.705
+        },
+        {
+          "name": "DEF",
+          "value": 44.46
+        },
+        {
+          "name": "ATK",
+          "value": 15.033
+        }
+      ],
+      "materials": [
+        {
+          "id": 104161,
+          "name": "Shivada Jade Sliver",
+          "icon": "UI_ItemIcon_104161",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100022,
+          "name": "Valberry",
+          "icon": "UI_ItemIcon_100022",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1316.6
+        },
+        {
+          "name": "DEF",
+          "value": 76.05
+        },
+        {
+          "name": "ATK",
+          "value": 25.715
+        },
+        {
+          "name": "ATK",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100022,
+          "name": "Valberry",
+          "icon": "UI_ItemIcon_100022",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2045.794
+        },
+        {
+          "name": "DEF",
+          "value": 118.17
+        },
+        {
+          "name": "ATK",
+          "value": 39.957
+        },
+        {
+          "name": "ATK",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100022,
+          "name": "Valberry",
+          "icon": "UI_ItemIcon_100022",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2592.69
+        },
+        {
+          "name": "DEF",
+          "value": 149.76
+        },
+        {
+          "name": "ATK",
+          "value": 50.638
+        },
+        {
+          "name": "ATK",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100022,
+          "name": "Valberry",
+          "icon": "UI_ItemIcon_100022",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3139.585
+        },
+        {
+          "name": "DEF",
+          "value": 181.35
+        },
+        {
+          "name": "ATK",
+          "value": 61.32
+        },
+        {
+          "name": "ATK",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100022,
+          "name": "Valberry",
+          "icon": "UI_ItemIcon_100022",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3686.48
+        },
+        {
+          "name": "DEF",
+          "value": 212.94
+        },
+        {
+          "name": "ATK",
+          "value": 72.002
+        },
+        {
+          "name": "ATK",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104164,
+          "name": "Shivada Jade Gemstone",
+          "icon": "UI_ItemIcon_104164",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100022,
+          "name": "Valberry",
+          "icon": "UI_ItemIcon_100022",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

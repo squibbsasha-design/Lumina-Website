@@ -1,0 +1,4105 @@
+{
+  "id": 10000058,
+  "name": "Yae Miko",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Yae",
+  "splash": "UI_Gacha_AvatarImg_Yae",
+  "description": "",
+  "welcome": "I am the Guuji of the Grand Narukami Shrine. The purpose of my visit is to monitor your every move, for such is the order of the shrine... Oh, come on, don't be so nervous. It's only officialese, for goodness' sake. I couldn't just go gallivanting around for no reason at all, could I? Now, come on, do something amusing for me.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108378,
+    "name": "Udon Noodles",
+    "icon": "UI_ItemIcon_108378",
+    "rarity": 2,
+    "description": "Highly springy noodles. After several rounds of rising and pulling, the result is silky smooth yet springy noodles. Unlike ramen, which prizes dense flavors, udon noodles use light flavors to heal the Inazuman soul.",
+    "effect": "Revives a character and restores 400 HP."
+  },
+  "baseStats": {
+    "hp": 807.5,
+    "atk": 26.4,
+    "def": 44.3,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Spiritfox Sin-Eater",
+      "description": "Normal Attack\\nSummons forth kitsune spirits, initiating a maximum of 3 attacks that deal Electro DMG.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to deal AoE Electro DMG after a short casting time.\\n\\nPlunging Attack\\nPlunges towards the ground from mid-air, damaging all opponents in her path with thunderous might. Deals AoE Electro DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 5831,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.396584,
+            0.385192,
+            0.568888,
+            1.428948,
+            50,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.426328,
+            0.414081,
+            0.611555,
+            1.53612,
+            50,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104326,
+              "name": "Teachings of Light",
+              "icon": "UI_ItemIcon_104326",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112044,
+              "name": "Old Handguard",
+              "icon": "UI_ItemIcon_112044",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.456072,
+            0.442971,
+            0.654221,
+            1.643291,
+            50,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.49573,
+            0.48149,
+            0.71111,
+            1.786185,
+            50,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.525474,
+            0.510379,
+            0.753777,
+            1.893357,
+            50,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.555218,
+            0.539269,
+            0.796443,
+            2.000528,
+            50,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.594876,
+            0.577788,
+            0.853332,
+            2.143423,
+            50,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.634534,
+            0.616307,
+            0.910221,
+            2.286317,
+            50,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.674193,
+            0.654826,
+            0.96711,
+            2.429212,
+            50,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.713851,
+            0.693346,
+            1.023998,
+            2.572107,
+            50,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.75351,
+            0.731865,
+            1.080887,
+            2.715002,
+            50,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.793168,
+            0.770384,
+            1.137776,
+            2.857897,
+            50,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.842741,
+            0.818533,
+            1.208887,
+            3.036515,
+            50,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.892314,
+            0.866682,
+            1.279998,
+            3.215134,
+            50,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack DMG|{param4:F1P}",
+            "Charged Attack Stamina Cost|{param5:F1}",
+            "Plunge DMG|{param6:F1P}",
+            "Low/High Plunge DMG|{param7:P}/{param8:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.941887,
+            0.914831,
+            1.351109,
+            3.393752,
+            50,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104326,
+          "name": "Teachings of Light",
+          "icon": "UI_ItemIcon_104326",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Yakan Evocation: Sesshou Sakura",
+      "description": "To Yae, such dull tasks as can be accomplished by driving spirits out need not be done personally.\\nMoves swiftly, leaving a Sesshou Sakura behind.\\n\\nSesshou Sakura\\nHas the following properties:\\n· Periodically strikes one nearby opponent with lightning, dealing Electro DMG\\n· When there are other Sesshou Sakura nearby, their level will increase, boosting the DMG dealt by these lightning strikes.\\n\\nThis skill has three charges.\\nA maximum of 3 Sesshou Sakura can exist simultaneously. The initial level of each Sesshou Sakura is 1, and the initial highest level each sakura can reach is 3. If a new Sesshou Sakura is created too close to an existing one, the existing one will be destroyed.\\n\\n\"The kitsune spirits sealed in the branches are all yakan who stooped to preying upon humans. The yakan are two grades lower than us Sky Kitsune, and so, I hardly see the problem with... asking that they do my bidding. Now, this doesn't mean that you humans should go learning from our grading systems, no indeed — and as for which of us, kitsune or human, is higher up in the pecking order... Heh, wouldn't you like to know?\"",
+      "icon": "Skill_S_Yae_01",
+      "cdTime": 4,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 5832,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.60672,
+            0.7584,
+            0.948,
+            1.185,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.652224,
+            0.81528,
+            1.0191,
+            1.273875,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104326,
+              "name": "Teachings of Light",
+              "icon": "UI_ItemIcon_104326",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112044,
+              "name": "Old Handguard",
+              "icon": "UI_ItemIcon_112044",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.697728,
+            0.87216,
+            1.0902,
+            1.36275,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7584,
+            0.948,
+            1.185,
+            1.48125,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.803904,
+            1.00488,
+            1.2561,
+            1.570125,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.849408,
+            1.06176,
+            1.3272,
+            1.659,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.91008,
+            1.1376,
+            1.422,
+            1.7775,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.970752,
+            1.21344,
+            1.5168,
+            1.896,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.031424,
+            1.28928,
+            1.6116,
+            2.0145,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.092096,
+            1.36512,
+            1.7064,
+            2.133,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.152768,
+            1.44096,
+            1.8012,
+            2.2515,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.21344,
+            1.5168,
+            1.896,
+            2.37,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.28928,
+            1.6116,
+            2.0145,
+            2.518125,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.36512,
+            1.7064,
+            2.133,
+            2.66625,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Sesshou Sakura DMG: Level 1|{param1:F1P}",
+            "Sesshou Sakura DMG: Level 2|{param2:F1P}",
+            "Sesshou Sakura DMG: Level 3|{param3:F1P}",
+            "Sesshou Sakura DMG: Level 4|{param4:F1P}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.44096,
+            1.8012,
+            2.2515,
+            2.814375,
+            14,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104326,
+          "name": "Teachings of Light",
+          "icon": "UI_ItemIcon_104326",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Great Secret Art: Tenko Kenshin",
+      "description": "Legends of \"kitsunetsuki,\" or the manifestation of a kitsune's might, are common in Inazuma's folktales. One that particularly captures the imagination is that of the Sky Kitsune, said to cause lightning to fall down upon the foes of the Grand Narukami Shrine. Summons a lightning strike, dealing AoE Electro DMG.\\nWhen she uses this skill, Yae Miko will unseal nearby Sesshou Sakura, destroying their outer forms and transforming them into Tenko Thunderbolts that descend from the skies, dealing AoE Electro DMG. Each Sesshou Sakura destroyed in this way will create one Tenko Thunderbolt.\\n\\nOnly at times like these will Yae reveal her Sky Kitsune form and wield lightning itself. None have seen the Lady Guuji's tails and lived to tell the story... so remember, as far as you are concerned, Lady Yae does not have a tail.",
+      "icon": "Skill_E_Yae_01",
+      "cdTime": 22,
+      "costElemVal": 90,
+      "costStamina": 0,
+      "proudSkillGroupId": 5839,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.6,
+            3.33816,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.795,
+            3.588522,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104326,
+              "name": "Teachings of Light",
+              "icon": "UI_ItemIcon_104326",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112044,
+              "name": "Old Handguard",
+              "icon": "UI_ItemIcon_112044",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.99,
+            3.838884,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.25,
+            4.1727,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.445,
+            4.423062,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.64,
+            4.673424,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104327,
+              "name": "Guide to Light",
+              "icon": "UI_ItemIcon_104327",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112045,
+              "name": "Kageuchi Handguard",
+              "icon": "UI_ItemIcon_112045",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.9,
+            5.00724,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.16,
+            5.341056,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.42,
+            5.674872,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.68,
+            6.008688,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104328,
+              "name": "Philosophies of Light",
+              "icon": "UI_ItemIcon_104328",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112046,
+              "name": "Famed Handguard",
+              "icon": "UI_ItemIcon_112046",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113034,
+              "name": "The Meaning of Aeons",
+              "icon": "UI_ItemIcon_113034",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.94,
+            6.342504,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.2,
+            6.67632,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.525,
+            7.09359,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.85,
+            7.51086,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Tenko Thunderbolt DMG|{param2:P}",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.175,
+            7.92813,
+            22,
+            90,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104326,
+          "name": "Teachings of Light",
+          "icon": "UI_ItemIcon_104326",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104141,
+        "name": "Vajrada Amethyst Sliver",
+        "icon": "UI_ItemIcon_104141",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101206,
+        "name": "Sea Ganoderma",
+        "icon": "UI_ItemIcon_101206",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112044,
+        "name": "Old Handguard",
+        "icon": "UI_ItemIcon_112044",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113031,
+        "name": "Dragonheir's False Fin",
+        "icon": "UI_ItemIcon_113031",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101206,
+        "name": "Sea Ganoderma",
+        "icon": "UI_ItemIcon_101206",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112044,
+        "name": "Old Handguard",
+        "icon": "UI_ItemIcon_112044",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113031,
+        "name": "Dragonheir's False Fin",
+        "icon": "UI_ItemIcon_113031",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101206,
+        "name": "Sea Ganoderma",
+        "icon": "UI_ItemIcon_101206",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112045,
+        "name": "Kageuchi Handguard",
+        "icon": "UI_ItemIcon_112045",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113031,
+        "name": "Dragonheir's False Fin",
+        "icon": "UI_ItemIcon_113031",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101206,
+        "name": "Sea Ganoderma",
+        "icon": "UI_ItemIcon_101206",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112045,
+        "name": "Kageuchi Handguard",
+        "icon": "UI_ItemIcon_112045",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113031,
+        "name": "Dragonheir's False Fin",
+        "icon": "UI_ItemIcon_113031",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101206,
+        "name": "Sea Ganoderma",
+        "icon": "UI_ItemIcon_101206",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112046,
+        "name": "Famed Handguard",
+        "icon": "UI_ItemIcon_112046",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104144,
+        "name": "Vajrada Amethyst Gemstone",
+        "icon": "UI_ItemIcon_104144",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113031,
+        "name": "Dragonheir's False Fin",
+        "icon": "UI_ItemIcon_113031",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101206,
+        "name": "Sea Ganoderma",
+        "icon": "UI_ItemIcon_101206",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112046,
+        "name": "Famed Handguard",
+        "icon": "UI_ItemIcon_112046",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104326,
+          "name": "Teachings of Light",
+          "icon": "UI_ItemIcon_104326",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104326,
+          "name": "Teachings of Light",
+          "icon": "UI_ItemIcon_104326",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104326,
+          "name": "Teachings of Light",
+          "icon": "UI_ItemIcon_104326",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104327,
+          "name": "Guide to Light",
+          "icon": "UI_ItemIcon_104327",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104328,
+          "name": "Philosophies of Light",
+          "icon": "UI_ItemIcon_104328",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113034,
+          "name": "The Meaning of Aeons",
+          "icon": "UI_ItemIcon_113034",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "The Shrine's Sacred Shade",
+      "description": "When casting Great Secret Art: Tenko Kenshin, each Sesshou Sakura destroyed resets the cooldown for 1 charge of Yakan Evocation: Sesshou Sakura.",
+      "icon": "UI_Talent_S_Yae_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Enlightened Blessing",
+      "description": "Every point of Elemental Mastery Yae Miko possesses will increase Sesshou Sakura DMG by 0.15%.",
+      "icon": "UI_Talent_S_Yae_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Meditations of a Yako",
+      "description": "Has a 25% chance to get 1 regional Character Talent Material (base material excluded) when crafting. The rarity is that of the base material.",
+      "icon": "UI_Talent_S_Yae_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Yakan Offering",
+      "description": "Each time Great Secret Art: Tenko Kenshin activates a Tenko Thunderbolt, Yae Miko will restore 8 Elemental Energy for herself.",
+      "icon": "UI_Talent_S_Yae_01"
+    },
+    {
+      "name": "Fox's Mooncall",
+      "description": "Sesshou Sakura start at Level 2 when created, their max level is increased to 4, and their attack range is increased by 60%.",
+      "icon": "UI_Talent_S_Yae_02"
+    },
+    {
+      "name": "The Seven Glamours",
+      "description": "Increases the Level of Yakan Evocation: Sesshou Sakura by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Yae_01"
+    },
+    {
+      "name": "Sakura Channeling",
+      "description": "When Sesshou Sakura lightning hits opponents, the Electro DMG Bonus of all nearby party members is increased by 20% for 5s.",
+      "icon": "UI_Talent_S_Yae_03"
+    },
+    {
+      "name": "Mischievous Teasing",
+      "description": "Increases the Level of Great Secret Art: Tenko Kenshin by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Yae_02"
+    },
+    {
+      "name": "Forbidden Art: Daisesshou",
+      "description": "The Sesshou Sakura's attacks will ignore 60% of the opponents' DEF.",
+      "icon": "UI_Talent_S_Yae_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 692.326
+        },
+        {
+          "name": "DEF",
+          "value": 37.962
+        },
+        {
+          "name": "ATK",
+          "value": 22.669
+        }
+      ],
+      "materials": [
+        {
+          "id": 104141,
+          "name": "Vajrada Amethyst Sliver",
+          "icon": "UI_ItemIcon_104141",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101206,
+          "name": "Sea Ganoderma",
+          "icon": "UI_ItemIcon_101206",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1184.241
+        },
+        {
+          "name": "DEF",
+          "value": 64.935
+        },
+        {
+          "name": "ATK",
+          "value": 38.775
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.048
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113031,
+          "name": "Dragonheir's False Fin",
+          "icon": "UI_ItemIcon_113031",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101206,
+          "name": "Sea Ganoderma",
+          "icon": "UI_ItemIcon_101206",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1840.129
+        },
+        {
+          "name": "DEF",
+          "value": 100.899
+        },
+        {
+          "name": "ATK",
+          "value": 60.251
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113031,
+          "name": "Dragonheir's False Fin",
+          "icon": "UI_ItemIcon_113031",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101206,
+          "name": "Sea Ganoderma",
+          "icon": "UI_ItemIcon_101206",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2332.044
+        },
+        {
+          "name": "DEF",
+          "value": 127.872
+        },
+        {
+          "name": "ATK",
+          "value": 76.357
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113031,
+          "name": "Dragonheir's False Fin",
+          "icon": "UI_ItemIcon_113031",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101206,
+          "name": "Sea Ganoderma",
+          "icon": "UI_ItemIcon_101206",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2823.96
+        },
+        {
+          "name": "DEF",
+          "value": 154.845
+        },
+        {
+          "name": "ATK",
+          "value": 92.464
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113031,
+          "name": "Dragonheir's False Fin",
+          "icon": "UI_ItemIcon_113031",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101206,
+          "name": "Sea Ganoderma",
+          "icon": "UI_ItemIcon_101206",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3315.876
+        },
+        {
+          "name": "DEF",
+          "value": 181.818
+        },
+        {
+          "name": "ATK",
+          "value": 108.571
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104144,
+          "name": "Vajrada Amethyst Gemstone",
+          "icon": "UI_ItemIcon_104144",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113031,
+          "name": "Dragonheir's False Fin",
+          "icon": "UI_ItemIcon_113031",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101206,
+          "name": "Sea Ganoderma",
+          "icon": "UI_ItemIcon_101206",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

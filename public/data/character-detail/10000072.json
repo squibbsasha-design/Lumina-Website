@@ -1,0 +1,4105 @@
+{
+  "id": 10000072,
+  "name": "Candace",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Polearm",
+  "icon": "UI_AvatarIcon_Candace",
+  "splash": "UI_Gacha_AvatarImg_Candace",
+  "description": "",
+  "welcome": "Welcome, weary Traveler from afar. Nights in the desert are cruel. You should rest here tonight. Sleep soundly, and know that I am watching over you.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108461,
+    "name": "Aaru Mixed Rice",
+    "icon": "UI_ItemIcon_108461",
+    "rarity": 2,
+    "description": "A large serving of filling staple food. In this dish that combines rice, noodles, and beans together, the secret of great taste lies in the sweet and sour flavor imparted by tomatoes. Owing to its common nature and low price, this dish is a great choice for sating one's hunger — which is one of the key reasons why this recipe has spread from Aaru Village to the rest of Sumeru.",
+    "effect": "Restores 50 Stamina."
+  },
+  "baseStats": {
+    "hp": 911.8,
+    "atk": 17.8,
+    "def": 57.2,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Gleaming Spear - Guardian Stance",
+      "description": "Normal Attack\\nPerforms up to 4 consecutive spear strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_03",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 7231,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.60802,
+            0.61146,
+            0.354879,
+            0.433741,
+            0.94944,
+            1.24184,
+            25,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.65751,
+            0.66123,
+            0.383765,
+            0.469046,
+            1.02672,
+            1.34292,
+            25,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104329,
+              "name": "Teachings of Admonition",
+              "icon": "UI_ItemIcon_104329",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112065,
+              "name": "Faded Red Satin",
+              "icon": "UI_ItemIcon_112065",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.707,
+            0.711,
+            0.41265,
+            0.50435,
+            1.104,
+            1.444,
+            25,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7777,
+            0.7821,
+            0.453915,
+            0.554785,
+            1.2144,
+            1.5884,
+            25,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.82719,
+            0.83187,
+            0.4828,
+            0.59009,
+            1.29168,
+            1.68948,
+            25,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.88375,
+            0.88875,
+            0.515813,
+            0.630438,
+            1.38,
+            1.805,
+            25,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.96152,
+            0.96696,
+            0.561204,
+            0.685916,
+            1.50144,
+            1.96384,
+            25,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.03929,
+            1.04517,
+            0.606596,
+            0.741395,
+            1.62288,
+            2.12268,
+            25,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.11706,
+            1.12338,
+            0.651987,
+            0.796873,
+            1.74432,
+            2.28152,
+            25,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2019,
+            1.2087,
+            0.701505,
+            0.857395,
+            1.8768,
+            2.4548,
+            25,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.28674,
+            1.29402,
+            0.751023,
+            0.917917,
+            2.00928,
+            2.62808,
+            25,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.37158,
+            1.37934,
+            0.800541,
+            0.978439,
+            2.14176,
+            2.80136,
+            25,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.45642,
+            1.46466,
+            0.850059,
+            1.038961,
+            2.27424,
+            2.97464,
+            25,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.54126,
+            1.54998,
+            0.899577,
+            1.099483,
+            2.40672,
+            3.14792,
+            25,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}",
+            "Charged Attack Stamina Cost|{param7:F1}",
+            "Plunge DMG|{param8:F1P}",
+            "Low/High Plunge DMG|{param9:P}/{param10:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.6261,
+            1.6353,
+            0.949095,
+            1.160005,
+            2.5392,
+            3.3212,
+            25,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Sacred Rite: Heron's Sanctum",
+      "description": "Candace's fighting style is capable of warding off an entire tide of foes.\\n\\nTap\\nRushes forward with her shield, dealing Hydro DMG to opponents in front of her.\\n\\nHold\\nRaises her shield to block incoming attacks from nearby opponents, forming a barrier that absorbs DMG based on her Max HP and absorbs Hydro DMG 250% more effectively. This barrier lasts until the Elemental Skill is unleashed.\\nAfter holding for a certain period of time, Candace will finish charging, and when the skill button is released, the skill duration expires, or when the barrier is broken, she will perform a leaping strike that deals Hydro DMG to opponents in front of her.\\n\\nThe oath of the guardians is more stalwart yet than the shields they inherit.",
+      "icon": "Skill_S_Candace_01",
+      "cdTime": 6,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 7232,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.12,
+            1155.5629,
+            0.12,
+            0.1904,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.129,
+            1271.1353,
+            0.129,
+            0.20468,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104329,
+              "name": "Teachings of Admonition",
+              "icon": "UI_ItemIcon_104329",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112065,
+              "name": "Faded Red Satin",
+              "icon": "UI_ItemIcon_112065",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.138,
+            1396.3386,
+            0.138,
+            0.21896,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.15,
+            1531.173,
+            0.15,
+            0.238,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.159,
+            1675.6384,
+            0.159,
+            0.25228,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.168,
+            1829.7349,
+            0.168,
+            0.26656,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.18,
+            1993.4624,
+            0.18,
+            0.2856,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.192,
+            2166.8208,
+            0.192,
+            0.30464,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.204,
+            2349.8105,
+            0.204,
+            0.32368,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.216,
+            2542.4312,
+            0.216,
+            0.34272,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.228,
+            2744.6826,
+            0.228,
+            0.36176,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.24,
+            2956.5652,
+            0.24,
+            0.3808,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.255,
+            3178.0789,
+            0.255,
+            0.4046,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.27,
+            3409.2236,
+            0.27,
+            0.4284,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Basic DMG|{param3:F1P} Max HP",
+            "Charged Up DMG|{param4:F1P} Max HP",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param5:F1}s",
+            "Hold CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.285,
+            3649.9995,
+            0.285,
+            0.4522,
+            6,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Sacred Rite: Wagtail's Tide",
+      "description": "Raising her weapon on high, Candace calls upon a divine blessing that deals AoE Hydro DMG based on her Max HP and continuously confers the Prayer of the Crimson Crown on your active character.\\n\\nPrayer of the Crimson Crown\\nThis effect has the following properties:\\n·Characters deal increased Elemental DMG with their Normal Attacks.\\n·Whenever a character takes the field, they will unleash a rippling wave of water that deals Hydro DMG to nearby opponents. There is a limited number of waves that can be triggered in the duration of this skill.\\n·Sword, Claymore, and Polearm-wielding characters under this effect will obtain a Hydro Infusion.\\n\\nThis secret rite has been passed down through Candace's clan from generation to generation. Though the old faiths have become lost over the years, the sands still protect the heirs of the ancient realm.",
+      "icon": "Skill_E_Candace_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 7239,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.066104,
+            9,
+            0.2,
+            0.066104,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.071062,
+            9,
+            0.2,
+            0.071062,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104329,
+              "name": "Teachings of Admonition",
+              "icon": "UI_ItemIcon_104329",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112065,
+              "name": "Faded Red Satin",
+              "icon": "UI_ItemIcon_112065",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.07602,
+            9,
+            0.2,
+            0.07602,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.08263,
+            9,
+            0.2,
+            0.08263,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.087588,
+            9,
+            0.2,
+            0.087588,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.092546,
+            9,
+            0.2,
+            0.092546,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104330,
+              "name": "Guide to Admonition",
+              "icon": "UI_ItemIcon_104330",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.099156,
+            9,
+            0.2,
+            0.099156,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.105766,
+            9,
+            0.2,
+            0.105766,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.112377,
+            9,
+            0.2,
+            0.112377,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.118987,
+            9,
+            0.2,
+            0.118987,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104331,
+              "name": "Philosophies of Admonition",
+              "icon": "UI_ItemIcon_104331",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113033,
+              "name": "Tears of the Calamitous God",
+              "icon": "UI_ItemIcon_113033",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.125598,
+            9,
+            0.2,
+            0.125598,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.132208,
+            9,
+            0.2,
+            0.132208,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.140471,
+            9,
+            0.2,
+            0.140471,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.148734,
+            9,
+            0.2,
+            0.148734,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F1P} Max HP",
+            "Duration|{param2:F1}s",
+            "DMG Bonus|{param3:F1P}",
+            "Wave Impact DMG|{param4:F1P} Max HP",
+            "Wave Instances|{param5:I}",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.156997,
+            9,
+            0.2,
+            0.156997,
+            3,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104121,
+        "name": "Varunada Lazurite Sliver",
+        "icon": "UI_ItemIcon_104121",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101220,
+        "name": "Henna Berry",
+        "icon": "UI_ItemIcon_101220",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112065,
+        "name": "Faded Red Satin",
+        "icon": "UI_ItemIcon_112065",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104122,
+        "name": "Varunada Lazurite Fragment",
+        "icon": "UI_ItemIcon_104122",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113039,
+        "name": "Light Guiding Tetrahedron",
+        "icon": "UI_ItemIcon_113039",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101220,
+        "name": "Henna Berry",
+        "icon": "UI_ItemIcon_101220",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112065,
+        "name": "Faded Red Satin",
+        "icon": "UI_ItemIcon_112065",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104122,
+        "name": "Varunada Lazurite Fragment",
+        "icon": "UI_ItemIcon_104122",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113039,
+        "name": "Light Guiding Tetrahedron",
+        "icon": "UI_ItemIcon_113039",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101220,
+        "name": "Henna Berry",
+        "icon": "UI_ItemIcon_101220",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112066,
+        "name": "Trimmed Red Silk",
+        "icon": "UI_ItemIcon_112066",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104123,
+        "name": "Varunada Lazurite Chunk",
+        "icon": "UI_ItemIcon_104123",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113039,
+        "name": "Light Guiding Tetrahedron",
+        "icon": "UI_ItemIcon_113039",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101220,
+        "name": "Henna Berry",
+        "icon": "UI_ItemIcon_101220",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112066,
+        "name": "Trimmed Red Silk",
+        "icon": "UI_ItemIcon_112066",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104123,
+        "name": "Varunada Lazurite Chunk",
+        "icon": "UI_ItemIcon_104123",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113039,
+        "name": "Light Guiding Tetrahedron",
+        "icon": "UI_ItemIcon_113039",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101220,
+        "name": "Henna Berry",
+        "icon": "UI_ItemIcon_101220",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112067,
+        "name": "Rich Red Brocade",
+        "icon": "UI_ItemIcon_112067",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104124,
+        "name": "Varunada Lazurite Gemstone",
+        "icon": "UI_ItemIcon_104124",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113039,
+        "name": "Light Guiding Tetrahedron",
+        "icon": "UI_ItemIcon_113039",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101220,
+        "name": "Henna Berry",
+        "icon": "UI_ItemIcon_101220",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112067,
+        "name": "Rich Red Brocade",
+        "icon": "UI_ItemIcon_112067",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104329,
+          "name": "Teachings of Admonition",
+          "icon": "UI_ItemIcon_104329",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104330,
+          "name": "Guide to Admonition",
+          "icon": "UI_ItemIcon_104330",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104331,
+          "name": "Philosophies of Admonition",
+          "icon": "UI_ItemIcon_104331",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113033,
+          "name": "Tears of the Calamitous God",
+          "icon": "UI_ItemIcon_113033",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Aegis of Crossed Arrows",
+      "description": "If Candace is hit by an attack in the Hold duration of Sacred Rite: Heron's Sanctum, that skill will finish charging instantly.",
+      "icon": "UI_Talent_S_Candace_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Celestial Dome of Sand",
+      "description": "Characters affected by the Prayer of the Crimson Crown caused by Sacred Rite: Wagtail's Tide will deal 0.5% increased DMG to opponents for every 1,000 points of Candace's Max HP when they deal Elemental DMG with their Normal Attacks.",
+      "icon": "UI_Talent_S_Candace_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "To Dawn's First Light",
+      "description": "Decreases climbing Stamina consumption for your own party members by 20%.\\nNot stackable with Passive Talents that provide the exact same effects.",
+      "icon": "UI_Talent_Explosion_Climb",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Returning Heiress of the Scarlet Sands",
+      "description": "The duration of Prayer of the Crimson Crown effect triggered by Sacred Rite: Wagtail's Tide is increased by 3s.",
+      "icon": "UI_Talent_S_Candace_01"
+    },
+    {
+      "name": "Moon-Piercing Brilliance",
+      "description": "When Sacred Rite: Heron's Sanctum hits opponents, Candace's Max HP will be increased by 20% for 15s.",
+      "icon": "UI_Talent_S_Candace_02"
+    },
+    {
+      "name": "Hunter's Supplication",
+      "description": "Increases the Level of Sacred Rite: Wagtail's Tide by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Candace_01"
+    },
+    {
+      "name": "Sentinel Oath",
+      "description": "Shortens the Hold CD of Sacred Rite: Heron's Sanctum to be the same as that of the Tapping CD.",
+      "icon": "UI_Talent_S_Candace_03"
+    },
+    {
+      "name": "Heterochromatic Gaze",
+      "description": "Increases the Level of Sacred Rite: Heron's Sanctum by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Candace_02"
+    },
+    {
+      "name": "The Overflow",
+      "description": "When characters (excluding Candace herself) affected by the Prayer of the Crimson Crown caused by Sacred Rite: Wagtail's Tide deal Elemental DMG to opponents using Normal Attacks, an attack wave will be unleashed that deals AoE Hydro DMG equal to 15% of Candace's Max HP.\\nThis effect can trigger once every 2.3s and is considered Elemental Burst DMG.",
+      "icon": "UI_Talent_S_Candace_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 681.155
+        },
+        {
+          "name": "DEF",
+          "value": 42.75
+        },
+        {
+          "name": "ATK",
+          "value": 13.304
+        }
+      ],
+      "materials": [
+        {
+          "id": 104121,
+          "name": "Varunada Lazurite Sliver",
+          "icon": "UI_ItemIcon_104121",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101220,
+          "name": "Henna Berry",
+          "icon": "UI_ItemIcon_101220",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1165.133
+        },
+        {
+          "name": "DEF",
+          "value": 73.125
+        },
+        {
+          "name": "ATK",
+          "value": 22.757
+        },
+        {
+          "name": "HP",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104122,
+          "name": "Varunada Lazurite Fragment",
+          "icon": "UI_ItemIcon_104122",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113039,
+          "name": "Light Guiding Tetrahedron",
+          "icon": "UI_ItemIcon_113039",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101220,
+          "name": "Henna Berry",
+          "icon": "UI_ItemIcon_101220",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1810.437
+        },
+        {
+          "name": "DEF",
+          "value": 113.625
+        },
+        {
+          "name": "ATK",
+          "value": 35.36
+        },
+        {
+          "name": "HP",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104122,
+          "name": "Varunada Lazurite Fragment",
+          "icon": "UI_ItemIcon_104122",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113039,
+          "name": "Light Guiding Tetrahedron",
+          "icon": "UI_ItemIcon_113039",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101220,
+          "name": "Henna Berry",
+          "icon": "UI_ItemIcon_101220",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2294.415
+        },
+        {
+          "name": "DEF",
+          "value": 144
+        },
+        {
+          "name": "ATK",
+          "value": 44.813
+        },
+        {
+          "name": "HP",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104123,
+          "name": "Varunada Lazurite Chunk",
+          "icon": "UI_ItemIcon_104123",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113039,
+          "name": "Light Guiding Tetrahedron",
+          "icon": "UI_ItemIcon_113039",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101220,
+          "name": "Henna Berry",
+          "icon": "UI_ItemIcon_101220",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2778.394
+        },
+        {
+          "name": "DEF",
+          "value": 174.375
+        },
+        {
+          "name": "ATK",
+          "value": 54.266
+        },
+        {
+          "name": "HP",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104123,
+          "name": "Varunada Lazurite Chunk",
+          "icon": "UI_ItemIcon_104123",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113039,
+          "name": "Light Guiding Tetrahedron",
+          "icon": "UI_ItemIcon_113039",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101220,
+          "name": "Henna Berry",
+          "icon": "UI_ItemIcon_101220",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3262.372
+        },
+        {
+          "name": "DEF",
+          "value": 204.75
+        },
+        {
+          "name": "ATK",
+          "value": 63.718
+        },
+        {
+          "name": "HP",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104124,
+          "name": "Varunada Lazurite Gemstone",
+          "icon": "UI_ItemIcon_104124",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113039,
+          "name": "Light Guiding Tetrahedron",
+          "icon": "UI_ItemIcon_113039",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101220,
+          "name": "Henna Berry",
+          "icon": "UI_ItemIcon_101220",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

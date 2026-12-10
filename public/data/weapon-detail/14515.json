@@ -1,0 +1,263 @@
+{
+  "id": 14515,
+  "name": "Crane's Echoing Call",
+  "rarity": 5,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_MountainGale",
+  "description": "A fan carved from pure jade, around which swirls an ancient aura of adeptal energy.",
+  "baseAtk": {
+    "level1": 49.138,
+    "level90": 553.88
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.036,
+    "level90": 0.165
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Cloudfall Axiom",
+      "description": "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks will deal 28% increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore 2.5 Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field.",
+      "values": [
+        2.5,
+        0.7,
+        0.28,
+        20,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Cloudfall Axiom",
+      "description": "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks will deal 41% increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore 2.75 Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field.",
+      "values": [
+        2.75,
+        0.7,
+        0.41,
+        20,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Cloudfall Axiom",
+      "description": "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks will deal 54% increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore 3 Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field.",
+      "values": [
+        3,
+        0.7,
+        0.54,
+        20,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Cloudfall Axiom",
+      "description": "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks will deal 67% increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore 3.25 Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field.",
+      "values": [
+        3.25,
+        0.7,
+        0.67,
+        20,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Cloudfall Axiom",
+      "description": "After the equipping character hits an opponent with a Plunging Attack, all nearby party members' Plunging Attacks will deal 80% increased DMG for 20s. When nearby party members hit opponents with Plunging Attacks, they will restore 3.5 Energy to the equipping character. Energy can be restored this way every 0.7s. This energy regain effect can be triggered even if the equipping character is not on the field.",
+      "values": [
+        3.5,
+        0.7,
+        0.8,
+        20,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114017,
+          "name": "Mist Veiled Lead Elixir",
+          "icon": "UI_ItemIcon_114017",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114018,
+          "name": "Mist Veiled Mercury Elixir",
+          "icon": "UI_ItemIcon_114018",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114018,
+          "name": "Mist Veiled Mercury Elixir",
+          "icon": "UI_ItemIcon_114018",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114019,
+          "name": "Mist Veiled Gold Elixir",
+          "icon": "UI_ItemIcon_114019",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114019,
+          "name": "Mist Veiled Gold Elixir",
+          "icon": "UI_ItemIcon_114019",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114020,
+          "name": "Mist Veiled Primo Elixir",
+          "icon": "UI_ItemIcon_114020",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

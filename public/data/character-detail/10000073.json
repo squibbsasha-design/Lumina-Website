@@ -1,0 +1,4105 @@
+{
+  "id": 10000073,
+  "name": "Nahida",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Nahida",
+  "splash": "UI_Gacha_AvatarImg_Nahida",
+  "description": "",
+  "welcome": "Nice to meet you! Hehe, I've actually been watching you for a long time already. My name's Nahida. I might look like a child, but don't be fooled: I understand this world much better than any grown-up. So... can we trade knowledge? I want to hear all about your travel stories. So, what would you like to know in return?",
+  "welcomeVoice": "1006",
+  "specialDish": {
+    "id": 108455,
+    "name": "Candied Ajilenakh Nut",
+    "icon": "UI_ItemIcon_108455",
+    "rarity": 3,
+    "description": "A rich dessert. First, the syrup is boiled till clear, then mixed with fillings and sesame paste from Sumeru. Then at last, the evenly-mixed syrup is poured into a mold and allowed to solidify into this crunchy form. It is said that the cold lands of Snezhnaya are a host to a similar dish, with a slightly different flavor profile. Of course, both sides naturally believe theirs to be the greatest in all Teyvat.",
+    "effect": "Increases all party members' DEF by 200 for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 806.5,
+    "atk": 23.3,
+    "def": 49.1,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Akara",
+      "description": "Normal Attack\\nPerforms up to 4 attacks that deal Dendro DMG to opponents in front of her.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to deal AoE Dendro DMG to opponents in front of her after a short casting time.\\n\\nPlunging Attack\\nCalling upon the might of Dendro, Nahida plunges towards the ground from mid-air, damaging all opponents in her path. Deals AoE Dendro DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 7331,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.403048,
+            0.369744,
+            0.458744,
+            0.584064,
+            1.32,
+            50,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.433277,
+            0.397475,
+            0.49315,
+            0.627869,
+            1.419,
+            50,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104332,
+              "name": "Teachings of Ingenuity",
+              "icon": "UI_ItemIcon_104332",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112059,
+              "name": "Fungal Spores",
+              "icon": "UI_ItemIcon_112059",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.463505,
+            0.425206,
+            0.527556,
+            0.671674,
+            1.518,
+            50,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.50381,
+            0.46218,
+            0.57343,
+            0.73008,
+            1.65,
+            50,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.534039,
+            0.489911,
+            0.607836,
+            0.773885,
+            1.749,
+            50,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.564267,
+            0.517642,
+            0.642242,
+            0.81769,
+            1.848,
+            50,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.604572,
+            0.554616,
+            0.688116,
+            0.876096,
+            1.98,
+            50,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.644877,
+            0.59159,
+            0.73399,
+            0.934502,
+            2.112,
+            50,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.685182,
+            0.628565,
+            0.779865,
+            0.992909,
+            2.244,
+            50,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.725486,
+            0.665539,
+            0.825739,
+            1.051315,
+            2.376,
+            50,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.765791,
+            0.702514,
+            0.871614,
+            1.109722,
+            2.508,
+            50,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.806096,
+            0.739488,
+            0.917488,
+            1.168128,
+            2.64,
+            50,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.856477,
+            0.785706,
+            0.974831,
+            1.241136,
+            2.805,
+            50,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.906858,
+            0.831924,
+            1.032174,
+            1.314144,
+            2.97,
+            50,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Charged Attack DMG|{param5:F1P}",
+            "Charged Attack Stamina Cost|{param6:F1}",
+            "Plunge DMG|{param7:F1P}",
+            "Low/High Plunge DMG|{param8:P}/{param9:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.957239,
+            0.878142,
+            1.089517,
+            1.387152,
+            3.135,
+            50,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "All Schemes to Know",
+      "description": "Sends forth karmic bonds of wood and tree from her side, dealing AoE Dendro DMG and marking up to 8 opponents hit with the Seed of Skandha.\\nWhen held, this skill will trigger differently.\\n\\nHold\\nEnters Aiming Mode, which will allow you to select a limited number of opponents within a limited area. During this time, Nahida's resistance to interruption will be increased.\\nWhen released, this skill deals Dendro DMG to these opponents and marks them with the Seed of Skandha.\\nAiming Mode will last up to 5s and can select a maximum of 8 opponents.\\n\\nSeed of Skandha\\nOpponents who have been marked by the Seed of Skandha will be linked to one another up till a certain distance.\\nAfter you trigger Elemental Reactions on opponents who are affected by the Seeds of Skandha or when they take DMG from Dendro Cores (including Burgeon and Hyperbloom DMG), Nahida will unleash Tri-Karma Purification on the opponents and all connected opponents, dealing Dendro DMG based on her ATK and Elemental Mastery.\\nYou can trigger at most 1 Tri-Karma Purification within a short period of time.\\n\\nLo, the god of grass and trees shines her ultimate truth into the void, illuminating the origin and destruction of the three karmas.",
+      "icon": "Skill_S_Nahida_01",
+      "cdTime": 5,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 7332,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.984,
+            1.304,
+            1.032,
+            2.064,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0578,
+            1.4018,
+            1.1094,
+            2.2188,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104332,
+              "name": "Teachings of Ingenuity",
+              "icon": "UI_ItemIcon_104332",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112059,
+              "name": "Fungal Spores",
+              "icon": "UI_ItemIcon_112059",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1316,
+            1.4996,
+            1.1868,
+            2.3736,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.23,
+            1.63,
+            1.29,
+            2.58,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3038,
+            1.7278,
+            1.3674,
+            2.7348,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3776,
+            1.8256,
+            1.4448,
+            2.8896,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.476,
+            1.956,
+            1.548,
+            3.096,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.5744,
+            2.0864,
+            1.6512,
+            3.3024,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.6728,
+            2.2168,
+            1.7544,
+            3.5088,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7712,
+            2.3472,
+            1.8576,
+            3.7152,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.8696,
+            2.4776,
+            1.9608,
+            3.9216,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.968,
+            2.608,
+            2.064,
+            4.128,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.091,
+            2.771,
+            2.193,
+            4.386,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.214,
+            2.934,
+            2.322,
+            4.644,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param1:F1P}",
+            "Hold DMG|{param2:F1P}",
+            "Tri-Karma Purification DMG|{param3:F1P} ATK+{param4:F1P} Elemental Mastery",
+            "Tri-Karma Purification Trigger Interval|{param5:F1}s",
+            "Seed of Skandha Duration|{param6:F1}s",
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} CD|{param7:F1}s",
+            "Hold CD|{param8:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.337,
+            3.097,
+            2.451,
+            4.902,
+            2.5,
+            25,
+            5,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Illusory Heart",
+      "description": "Manifests the Court of Dreams and expands the Shrine of Maya.\\n\\nWhen the Shrine of Maya field is unleashed, the following effects will be separately unleashed based on the Elemental Types present within the party.\\n·Pyro: While Nahida remains within the Shrine of Maya, the DMG dealt by Tri-Karma Purification from \"All Schemes to Know\" is increased.\\n·Electro: While Nahida remains within the Shrine of Maya, the interval between each Tri-Karma Purification from \"All Schemes to Know\" is decreased.\\n·Hydro: The Shrine of Maya's duration is increased.\\n\\nIf there are at least 2 party members of the aforementioned Elemental Types present when the field is deployed, the aforementioned effects will be increased further.\\n\\nEven if Nahida is not on the field, these bonuses will still take effect so long as party members are within the Shrine of Maya.\\n\\nPerhaps all that dwell under the bowers of trees are naught but a fleeting upside-down dream in the eyes of the God of Wisdom.",
+      "icon": "Skill_E_Nahida_01",
+      "cdTime": 13.5,
+      "costElemVal": 50,
+      "costStamina": 0,
+      "proudSkillGroupId": 7339,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1488,
+            0.2232,
+            0.248,
+            0.372,
+            3.344,
+            5.016,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.15996,
+            0.23994,
+            0.2666,
+            0.3999,
+            3.5948,
+            5.3922,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104332,
+              "name": "Teachings of Ingenuity",
+              "icon": "UI_ItemIcon_104332",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112059,
+              "name": "Fungal Spores",
+              "icon": "UI_ItemIcon_112059",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.17112,
+            0.25668,
+            0.2852,
+            0.4278,
+            3.8456,
+            5.7684,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.186,
+            0.279,
+            0.31,
+            0.465,
+            4.18,
+            6.27,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.19716,
+            0.29574,
+            0.3286,
+            0.4929,
+            4.4308,
+            6.6462,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.20832,
+            0.31248,
+            0.3472,
+            0.5208,
+            4.6816,
+            7.0224,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112060,
+              "name": "Luminescent Pollen",
+              "icon": "UI_ItemIcon_112060",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2232,
+            0.3348,
+            0.372,
+            0.558,
+            5.016,
+            7.524,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.23808,
+            0.35712,
+            0.3968,
+            0.5952,
+            5.3504,
+            8.0256,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.25296,
+            0.37944,
+            0.4216,
+            0.6324,
+            5.6848,
+            8.5272,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.26784,
+            0.40176,
+            0.4464,
+            0.6696,
+            6.0192,
+            9.0288,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112061,
+              "name": "Crystalline Cyst Dust",
+              "icon": "UI_ItemIcon_112061",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113041,
+              "name": "Puppet Strings",
+              "icon": "UI_ItemIcon_113041",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.28272,
+            0.42408,
+            0.4712,
+            0.7068,
+            6.3536,
+            9.5304,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2976,
+            0.4464,
+            0.496,
+            0.744,
+            6.688,
+            10.032,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3162,
+            0.4743,
+            0.527,
+            0.7905,
+            7.106,
+            10.659,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3348,
+            0.5022,
+            0.558,
+            0.837,
+            7.524,
+            11.286,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Pyro: DMG Bonus|1 Character {param1:F1P}",
+            "Pyro: DMG Bonus|2 Characters {param2:F1P}",
+            "Electro: Trigger Interval Decrease|1 Character {param3:F2}s",
+            "Electro: Trigger Interval Decrease|2 Characters {param4:F2}s",
+            "Hydro: Duration Extension|1 Character {param5:F2}s",
+            "Hydro: Duration Extension|2 Characters {param6:F2}s",
+            "Base Duration|{param7:F1}s",
+            "CD|{param8:F1}s",
+            "Energy Cost|{param9:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3534,
+            0.5301,
+            0.589,
+            0.8835,
+            7.942,
+            11.913,
+            15,
+            13.5,
+            50,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104131,
+        "name": "Nagadus Emerald Sliver",
+        "icon": "UI_ItemIcon_104131",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112059,
+        "name": "Fungal Spores",
+        "icon": "UI_ItemIcon_112059",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104132,
+        "name": "Nagadus Emerald Fragment",
+        "icon": "UI_ItemIcon_104132",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113040,
+        "name": "Quelled Creeper",
+        "icon": "UI_ItemIcon_113040",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112059,
+        "name": "Fungal Spores",
+        "icon": "UI_ItemIcon_112059",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104132,
+        "name": "Nagadus Emerald Fragment",
+        "icon": "UI_ItemIcon_104132",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113040,
+        "name": "Quelled Creeper",
+        "icon": "UI_ItemIcon_113040",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112060,
+        "name": "Luminescent Pollen",
+        "icon": "UI_ItemIcon_112060",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104133,
+        "name": "Nagadus Emerald Chunk",
+        "icon": "UI_ItemIcon_104133",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113040,
+        "name": "Quelled Creeper",
+        "icon": "UI_ItemIcon_113040",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112060,
+        "name": "Luminescent Pollen",
+        "icon": "UI_ItemIcon_112060",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104133,
+        "name": "Nagadus Emerald Chunk",
+        "icon": "UI_ItemIcon_104133",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113040,
+        "name": "Quelled Creeper",
+        "icon": "UI_ItemIcon_113040",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112061,
+        "name": "Crystalline Cyst Dust",
+        "icon": "UI_ItemIcon_112061",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104134,
+        "name": "Nagadus Emerald Gemstone",
+        "icon": "UI_ItemIcon_104134",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113040,
+        "name": "Quelled Creeper",
+        "icon": "UI_ItemIcon_113040",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112061,
+        "name": "Crystalline Cyst Dust",
+        "icon": "UI_ItemIcon_112061",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113041,
+          "name": "Puppet Strings",
+          "icon": "UI_ItemIcon_113041",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Compassion Illuminated",
+      "description": "When unleashing Illusory Heart, the Shrine of Maya will gain the following effects:\\nThe Elemental Mastery of the active character within the field will be increased by 25% of the Elemental Mastery of the party member with the highest Elemental Mastery.\\nYou can gain a maximum of 250 Elemental Mastery in this manner.",
+      "icon": "UI_Talent_S_Nahida_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Awakening Elucidated",
+      "description": "Each point of Nahida's Elemental Mastery beyond 200 will grant 0.1% Bonus DMG and 0.03% CRIT Rate to Tri-Karma Purification from All Schemes to Know.\\nA maximum of 80% Bonus DMG and 24% CRIT Rate can be granted to Tri-Karma Purification in this manner.",
+      "icon": "UI_Talent_S_Nahida_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "On All Things Meditated",
+      "description": "Nahida can use All Schemes to Know to interact with some harvestable items within a fixed AoE.\\nThis skill may even have some other effects...",
+      "icon": "UI_Talent_S_Nahida_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "The Seed of Stored Knowledge",
+      "description": "When the Shrine of Maya is unleashed and the Elemental Types of the party members are being tabulated, the count will add 1 to the number of Pyro, Electro, and Hydro characters respectively.",
+      "icon": "UI_Talent_S_Nahida_01"
+    },
+    {
+      "name": "The Root of All Fullness",
+      "description": "Opponents that are marked by Seeds of Skandha applied by Nahida herself will be affected by the following effects:\\n·Burning, Bloom, Hyperbloom, and Burgeon Reaction DMG they receive can score CRIT Hits. CRIT Rate and CRIT DMG are fixed at 20% and 100% respectively.\\n·Within 8s of being affected by Quicken, Aggravate, Spread, DEF is decreased by 30%.",
+      "icon": "UI_Talent_S_Nahida_02"
+    },
+    {
+      "name": "The Shoot of Conscious Attainment",
+      "description": "Increases the Level of All Schemes to Know by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Nahida_01"
+    },
+    {
+      "name": "The Stem of Manifest Inference",
+      "description": "When 1/2/3/4 (or more) nearby opponents are affected by All Schemes to Know's Seeds of Skandha, Nahida's Elemental Mastery will be increased by 100/120/140/160.",
+      "icon": "UI_Talent_S_Nahida_03"
+    },
+    {
+      "name": "The Leaves of Enlightening Speech",
+      "description": "Increases the Level of Illusory Heart by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Nahida_02"
+    },
+    {
+      "name": "The Fruit of Reason's Culmination",
+      "description": "When Nahida hits an opponent affected by All Schemes to Know's Seeds of Skandha with Normal or Charged Attacks after unleashing Illusory Heart, she will use Tri-Karma Purification: Karmic Oblivion on this opponent and all connected opponents, dealing Dendro DMG based on 200% of Nahida's ATK and 400% of her Elemental Mastery.\\nDMG dealt by Tri-Karma Purification: Karmic Oblivion is considered Elemental Skill DMG and can be triggered once every 0.2s.\\nThis effect can last up to 10s and will be removed after Nahida has unleashed 6 instances of Tri-Karma Purification: Karmic Oblivion.",
+      "icon": "UI_Talent_S_Nahida_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 691.508
+        },
+        {
+          "name": "DEF",
+          "value": 42.066
+        },
+        {
+          "name": "ATK",
+          "value": 19.955
+        }
+      ],
+      "materials": [
+        {
+          "id": 104131,
+          "name": "Nagadus Emerald Sliver",
+          "icon": "UI_ItemIcon_104131",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1182.843
+        },
+        {
+          "name": "DEF",
+          "value": 71.955
+        },
+        {
+          "name": "ATK",
+          "value": 34.133
+        },
+        {
+          "name": "Elemental Mastery",
+          "value": 28.8
+        }
+      ],
+      "materials": [
+        {
+          "id": 104132,
+          "name": "Nagadus Emerald Fragment",
+          "icon": "UI_ItemIcon_104132",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113040,
+          "name": "Quelled Creeper",
+          "icon": "UI_ItemIcon_113040",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1837.956
+        },
+        {
+          "name": "DEF",
+          "value": 111.807
+        },
+        {
+          "name": "ATK",
+          "value": 53.038
+        },
+        {
+          "name": "Elemental Mastery",
+          "value": 57.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 104132,
+          "name": "Nagadus Emerald Fragment",
+          "icon": "UI_ItemIcon_104132",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113040,
+          "name": "Quelled Creeper",
+          "icon": "UI_ItemIcon_113040",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2329.291
+        },
+        {
+          "name": "DEF",
+          "value": 141.696
+        },
+        {
+          "name": "ATK",
+          "value": 67.216
+        },
+        {
+          "name": "Elemental Mastery",
+          "value": 57.6
+        }
+      ],
+      "materials": [
+        {
+          "id": 104133,
+          "name": "Nagadus Emerald Chunk",
+          "icon": "UI_ItemIcon_104133",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113040,
+          "name": "Quelled Creeper",
+          "icon": "UI_ItemIcon_113040",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2820.626
+        },
+        {
+          "name": "DEF",
+          "value": 171.585
+        },
+        {
+          "name": "ATK",
+          "value": 81.394
+        },
+        {
+          "name": "Elemental Mastery",
+          "value": 86.4
+        }
+      ],
+      "materials": [
+        {
+          "id": 104133,
+          "name": "Nagadus Emerald Chunk",
+          "icon": "UI_ItemIcon_104133",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113040,
+          "name": "Quelled Creeper",
+          "icon": "UI_ItemIcon_113040",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3311.961
+        },
+        {
+          "name": "DEF",
+          "value": 201.474
+        },
+        {
+          "name": "ATK",
+          "value": 95.573
+        },
+        {
+          "name": "Elemental Mastery",
+          "value": 115.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 104134,
+          "name": "Nagadus Emerald Gemstone",
+          "icon": "UI_ItemIcon_104134",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113040,
+          "name": "Quelled Creeper",
+          "icon": "UI_ItemIcon_113040",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

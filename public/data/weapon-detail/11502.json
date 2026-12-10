@@ -1,0 +1,263 @@
+{
+  "id": 11502,
+  "name": "Skyward Blade",
+  "rarity": 5,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Dvalin",
+  "description": "The sword of a knight that symbolizes the restored honor of Dvalin. The blessings of the Anemo Archon rest on the fuller of the blade, imbuing the sword with the powers of the sky and the wind.",
+  "baseAtk": {
+    "level1": 45.936,
+    "level90": 421.375
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.12,
+    "level90": 0.551
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Sky-Piercing Fang",
+      "description": "CRIT Rate increased by 4%. Gains Skypiercing Might upon using an Elemental Burst: Increases Movement SPD by 10%, increases ATK SPD by 10%, and Normal and Charged hits deal additional DMG equal to 20% of ATK. Skypiercing Might lasts for 12s.",
+      "values": [
+        0.04,
+        0.1,
+        0.1,
+        0.2,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Sky-Piercing Fang",
+      "description": "CRIT Rate increased by 5%, Gains Skypiercing Might upon using an Elemental Burst: Increases Movement SPD by 10%, increases ATK SPD by 10%, and Normal and Charged hits deal additional DMG equal to 25% of ATK. Skypiercing Might lasts for 12s.",
+      "values": [
+        0.05,
+        0.1,
+        0.1,
+        0.25,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Sky-Piercing Fang",
+      "description": "CRIT Rate increased by 6%. Gains Skypiercing Might upon using an Elemental Burst: Increases Movement SPD by 10%, increases ATK SPD by 10%, and Normal and Charged hits deal additional DMG equal to 30% of ATK. Skypiercing Might lasts for 12s.",
+      "values": [
+        0.06,
+        0.1,
+        0.1,
+        0.3,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Sky-Piercing Fang",
+      "description": "CRIT Rate increased by 7%. Gains Skypiercing Might upon using an Elemental Burst: Increases Movement SPD by 10%, increases ATK SPD by 10%, and Normal and Charged hits deal additional DMG equal to 35% of ATK. Skypiercing Might lasts for 12s.",
+      "values": [
+        0.07,
+        0.1,
+        0.1,
+        0.35,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Sky-Piercing Fang",
+      "description": "CRIT Rate increased by 8%. Gains Skypiercing Might upon using an Elemental Burst: Increases Movement SPD by 10%, increases ATK SPD by 10%, and Normal and Charged hits deal additional DMG equal to 40% of ATK. Skypiercing Might lasts for 12s.",
+      "values": [
+        0.08,
+        0.1,
+        0.1,
+        0.4,
+        12,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114005,
+          "name": "Boreal Wolf's Milk Tooth",
+          "icon": "UI_ItemIcon_114005",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112022,
+          "name": "Ley Line Sprout",
+          "icon": "UI_ItemIcon_112022",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114008,
+          "name": "Boreal Wolf's Nostalgia",
+          "icon": "UI_ItemIcon_114008",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112022,
+          "name": "Ley Line Sprout",
+          "icon": "UI_ItemIcon_112022",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

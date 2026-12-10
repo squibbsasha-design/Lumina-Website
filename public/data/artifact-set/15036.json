@@ -1,0 +1,48 @@
+{
+  "id": 15036,
+  "name": "Unfinished Reverie",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15036_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "The Wine-Flask Over Which the Plan Was Hatched",
+      "icon": "UI_RelicIcon_15036_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Faded Emerald Tail",
+      "icon": "UI_RelicIcon_15036_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Crownless Crown",
+      "icon": "UI_RelicIcon_15036_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Dark Fruit of Bright Flowers",
+      "icon": "UI_RelicIcon_15036_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Moment of Attainment",
+      "icon": "UI_RelicIcon_15036_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "After leaving combat for 3s, DMG dealt increased by 50%. In combat, if no Burning opponents are nearby for more than 6s, this DMG Bonus will decrease by 10% per second until it reaches 0%. When a Burning opponent exists, it will increase by 10% instead until it reaches 50%. This effect still triggers if the equipping character is off-field."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 11301,
+  "name": "Cool Steel",
+  "rarity": 3,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Steel",
+  "description": "A reliable steel-forged weapon that serves as a testament to the great adventures of its old master.",
+  "baseAtk": {
+    "level1": 38.741,
+    "level90": 284.594
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.077,
+    "level90": 0.352
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Bane of Water and Ice",
+      "description": "Increases DMG against opponents affected by Hydro or Cryo by 12%.",
+      "values": [
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Bane of Water and Ice",
+      "description": "Increases DMG against opponents affected by Hydro or Cryo by 15%.",
+      "values": [
+        0.15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Bane of Water and Ice",
+      "description": "Increases DMG against opponents affected by Hydro or Cryo by 18%.",
+      "values": [
+        0.18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Bane of Water and Ice",
+      "description": "Increases DMG against opponents affected by Hydro or Cryo by 21%.",
+      "values": [
+        0.21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Bane of Water and Ice",
+      "description": "Increases DMG against opponents affected by Hydro or Cryo by 24%.",
+      "values": [
+        0.24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114001,
+          "name": "Tile of Decarabian's Tower",
+          "icon": "UI_ItemIcon_114001",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 8
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 8
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114004,
+          "name": "Scattered Piece of Decarabian's Dream",
+          "icon": "UI_ItemIcon_114004",
+          "rarity": 5,
+          "count": 3
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 15021,
+  "name": "Husk of Opulent Dreams",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15021_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Calabash of Awakening",
+      "icon": "UI_RelicIcon_15021_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Plume of Luxury",
+      "icon": "UI_RelicIcon_15021_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Skeletal Hat",
+      "icon": "UI_RelicIcon_15021_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Bloom Times",
+      "icon": "UI_RelicIcon_15021_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Song of Life",
+      "icon": "UI_RelicIcon_15021_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "DEF +30%"
+    },
+    {
+      "pieces": 4,
+      "description": "A character equipped with this Artifact set will obtain the Curiosity effect in the following conditions: When on the field, the character gains 1 stack after hitting an opponent with a Geo attack, triggering a maximum of once every 0.3s. When off the field, the character gains 1 stack every 3s. Curiosity can stack up to 4 times, each providing 6% DEF and a 6% Geo DMG Bonus. When 6 seconds pass without gaining a Curiosity stack, 1 stack is lost."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 13431,
+  "name": "Footprint of the Rainbow",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Isikhulu",
+  "description": "A keen polearm forged from jade. It gives off rainbow-hued light when exposed to sunlight.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "DEF",
+    "level1": 0.113,
+    "level90": 0.517
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Pact of Flowing Springs",
+      "description": "Using an Elemental Skill increases DEF by 16% for 15s.",
+      "values": [
+        0.16,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Pact of Flowing Springs",
+      "description": "Using an Elemental Skill increases DEF by 20% for 15s.",
+      "values": [
+        0.2,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Pact of Flowing Springs",
+      "description": "Using an Elemental Skill increases DEF by 24% for 15s.",
+      "values": [
+        0.24,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Pact of Flowing Springs",
+      "description": "Using an Elemental Skill increases DEF by 28% for 15s.",
+      "values": [
+        0.28,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Pact of Flowing Springs",
+      "description": "Using an Elemental Skill increases DEF by 32% for 15s.",
+      "values": [
+        0.32,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114065,
+          "name": "Delirious Decadence of the Sacred Lord",
+          "icon": "UI_ItemIcon_114065",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112113,
+          "name": "Axis of the Secret Source",
+          "icon": "UI_ItemIcon_112113",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114066,
+          "name": "Delirious Desolation of the Sacred Lord",
+          "icon": "UI_ItemIcon_114066",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112113,
+          "name": "Axis of the Secret Source",
+          "icon": "UI_ItemIcon_112113",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114066,
+          "name": "Delirious Desolation of the Sacred Lord",
+          "icon": "UI_ItemIcon_114066",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112114,
+          "name": "Sheath of the Secret Source",
+          "icon": "UI_ItemIcon_112114",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114067,
+          "name": "Delirious Demeanor of the Sacred Lord",
+          "icon": "UI_ItemIcon_114067",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112114,
+          "name": "Sheath of the Secret Source",
+          "icon": "UI_ItemIcon_112114",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114067,
+          "name": "Delirious Demeanor of the Sacred Lord",
+          "icon": "UI_ItemIcon_114067",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112115,
+          "name": "Heart of the Secret Source",
+          "icon": "UI_ItemIcon_112115",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114068,
+          "name": "Delirious Divinity of the Sacred Lord",
+          "icon": "UI_ItemIcon_114068",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112115,
+          "name": "Heart of the Secret Source",
+          "icon": "UI_ItemIcon_112115",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 11511,
+  "name": "Key of Khaj-Nisut",
+  "rarity": 5,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Deshret",
+  "description": "One of a paired set of scepters fashioned from obsidian. They say that this can be used as a key to open the gate to a paradise that lies at the end of the ocean of sand.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.144,
+    "level90": 0.662
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Sunken Song of the Sands",
+      "description": "HP increased by 20%. When an Elemental Skill hits opponents, you gain the Grand Hymn effect for 20s. This effect increases the equipping character's Elemental Mastery by 0.12% of their Max HP. This effect can trigger once every 0.3s. Max 3 stacks. When this effect gains 3 stacks, or when the third stack's duration is refreshed, the Elemental Mastery of all nearby party members will be increased by 0.2% of the equipping character's max HP for 20s.",
+      "values": [
+        0.2,
+        0.0012,
+        20,
+        0.3,
+        0.002,
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Sunken Song of the Sands",
+      "description": "HP increased by 25%. When an Elemental Skill hits opponents, you gain the Grand Hymn effect for 20s. This effect increases the equipping character's Elemental Mastery by 0.15% of their Max HP. This effect can trigger once every 0.3s. Max 3 stacks. When this effect gains 3 stacks, or when the third stack's duration is refreshed, the Elemental Mastery of all nearby party members will be increased by 0.25% of the equipping character's max HP for 20s.",
+      "values": [
+        0.25,
+        0.0015,
+        20,
+        0.3,
+        0.0025,
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Sunken Song of the Sands",
+      "description": "HP increased by 30%. When an Elemental Skill hits opponents, you gain the Grand Hymn effect for 20s. This effect increases the equipping character's Elemental Mastery by 0.18% of their Max HP. This effect can trigger once every 0.3s. Max 3 stacks. When this effect gains 3 stacks, or when the third stack's duration is refreshed, the Elemental Mastery of all nearby party members will be increased by 0.3% of the equipping character's max HP for 20s.",
+      "values": [
+        0.3,
+        0.0018,
+        20,
+        0.3,
+        0.003,
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Sunken Song of the Sands",
+      "description": "HP increased by 35%. When an Elemental Skill hits opponents, you gain the Grand Hymn effect for 20s. This effect increases the equipping character's Elemental Mastery by 0.21% of their Max HP. This effect can trigger once every 0.3s. Max 3 stacks. When this effect gains 3 stacks, or when the third stack's duration is refreshed, the Elemental Mastery of all nearby party members will be increased by 0.35% of the equipping character's max HP for 20s.",
+      "values": [
+        0.35,
+        0.0021,
+        20,
+        0.3,
+        0.0035,
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Sunken Song of the Sands",
+      "description": "HP increased by 40%. When an Elemental Skill hits opponents, you gain the Grand Hymn effect for 20s. This effect increases the equipping character's Elemental Mastery by 0.24% of their Max HP. This effect can trigger once every 0.3s. Max 3 stacks. When this effect gains 3 stacks, or when the third stack's duration is refreshed, the Elemental Mastery of all nearby party members will be increased by 0.4% of the equipping character's max HP for 20s.",
+      "values": [
+        0.4,
+        0.0024,
+        20,
+        0.3,
+        0.004,
+        20,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114037,
+          "name": "Copper Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114037",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112071,
+          "name": "Damaged Prism",
+          "icon": "UI_ItemIcon_112071",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112071,
+          "name": "Damaged Prism",
+          "icon": "UI_ItemIcon_112071",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112072,
+          "name": "Turbid Prism",
+          "icon": "UI_ItemIcon_112072",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112072,
+          "name": "Turbid Prism",
+          "icon": "UI_ItemIcon_112072",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112073,
+          "name": "Radiant Prism",
+          "icon": "UI_ItemIcon_112073",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114040,
+          "name": "Golden Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114040",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112073,
+          "name": "Radiant Prism",
+          "icon": "UI_ItemIcon_112073",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

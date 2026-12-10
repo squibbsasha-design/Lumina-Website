@@ -1,0 +1,263 @@
+{
+  "id": 13507,
+  "name": "Calamity Queller",
+  "rarity": 5,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Santika",
+  "description": "A keenly honed weapon forged from some strange crystal. Its faint blue light seems to whisper of countless matters now past.",
+  "baseAtk": {
+    "level1": 49.138,
+    "level90": 553.88
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.036,
+    "level90": 0.165
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Extinguishing Precept",
+      "description": "Gain 12% All Elemental DMG Bonus. Obtain Consummation for 20s after using an Elemental Skill, causing ATK to increase by 3.2% per second. This ATK increase has a maximum of 6 stacks. When the character equipped with this weapon is not on the field, Consummation's ATK increase is doubled.",
+      "values": [
+        0.12,
+        1,
+        0.032,
+        6,
+        20,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Extinguishing Precept",
+      "description": "Gain 15% All Elemental DMG Bonus. Obtain Consummation for 20s after using an Elemental Skill, causing ATK to increase by 4% per second. This ATK increase has a maximum of 6 stacks. When the character equipped with this weapon is not on the field, Consummation's ATK increase is doubled.",
+      "values": [
+        0.15,
+        1,
+        0.04,
+        6,
+        20,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Extinguishing Precept",
+      "description": "Gain 18% All Elemental DMG Bonus. Obtain Consummation for 20s after using an Elemental Skill, causing ATK to increase by 4.8% per second. This ATK increase has a maximum of 6 stacks. When the character equipped with this weapon is not on the field, Consummation's ATK increase is doubled.",
+      "values": [
+        0.18,
+        1,
+        0.048,
+        6,
+        20,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Extinguishing Precept",
+      "description": "Gain 21% All Elemental DMG Bonus. Obtain Consummation for 20s after using an Elemental Skill, causing ATK to increase by 5.6% per second. This ATK increase has a maximum of 6 stacks. When the character equipped with this weapon is not on the field, Consummation's ATK increase is doubled.",
+      "values": [
+        0.21,
+        1,
+        0.056,
+        6,
+        20,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Extinguishing Precept",
+      "description": "Gain 24% All Elemental DMG Bonus. Obtain Consummation for 20s after using an Elemental Skill, causing ATK to increase by 6.4% per second. This ATK increase has a maximum of 6 stacks. When the character equipped with this weapon is not on the field, Consummation's ATK increase is doubled.",
+      "values": [
+        0.24,
+        1,
+        0.064,
+        6,
+        20,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114017,
+          "name": "Mist Veiled Lead Elixir",
+          "icon": "UI_ItemIcon_114017",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112026,
+          "name": "Mist Grass Pollen",
+          "icon": "UI_ItemIcon_112026",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114018,
+          "name": "Mist Veiled Mercury Elixir",
+          "icon": "UI_ItemIcon_114018",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112026,
+          "name": "Mist Grass Pollen",
+          "icon": "UI_ItemIcon_112026",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114018,
+          "name": "Mist Veiled Mercury Elixir",
+          "icon": "UI_ItemIcon_114018",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112027,
+          "name": "Mist Grass",
+          "icon": "UI_ItemIcon_112027",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114019,
+          "name": "Mist Veiled Gold Elixir",
+          "icon": "UI_ItemIcon_114019",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112027,
+          "name": "Mist Grass",
+          "icon": "UI_ItemIcon_112027",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114019,
+          "name": "Mist Veiled Gold Elixir",
+          "icon": "UI_ItemIcon_114019",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112028,
+          "name": "Mist Grass Wick",
+          "icon": "UI_ItemIcon_112028",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114020,
+          "name": "Mist Veiled Primo Elixir",
+          "icon": "UI_ItemIcon_114020",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112028,
+          "name": "Mist Grass Wick",
+          "icon": "UI_ItemIcon_112028",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

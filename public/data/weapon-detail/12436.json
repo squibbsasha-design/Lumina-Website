@@ -1,0 +1,248 @@
+{
+  "id": 12436,
+  "name": "Blade of Atonement",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_GlintstoneClaymore",
+  "description": "",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 2,
+      "name": "",
+      "description": "",
+      "values": [
+        80,
+        12,
+        0.20000000298023224,
+        12,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "",
+      "description": "",
+      "values": [
+        96,
+        12,
+        0.23999999463558197,
+        12,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "",
+      "description": "",
+      "values": [
+        112,
+        12,
+        0.2800000011920929,
+        12,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "",
+      "description": "",
+      "values": [
+        128,
+        12,
+        0.3199999928474426,
+        12,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114085,
+          "name": "",
+          "icon": "UI_ItemIcon_114085",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112155,
+          "name": "",
+          "icon": "UI_ItemIcon_112155",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112149,
+          "name": "",
+          "icon": "UI_ItemIcon_112149",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114086,
+          "name": "",
+          "icon": "UI_ItemIcon_114086",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112155,
+          "name": "",
+          "icon": "UI_ItemIcon_112155",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112149,
+          "name": "",
+          "icon": "UI_ItemIcon_112149",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114086,
+          "name": "",
+          "icon": "UI_ItemIcon_114086",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112156,
+          "name": "",
+          "icon": "UI_ItemIcon_112156",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112150,
+          "name": "",
+          "icon": "UI_ItemIcon_112150",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114087,
+          "name": "",
+          "icon": "UI_ItemIcon_114087",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112156,
+          "name": "",
+          "icon": "UI_ItemIcon_112156",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112150,
+          "name": "",
+          "icon": "UI_ItemIcon_112150",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114087,
+          "name": "",
+          "icon": "UI_ItemIcon_114087",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112157,
+          "name": "",
+          "icon": "UI_ItemIcon_112157",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112151,
+          "name": "",
+          "icon": "UI_ItemIcon_112151",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114088,
+          "name": "",
+          "icon": "UI_ItemIcon_114088",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112157,
+          "name": "",
+          "icon": "UI_ItemIcon_112157",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112151,
+          "name": "",
+          "icon": "UI_ItemIcon_112151",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

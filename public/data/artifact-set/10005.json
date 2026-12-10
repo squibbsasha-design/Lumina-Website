@@ -1,0 +1,48 @@
+{
+  "id": 10005,
+  "name": "Berserker",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10005_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Berserker's Bone Goblet",
+      "icon": "UI_RelicIcon_10005_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Berserker's Indigo Feather",
+      "icon": "UI_RelicIcon_10005_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Berserker's Battle Mask",
+      "icon": "UI_RelicIcon_10005_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Berserker's Rose",
+      "icon": "UI_RelicIcon_10005_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Berserker's Timepiece",
+      "icon": "UI_RelicIcon_10005_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "CRIT Rate +12%"
+    },
+    {
+      "pieces": 4,
+      "description": "When HP is below 70%, CRIT Rate increases by an additional 24%."
+    }
+  ]
+}

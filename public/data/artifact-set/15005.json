@@ -1,0 +1,48 @@
+{
+  "id": 15005,
+  "name": "Thundering Fury",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15005_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Omen of Thunderstorm",
+      "icon": "UI_RelicIcon_15005_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Survivor of Catastrophe",
+      "icon": "UI_RelicIcon_15005_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Thunder Summoner's Crown",
+      "icon": "UI_RelicIcon_15005_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Thunderbird's Mercy",
+      "icon": "UI_RelicIcon_15005_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Hourglass of Thunder",
+      "icon": "UI_RelicIcon_15005_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Electro DMG Bonus +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "Increases DMG caused by Overloaded, Electro-Charged, Superconduct, and Hyperbloom by 40%, and the DMG Bonus conferred by Aggravate is increased by 20%. When Quicken or the aforementioned Elemental Reactions are triggered, Elemental Skill CD is decreased by 1s. Can only occur once every 0.8s."
+    }
+  ]
+}

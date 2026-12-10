@@ -1,0 +1,315 @@
+{
+  "id": 11000030,
+  "name": "Greatsword Maiden",
+  "rarity": 4,
+  "element": "",
+  "weaponType": "Claymore",
+  "icon": "UI_AvatarIcon_Qin",
+  "description": "",
+  "baseStats": {
+    "hp": 189.5,
+    "atk": 5.6,
+    "def": 10.5,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": null,
+    "skill": null,
+    "burst": null
+  },
+  "passives": [
+    {
+      "name": "Stellar Predator",
+      "description": "When Fischl hits Oz with a fully-charged Aimed Shot, Oz brings down Thundering Retribution, dealing <color=#FFACFFFF>AoE Electro DMG</color> equal to 152.7% of the arrow's DMG.",
+      "icon": "UI_Talent_S_Fischl_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Undone Be Thy Sinful Hex",
+      "description": "If your current active character triggers an <color=#FFACFFFF>Electro-related Elemental Reaction</color> when Oz is on the field, the opponent shall be stricken with Thundering Retribution that deals <color=#FFACFFFF>Electro DMG</color> equal to 80% of Fischl's ATK.",
+      "icon": "UI_Talent_S_Fischl_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Mein Hausgarten",
+      "description": "When dispatched on an expedition in Mondstadt, time consumed is reduced by 25%.",
+      "icon": "UI_Talent_Expedition_Mengde",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Gaze of the Deep",
+      "description": "Even when Oz is not present in combat, he can still watch over Fischl through his raven eyes. When Fischl performs a Normal Attack against an opponent, Oz fires a coordinated attack, dealing DMG equal to 22% of Fischl's ATK.",
+      "icon": "UI_Talent_S_Fischl_01"
+    },
+    {
+      "name": "Devourer of All Sins",
+      "description": "When <color=#FFD780FF>Nightrider</color> is used, it deals an additional 200% ATK as DMG, and its AoE is increased by 50%.",
+      "icon": "UI_Talent_S_Fischl_02"
+    },
+    {
+      "name": "Wings of Nightmare",
+      "description": "Increases the Level of <color=#FFD780FF>Nightrider</color> by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Fischl_01"
+    },
+    {
+      "name": "Her Pilgrimage of Bleak",
+      "description": "When <color=#FFD780FF>Midnight Phantasmagoria</color> is used, it deals 222% of ATK as <color=#FFACFFFF>Electro DMG</color> to surrounding opponents.\\nWhen the skill duration ends, Fischl regenerates 20% of her HP.",
+      "icon": "UI_Talent_S_Fischl_03"
+    },
+    {
+      "name": "Against the Fleeing Light",
+      "description": "Increases the Level of <color=#FFD780FF>Midnight Phantasmagoria</color> by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Fischl_02"
+    },
+    {
+      "name": "Evernight Raven",
+      "description": "Extends the duration of Oz's presence on the field by 2s. Additionally, Oz performs coordinated attacks with your active character when present, dealing 30% of Fischl's ATK as <color=#FFACFFFF>Electro DMG</color>.",
+      "icon": "UI_Talent_S_Fischl_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 858.255
+        },
+        {
+          "name": "DEF",
+          "value": 52.326
+        },
+        {
+          "name": "ATK",
+          "value": 22.828
+        }
+      ],
+      "materials": [
+        {
+          "id": 104161,
+          "count": 1
+        },
+        {
+          "id": 101202,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1468.068
+        },
+        {
+          "name": "DEF",
+          "value": 89.505
+        },
+        {
+          "name": "ATK",
+          "value": 39.048
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "count": 3
+        },
+        {
+          "id": 113023,
+          "count": 2
+        },
+        {
+          "id": 101202,
+          "count": 10
+        },
+        {
+          "id": 112044,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2281.151
+        },
+        {
+          "name": "DEF",
+          "value": 139.077
+        },
+        {
+          "name": "ATK",
+          "value": 60.675
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "count": 6
+        },
+        {
+          "id": 113023,
+          "count": 4
+        },
+        {
+          "id": 101202,
+          "count": 20
+        },
+        {
+          "id": 112045,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2890.964
+        },
+        {
+          "name": "DEF",
+          "value": 176.256
+        },
+        {
+          "name": "ATK",
+          "value": 76.895
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "count": 3
+        },
+        {
+          "id": 113023,
+          "count": 8
+        },
+        {
+          "id": 101202,
+          "count": 30
+        },
+        {
+          "id": 112045,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3500.777
+        },
+        {
+          "name": "DEF",
+          "value": 213.435
+        },
+        {
+          "name": "ATK",
+          "value": 93.115
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "count": 6
+        },
+        {
+          "id": 113023,
+          "count": 12
+        },
+        {
+          "id": 101202,
+          "count": 45
+        },
+        {
+          "id": 112046,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4110.59
+        },
+        {
+          "name": "DEF",
+          "value": 250.614
+        },
+        {
+          "name": "ATK",
+          "value": 109.335
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.384
+        }
+      ],
+      "materials": [
+        {
+          "id": 104164,
+          "count": 6
+        },
+        {
+          "id": 113023,
+          "count": 20
+        },
+        {
+          "id": 101202,
+          "count": 60
+        },
+        {
+          "id": 112046,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

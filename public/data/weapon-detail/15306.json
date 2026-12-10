@@ -1,0 +1,131 @@
+{
+  "id": 15306,
+  "name": "Ebony Bow",
+  "rarity": 3,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Hardwood",
+  "description": "A longbow made of ebony wood with stiffer limbs than ordinary bows. It is also a far more powerful weapon.",
+  "baseAtk": {
+    "level1": 38.741,
+    "level90": 284.594
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.077,
+    "level90": 0.352
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Decimate",
+      "description": "Increases DMG against mechanoid Ruin opponents by 40%.",
+      "values": [
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Decimate",
+      "description": "Increases DMG against mechanoid Ruin opponents by 50%.",
+      "values": [
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Decimate",
+      "description": "Increases DMG against mechanoid Ruin opponents by 60%.",
+      "values": [
+        0.6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Decimate",
+      "description": "Increases DMG against mechanoid Ruin opponents by 70%.",
+      "values": [
+        0.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Decimate",
+      "description": "Increases DMG against mechanoid Ruin opponents by 80%.",
+      "values": [
+        0.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": []
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": []
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": []
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": []
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": []
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": []
+    }
+  ]
+}

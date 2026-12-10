@@ -1,0 +1,48 @@
+{
+  "id": 10001,
+  "name": "Resolution of Sojourner",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10001_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Goblet of the Sojourner",
+      "icon": "UI_RelicIcon_10001_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Feather of Homecoming",
+      "icon": "UI_RelicIcon_10001_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Crown of Parting",
+      "icon": "UI_RelicIcon_10001_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Heart of Comradeship",
+      "icon": "UI_RelicIcon_10001_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Sundial of the Sojourner",
+      "icon": "UI_RelicIcon_10001_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "Increases Charged Attack CRIT Rate by 30%."
+    }
+  ]
+}

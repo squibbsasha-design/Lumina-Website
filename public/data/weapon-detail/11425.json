@@ -1,0 +1,263 @@
+{
+  "id": 11425,
+  "name": "Finale of the Deep",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Vorpal",
+  "description": "This longsword is as silent as the mysterious ocean depths. It is even more ancient than its stylings might imply.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "An End Sublime",
+      "description": "When using an Elemental Skill, ATK will be increased by 12% for 15s, and a Bond of Life worth 25% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, a maximum of 150 ATK will be gained based on 2.4% of the total amount of the Life Bond cleared, lasting for 15s.",
+      "values": [
+        0.12,
+        15,
+        0.25,
+        0.024,
+        150,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "An End Sublime",
+      "description": "When using an Elemental Skill, ATK will be increased by 15% for 15s, and a Bond of Life worth 25% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, a maximum of 187.5 ATK will be gained based on 3% of the total amount of the Life Bond cleared, lasting for 15s.",
+      "values": [
+        0.15,
+        15,
+        0.25,
+        0.03,
+        187.5,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "An End Sublime",
+      "description": "When using an Elemental Skill, ATK will be increased by 18% for 15s, and a Bond of Life worth 25% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, a maximum of 225 ATK will be gained based on 3.6% of the total amount of the Life Bond cleared, lasting for 15s.",
+      "values": [
+        0.18,
+        15,
+        0.25,
+        0.036,
+        225,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "An End Sublime",
+      "description": "When using an Elemental Skill, ATK will be increased by 21% for 15s, and a Bond of Life worth 25% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, a maximum of 262.5 ATK will be gained based on 4.2% of the total amount of the Life Bond cleared, lasting for 15s.",
+      "values": [
+        0.21,
+        15,
+        0.25,
+        0.042,
+        262.5,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "An End Sublime",
+      "description": "When using an Elemental Skill, ATK will be increased by 24% for 15s, and a Bond of Life worth 25% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, a maximum of 300 ATK will be gained based on 4.8% of the total amount of the Life Bond cleared, lasting for 15s.",
+      "values": [
+        0.24,
+        15,
+        0.25,
+        0.048,
+        300,
+        15,
+        10,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114053,
+          "name": "Dross of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114053",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112044,
+          "name": "Old Handguard",
+          "icon": "UI_ItemIcon_112044",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112045,
+          "name": "Kageuchi Handguard",
+          "icon": "UI_ItemIcon_112045",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114056,
+          "name": "Essence of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114056",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112046,
+          "name": "Famed Handguard",
+          "icon": "UI_ItemIcon_112046",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

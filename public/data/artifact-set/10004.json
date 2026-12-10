@@ -1,0 +1,48 @@
+{
+  "id": 10004,
+  "name": "Tiny Miracle",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10004_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Tiny Miracle's Goblet",
+      "icon": "UI_RelicIcon_10004_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Tiny Miracle's Feather",
+      "icon": "UI_RelicIcon_10004_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Tiny Miracle's Earrings",
+      "icon": "UI_RelicIcon_10004_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Tiny Miracle's Flower",
+      "icon": "UI_RelicIcon_10004_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Tiny Miracle's Hourglass",
+      "icon": "UI_RelicIcon_10004_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "All Elemental RES increased by 20%."
+    },
+    {
+      "pieces": 4,
+      "description": "Incoming elemental DMG increases corresponding Elemental RES by 30% for 10s. Can only occur once every 10s."
+    }
+  ]
+}

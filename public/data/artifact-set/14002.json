@@ -1,0 +1,48 @@
+{
+  "id": 14002,
+  "name": "Thundersoother",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_14002_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Thundersoother's Goblet",
+      "icon": "UI_RelicIcon_14002_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Thundersoother's Plume",
+      "icon": "UI_RelicIcon_14002_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Thundersoother's Diadem",
+      "icon": "UI_RelicIcon_14002_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Thundersoother's Heart",
+      "icon": "UI_RelicIcon_14002_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Hour of Soothing Thunder",
+      "icon": "UI_RelicIcon_14002_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Electro RES increased by 40%."
+    },
+    {
+      "pieces": 4,
+      "description": "Increases DMG against opponents affected by Electro by 35%."
+    }
+  ]
+}

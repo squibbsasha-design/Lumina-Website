@@ -1,0 +1,263 @@
+{
+  "id": 14425,
+  "name": "Flowing Purity",
+  "rarity": 4,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Vorpal",
+  "description": "A strangely-shaped anthology of scripts. All the scripts written by Coppelius are recorded within.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Unfinished Masterpiece",
+      "description": "When using an Elemental Skill, All Elemental DMG Bonus will be increased by 8% for 15s, and a Bond of Life worth 24% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, every 1,000 HP cleared in the process will provide 2% All Elemental DMG Bonus, up to a maximum of 12%. This effect lasts 15s.",
+      "values": [
+        0.08,
+        15,
+        0.24,
+        0.02,
+        0.12,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Unfinished Masterpiece",
+      "description": "When using an Elemental Skill, All Elemental DMG Bonus will be increased by 10% for 15s, and a Bond of Life worth 24% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, every 1,000 HP cleared in the process will provide 2.5% All Elemental DMG Bonus, up to a maximum of 15%. This effect lasts 15s.",
+      "values": [
+        0.1,
+        15,
+        0.24,
+        0.025,
+        0.15,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Unfinished Masterpiece",
+      "description": "When using an Elemental Skill, All Elemental DMG Bonus will be increased by 12% for 15s, and a Bond of Life worth 24% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, every 1,000 HP cleared in the process will provide 3% All Elemental DMG Bonus, up to a maximum of 18%. This effect lasts 15s.",
+      "values": [
+        0.12,
+        15,
+        0.24,
+        0.03,
+        0.18,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Unfinished Masterpiece",
+      "description": "When using an Elemental Skill, All Elemental DMG Bonus will be increased by 14% for 15s, and a Bond of Life worth 24% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, every 1,000 HP cleared in the process will provide 3.5% All Elemental DMG Bonus, up to a maximum of 21%. This effect lasts 15s.",
+      "values": [
+        0.14,
+        15,
+        0.24,
+        0.035,
+        0.21,
+        15,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Unfinished Masterpiece",
+      "description": "When using an Elemental Skill, All Elemental DMG Bonus will be increased by 16% for 15s, and a Bond of Life worth 24% of Max HP will be granted. This effect can be triggered once every 10s. When the Bond of Life is cleared, every 1,000 HP cleared in the process will provide 4% All Elemental DMG Bonus, up to a maximum of 24%. This effect lasts 15s.",
+      "values": [
+        0.16,
+        15,
+        0.24,
+        0.04,
+        0.24,
+        15,
+        10,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114053,
+          "name": "Dross of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114053",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112089,
+          "name": "Rift Core",
+          "icon": "UI_ItemIcon_112089",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112089,
+          "name": "Rift Core",
+          "icon": "UI_ItemIcon_112089",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112090,
+          "name": "Foreign Synapse",
+          "icon": "UI_ItemIcon_112090",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112090,
+          "name": "Foreign Synapse",
+          "icon": "UI_ItemIcon_112090",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112091,
+          "name": "Alien Life Core",
+          "icon": "UI_ItemIcon_112091",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114056,
+          "name": "Essence of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114056",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112091,
+          "name": "Alien Life Core",
+          "icon": "UI_ItemIcon_112091",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 14303,
+  "name": "Otherworldly Story",
+  "rarity": 3,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Lightnov",
+  "description": "A cheap fantasy novel with no value whatsoever. Any claim that it possesses the power of catalysis is also pure fantasy.",
+  "baseAtk": {
+    "level1": 38.741,
+    "level90": 284.594
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.085,
+    "level90": 0.39
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Energy Shower",
+      "description": "Picking up an Elemental Energy Orb/Particle recovers 1% HP.",
+      "values": [
+        0.01,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Energy Shower",
+      "description": "Each Elemental Orb or Particle collected restores 1.25% HP.",
+      "values": [
+        0.0125,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Energy Shower",
+      "description": "Each Elemental Orb or Particle collected restores 1.5% HP.",
+      "values": [
+        0.015,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Energy Shower",
+      "description": "Each Elemental Orb or Particle collected restores 1.75% HP.",
+      "values": [
+        0.0175,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Energy Shower",
+      "description": "Each Elemental Orb or Particle collected restores 2% HP.",
+      "values": [
+        0.02,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114009,
+          "name": "Fetters of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114009",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 8
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 8
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112025,
+          "name": "Chaos Core",
+          "icon": "UI_ItemIcon_112025",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114012,
+          "name": "Dream of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114012",
+          "rarity": 5,
+          "count": 3
+        },
+        {
+          "id": 112025,
+          "name": "Chaos Core",
+          "icon": "UI_ItemIcon_112025",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

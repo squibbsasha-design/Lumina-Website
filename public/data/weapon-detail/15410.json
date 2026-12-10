@@ -1,0 +1,263 @@
+{
+  "id": 15410,
+  "name": "Alley Hunter",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Outlaw",
+  "description": "An intricate, opulent longbow. It once belonged to a gentleman thief who was never caught.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Oppidan Ambush",
+      "description": "While the character equipped with this weapon is in the party but not on the field, their DMG increases by 2% every second up to a max of 20%. When the character is on the field for more than 4s, the aforementioned DMG buff decreases by 4% per second until it reaches 0%.",
+      "values": [
+        0.02,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Oppidan Ambush",
+      "description": "While the character equipped with this weapon is in the party but not on the field, their DMG increases by 2.5% every second up to a max of 25%. When the character is on the field for more than 4s, the aforementioned DMG buff decreases by 5% per second until it reaches 0%.",
+      "values": [
+        0.025,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Oppidan Ambush",
+      "description": "While the character equipped with this weapon is in the party but not on the field, their DMG increases by 3% every second up to a max of 30%. When the character is on the field for more than 4s, the aforementioned DMG buff decreases by 6% per second until it reaches 0%.",
+      "values": [
+        0.03,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Oppidan Ambush",
+      "description": "While the character equipped with this weapon is in the party but not on the field, their DMG increases by 3.5% every second up to a max of 35%. When the character is on the field for more than 4s, the aforementioned DMG buff decreases by 7% per second until it reaches 0%.",
+      "values": [
+        0.035,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Oppidan Ambush",
+      "description": "While the character equipped with this weapon is in the party but not on the field, their DMG increases by 4% every second up to a max of 40%. When the character is on the field for more than 4s, the aforementioned DMG buff decreases by 8% per second until it reaches 0%.",
+      "values": [
+        0.04,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114009,
+          "name": "Fetters of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112025,
+          "name": "Chaos Core",
+          "icon": "UI_ItemIcon_112025",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114012,
+          "name": "Dream of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114012",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112025,
+          "name": "Chaos Core",
+          "icon": "UI_ItemIcon_112025",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4105 @@
+{
+  "id": 10000026,
+  "name": "Xiao",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Polearm",
+  "icon": "UI_AvatarIcon_Xiao",
+  "splash": "UI_Gacha_AvatarImg_Xiao",
+  "description": "",
+  "welcome": "If you awake to a knife at your throat, if monsters dig their claws into you, if death comes knocking at your door... Call out my name. Adeptus Xiao. I will be here when you call.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108081,
+    "name": "Almond Tofu",
+    "icon": "UI_ItemIcon_100428",
+    "rarity": 2,
+    "description": "A dessert made out of almond. It has a silky-smooth texture with a long-lasting aroma of almond. It's named tofu only because of its tofu-like shape.",
+    "effect": "Increases all party members' ATK by 81 for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 991.5,
+    "atk": 27.2,
+    "def": 62.2,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Whirlwind Thrust",
+      "description": "Normal Attack\\nPerforms up to 6 consecutive spear strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to perform an upward thrust.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.\\nXiao does not take DMG from performing Plunging Attacks.",
+      "icon": "Skill_A_03",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 2631,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.27544,
+            0.27544,
+            0.56936,
+            0.68552,
+            0.37664,
+            0.37664,
+            0.71544,
+            0.95832,
+            1.21088,
+            25,
+            0.818335,
+            1.636323,
+            2.043855,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.29422,
+            0.29422,
+            0.60818,
+            0.73226,
+            0.40232,
+            0.40232,
+            0.76422,
+            1.02366,
+            1.29344,
+            25,
+            0.884943,
+            1.769512,
+            2.210216,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104310,
+              "name": "Teachings of Prosperity",
+              "icon": "UI_ItemIcon_104310",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112002,
+              "name": "Slime Condensate",
+              "icon": "UI_ItemIcon_112002",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.313,
+            0.313,
+            0.647,
+            0.779,
+            0.428,
+            0.428,
+            0.813,
+            1.089,
+            1.376,
+            25,
+            0.951552,
+            1.902701,
+            2.376576,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.33804,
+            0.33804,
+            0.69876,
+            0.84132,
+            0.46224,
+            0.46224,
+            0.87804,
+            1.17612,
+            1.48608,
+            25,
+            1.046707,
+            2.092971,
+            2.614234,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.35682,
+            0.35682,
+            0.73758,
+            0.88806,
+            0.48792,
+            0.48792,
+            0.92682,
+            1.24146,
+            1.56864,
+            25,
+            1.113316,
+            2.22616,
+            2.780594,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.37873,
+            0.37873,
+            0.78287,
+            0.94259,
+            0.51788,
+            0.51788,
+            0.98373,
+            1.31769,
+            1.66496,
+            25,
+            1.18944,
+            2.378376,
+            2.97072,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4069,
+            0.4069,
+            0.8411,
+            1.0127,
+            0.5564,
+            0.5564,
+            1.0569,
+            1.4157,
+            1.7888,
+            25,
+            1.294111,
+            2.587673,
+            3.232143,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.43507,
+            0.43507,
+            0.89933,
+            1.08281,
+            0.59492,
+            0.59492,
+            1.13007,
+            1.51371,
+            1.91264,
+            25,
+            1.398781,
+            2.79697,
+            3.493567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.46324,
+            0.46324,
+            0.95756,
+            1.15292,
+            0.63344,
+            0.63344,
+            1.20324,
+            1.61172,
+            2.03648,
+            25,
+            1.503452,
+            3.006267,
+            3.75499,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.49141,
+            0.49141,
+            1.01579,
+            1.22303,
+            0.67196,
+            0.67196,
+            1.27641,
+            1.70973,
+            2.16032,
+            25,
+            1.617638,
+            3.234591,
+            4.040179,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.51958,
+            0.51958,
+            1.07402,
+            1.29314,
+            0.71048,
+            0.71048,
+            1.34958,
+            1.80774,
+            2.28416,
+            25,
+            1.731825,
+            3.462915,
+            4.325368,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.54775,
+            0.54775,
+            1.13225,
+            1.36325,
+            0.749,
+            0.749,
+            1.42275,
+            1.90575,
+            2.408,
+            25,
+            1.846011,
+            3.69124,
+            4.610557,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.57592,
+            0.57592,
+            1.19048,
+            1.43336,
+            0.78752,
+            0.78752,
+            1.49592,
+            2.00376,
+            2.53184,
+            25,
+            1.960197,
+            3.919564,
+            4.895747,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.60409,
+            0.60409,
+            1.24871,
+            1.50347,
+            0.82604,
+            0.82604,
+            1.56909,
+            2.10177,
+            2.65568,
+            25,
+            2.074383,
+            4.147888,
+            5.180936,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}+{param2:F1P}",
+            "2-Hit DMG|{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "6-Hit DMG|{param8:F1P}",
+            "Charged Attack DMG|{param9:P}",
+            "Charged Attack Stamina Cost|{param10:F1}",
+            "Plunge DMG|{param11:P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.63226,
+            0.63226,
+            1.30694,
+            1.57358,
+            0.86456,
+            0.86456,
+            1.64226,
+            2.19978,
+            2.77952,
+            25,
+            2.18857,
+            4.376212,
+            5.466125,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Lemniscatic Wind Cycling",
+      "description": "Xiao lunges forward, dealing Anemo DMG to opponents in his path.\\nCan be used in mid-air.\\nStarts with 2 charges.\\n\\nAccording to the legends of another land, the world will someday be crushed by two great wind wheels. Xiao's mastery over polearms is transcendent, ripping his foes apart like those legendary wind wheels.",
+      "icon": "Skill_S_Xiao_01",
+      "cdTime": 10,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 2632,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.528,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.7176,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104310,
+              "name": "Teachings of Prosperity",
+              "icon": "UI_ItemIcon_104310",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112002,
+              "name": "Slime Condensate",
+              "icon": "UI_ItemIcon_112002",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.9072,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.16,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.3496,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.5392,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.792,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.0448,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.2976,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.5504,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.8032,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.056,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.372,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.688,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.004,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Bane of All Evil",
+      "description": "Xiao dons the Yaksha Mask that set gods and demons trembling millennia ago.\\n\\nYaksha's Mask\\n·Greatly increases Xiao's jumping ability.\\n·Increases his attack AoE and attack DMG.\\n·Converts attack DMG into Anemo DMG, which cannot be overridden by any other elemental infusion.\\n\\nIn this state, Xiao will continuously lose HP.\\nThe effects of this skill end when Xiao leaves the field.\\n\\nDonning the Mask of the Yaksha, Xiao takes the terrifying, demon-conquering form of the Vigilant Yaksha. But this great power has also brought him great suffering. Some call him \"The Bane of All Evil.\"",
+      "icon": "Skill_E_Xiao_01",
+      "cdTime": 18,
+      "costElemVal": 70,
+      "costStamina": 0,
+      "proudSkillGroupId": 2639,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5845,
+            0.03,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6195,
+            0.03,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104310,
+              "name": "Teachings of Prosperity",
+              "icon": "UI_ItemIcon_104310",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112002,
+              "name": "Slime Condensate",
+              "icon": "UI_ItemIcon_112002",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6545,
+            0.03,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.7,
+            0.025,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.735,
+            0.025,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.77,
+            0.025,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104311,
+              "name": "Guide to Prosperity",
+              "icon": "UI_ItemIcon_104311",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8155,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.861,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9065,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.952,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104312,
+              "name": "Philosophies of Prosperity",
+              "icon": "UI_ItemIcon_104312",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9975,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.043,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0885,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.134,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Normal/Charged/Plunging Attack DMG Bonus|{param1:F1P}",
+            "Life Drain|{param2:F1P} Current HP Per Second",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1795,
+            0.02,
+            15,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104151,
+        "name": "Vayuda Turquoise Sliver",
+        "icon": "UI_ItemIcon_104151",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112002,
+        "name": "Slime Condensate",
+        "icon": "UI_ItemIcon_112002",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112002,
+        "name": "Slime Condensate",
+        "icon": "UI_ItemIcon_112002",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112003,
+        "name": "Slime Secretions",
+        "icon": "UI_ItemIcon_112003",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112003,
+        "name": "Slime Secretions",
+        "icon": "UI_ItemIcon_112003",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112004,
+        "name": "Slime Concentrate",
+        "icon": "UI_ItemIcon_112004",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104154,
+        "name": "Vayuda Turquoise Gemstone",
+        "icon": "UI_ItemIcon_104154",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112004,
+        "name": "Slime Concentrate",
+        "icon": "UI_ItemIcon_112004",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104310,
+          "name": "Teachings of Prosperity",
+          "icon": "UI_ItemIcon_104310",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104311,
+          "name": "Guide to Prosperity",
+          "icon": "UI_ItemIcon_104311",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104312,
+          "name": "Philosophies of Prosperity",
+          "icon": "UI_ItemIcon_104312",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Conqueror of Evil: Tamer of Demons",
+      "description": "While under the effects of Bane of All Evil, all DMG dealt by Xiao increases by 5%. DMG increases by a further 5% for every 3s the ability persists.\\nThe maximum DMG Bonus is 25%.",
+      "icon": "UI_Talent_S_Xiao_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Dissolution Eon: Heaven Fall",
+      "description": "Using Lemniscatic Wind Cycling increases the DMG of subsequent uses of Lemniscatic Wind Cycling by 15%.\\nThis effect lasts for 7s, and has a maximum of 3 stacks. Gaining a new stack refreshes the effect's duration.",
+      "icon": "UI_Talent_S_Xiao_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Transcension: Gravity Defier",
+      "description": "Decreases climbing Stamina consumption for your own party members by 20%.\\nNot stackable with Passive Talents that provide the exact same effects.",
+      "icon": "UI_Talent_Explosion_Climb",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Dissolution Eon: Destroyer of Worlds",
+      "description": "Increases Lemniscatic Wind Cycling's charges by 1.",
+      "icon": "UI_Talent_S_Xiao_01"
+    },
+    {
+      "name": "Annihilation Eon: Blossom of Kaleidos",
+      "description": "When in the party and not on the field, Xiao's Energy Recharge is increased by 25%.",
+      "icon": "UI_Talent_S_Xiao_02"
+    },
+    {
+      "name": "Conqueror of Evil: Wrath Deity",
+      "description": "Increases the Level of Lemniscatic Wind Cycling by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Xiao_01"
+    },
+    {
+      "name": "Transcension: Extinction of Suffering",
+      "description": "When Xiao's HP falls below 50%, he gains a 100% DEF Bonus.",
+      "icon": "UI_Talent_S_Xiao_03"
+    },
+    {
+      "name": "Evolution Eon: Origin of Ignorance",
+      "description": "Increases the Level of Bane of All Evil by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Xiao_02"
+    },
+    {
+      "name": "Conqueror of Evil: Guardian Yaksha",
+      "description": "While under the effects of Bane of All Evil, hitting at least 2 opponents with Xiao's Plunging Attack will immediately grant him 1 charge of Lemniscatic Wind Cycling, and for the next 1s, he may use Lemniscatic Wind Cycling while ignoring its CD.",
+      "icon": "UI_Talent_S_Xiao_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 850.081
+        },
+        {
+          "name": "DEF",
+          "value": 53.352
+        },
+        {
+          "name": "ATK",
+          "value": 23.307
+        }
+      ],
+      "materials": [
+        {
+          "id": 104151,
+          "name": "Vayuda Turquoise Sliver",
+          "icon": "UI_ItemIcon_104151",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1454.086
+        },
+        {
+          "name": "DEF",
+          "value": 91.26
+        },
+        {
+          "name": "ATK",
+          "value": 39.867
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.048
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2259.426
+        },
+        {
+          "name": "DEF",
+          "value": 141.804
+        },
+        {
+          "name": "ATK",
+          "value": 61.948
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2863.431
+        },
+        {
+          "name": "DEF",
+          "value": 179.712
+        },
+        {
+          "name": "ATK",
+          "value": 78.508
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3467.436
+        },
+        {
+          "name": "DEF",
+          "value": 217.62
+        },
+        {
+          "name": "ATK",
+          "value": 95.069
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4071.441
+        },
+        {
+          "name": "DEF",
+          "value": 255.528
+        },
+        {
+          "name": "ATK",
+          "value": 111.629
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104154,
+          "name": "Vayuda Turquoise Gemstone",
+          "icon": "UI_ItemIcon_104154",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

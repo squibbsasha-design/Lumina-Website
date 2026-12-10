@@ -1,0 +1,4105 @@
+{
+  "id": 10000037,
+  "name": "Ganyu",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "icon": "UI_AvatarIcon_Ganyu",
+  "splash": "UI_Gacha_AvatarImg_Ganyu",
+  "description": "The secretary at Yuehai Pavilion. The blood of the qilin, an illuminated beast, flows within her veins.",
+  "welcome": "Copy that! Here is a draft Service Agreement for your review and consideration. Effective immediately, if all is in order... Ah! Wait a sec, wait a sec, I forgot to sign it... Gan... Yu... There. Right. Now... What was it you needed me to do for you exactly?",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108202,
+    "name": "Universal Peace",
+    "icon": "UI_ItemIcon_108202",
+    "rarity": 3,
+    "description": "Colorful staple food. Maintains perfect balance between soft and fragrant rice and all kinds of carefully selected sweet ingredients. This dish is mainly known for its meaning as a symbol of prosperity and peace, and less so for its taste. However, with such noble ideals behind it, its flavor should not disappoint.",
+    "effect": "Restores 32% of Max HP and an additional 1,250 HP to the selected character."
+  },
+  "baseStats": {
+    "hp": 762.7,
+    "atk": 26.1,
+    "def": 49.1,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Liutian Archery",
+      "description": "Normal Attack\\nPerforms up to 6 consecutive shots with a bow.\\n\\nCharged Attack\\nPerforms a more precise Aimed Shot with increased DMG.\\nWhile aiming, an icy aura will accumulate on the arrowhead before the arrow is fired. Has different effects based on how long the energy has been charged:\\n·Charge Level 1: Fires off an icy arrow that deals Cryo DMG.\\n·Charge Level 2: Fires off a Frostflake Arrow that deals Cryo DMG. The Frostflake Arrow blooms after hitting its target, dealing AoE Cryo DMG.\\n\\nPlunging Attack\\nFires off a shower of arrows in mid-air before falling and striking the ground, dealing AoE DMG upon impact.",
+      "icon": "Skill_A_02",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 3731,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.31734,
+            0.35604,
+            0.45494,
+            0.45494,
+            0.48246,
+            0.5762,
+            0.4386,
+            1.24,
+            1.28,
+            2.176,
+            0.568288,
+            1.136335,
+            1.419344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.34317,
+            0.38502,
+            0.49197,
+            0.49197,
+            0.52173,
+            0.6231,
+            0.4743,
+            1.333,
+            1.376,
+            2.3392,
+            0.614544,
+            1.228828,
+            1.534872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104313,
+              "name": "Teachings of Diligence",
+              "icon": "UI_ItemIcon_104313",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112038,
+              "name": "Whopperflower Nectar",
+              "icon": "UI_ItemIcon_112038",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.369,
+            0.414,
+            0.529,
+            0.529,
+            0.561,
+            0.67,
+            0.51,
+            1.426,
+            1.472,
+            2.5024,
+            0.6608,
+            1.32132,
+            1.6504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4059,
+            0.4554,
+            0.5819,
+            0.5819,
+            0.6171,
+            0.737,
+            0.561,
+            1.55,
+            1.6,
+            2.72,
+            0.72688,
+            1.453452,
+            1.81544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.43173,
+            0.48438,
+            0.61893,
+            0.61893,
+            0.65637,
+            0.7839,
+            0.5967,
+            1.643,
+            1.696,
+            2.8832,
+            0.773136,
+            1.545944,
+            1.930968,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.46125,
+            0.5175,
+            0.66125,
+            0.66125,
+            0.70125,
+            0.8375,
+            0.6375,
+            1.736,
+            1.792,
+            3.0464,
+            0.826,
+            1.65165,
+            2.063,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.50184,
+            0.56304,
+            0.71944,
+            0.71944,
+            0.76296,
+            0.9112,
+            0.6936,
+            1.86,
+            1.92,
+            3.264,
+            0.898688,
+            1.796995,
+            2.244544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.54243,
+            0.60858,
+            0.77763,
+            0.77763,
+            0.82467,
+            0.9849,
+            0.7497,
+            1.984,
+            2.048,
+            3.4816,
+            0.971376,
+            1.94234,
+            2.426088,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.58302,
+            0.65412,
+            0.83582,
+            0.83582,
+            0.88638,
+            1.0586,
+            0.8058,
+            2.108,
+            2.176,
+            3.6992,
+            1.044064,
+            2.087686,
+            2.607632,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6273,
+            0.7038,
+            0.8993,
+            0.8993,
+            0.9537,
+            1.139,
+            0.867,
+            2.232,
+            2.304,
+            3.9168,
+            1.12336,
+            2.246244,
+            2.80568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.678037,
+            0.760725,
+            0.972038,
+            0.972038,
+            1.030838,
+            1.231125,
+            0.9282,
+            2.356,
+            2.432,
+            4.1344,
+            1.202656,
+            2.404802,
+            3.003728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.737705,
+            0.827669,
+            1.057577,
+            1.057577,
+            1.121551,
+            1.339464,
+            0.9894,
+            2.48,
+            2.56,
+            4.352,
+            1.281952,
+            2.563361,
+            3.201776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.797372,
+            0.894613,
+            1.143116,
+            1.143116,
+            1.212265,
+            1.447803,
+            1.0506,
+            2.635,
+            2.72,
+            4.624,
+            1.361248,
+            2.721919,
+            3.399824,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.857039,
+            0.961556,
+            1.228655,
+            1.228655,
+            1.302979,
+            1.556142,
+            1.1118,
+            2.79,
+            2.88,
+            4.896,
+            1.440544,
+            2.880478,
+            3.597872,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "6-Hit DMG|{param6:F1P}",
+            "Aimed Shot|{param7:F1P}",
+            "Aimed Shot Charge Level 1|{param8:P}",
+            "Frostflake Arrow DMG|{param9:P}",
+            "Frostflake Arrow Bloom DMG|{param10:P}",
+            "Plunge DMG|{param11:F1P}",
+            "Low/High Plunge DMG|{param12:P}/{param13:P}",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.922131,
+            1.034586,
+            1.321971,
+            1.321971,
+            1.401939,
+            1.67433,
+            1.173,
+            2.945,
+            3.04,
+            5.168,
+            1.51984,
+            3.039036,
+            3.79592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Trail of the Qilin",
+      "description": "Leaving a single Ice Lotus behind, Ganyu dashes backward, shunning all impurity and dealing AoE Cryo DMG.\\n\\nIce Lotus\\n·Continuously taunts surrounding opponents, attracting them to attack it.\\n·Endurance scales based on Ganyu's Max HP.\\n·Blooms profusely when destroyed or once its duration ends, dealing AoE Cryo DMG.\\n\\n\"You saw me, you say? You must be mistaken. I was working overtime then.\"",
+      "icon": "Skill_S_Ganyu_01",
+      "cdTime": 10,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 3732,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2,
+            1.32,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.29,
+            1.419,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104313,
+              "name": "Teachings of Diligence",
+              "icon": "UI_ItemIcon_104313",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112038,
+              "name": "Whopperflower Nectar",
+              "icon": "UI_ItemIcon_112038",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.38,
+            1.518,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.5,
+            1.65,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.59,
+            1.749,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.68,
+            1.848,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.8,
+            1.98,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.92,
+            2.112,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.04,
+            2.244,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.16,
+            2.376,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.28,
+            2.508,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.4,
+            2.64,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.55,
+            2.805,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.7,
+            2.97,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Inherited HP|{param1:P}",
+            "Skill DMG|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.85,
+            3.135,
+            6,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Celestial Shower",
+      "description": "Coalesces atmospheric frost and snow to summon a Sacred Cryo Pearl that exorcises evil.\\nDuring its ability duration, the Sacred Cryo Pearl will continuously rain down shards of ice, striking opponents within an AoE and dealing Cryo DMG.\\n\\nGanyu can bring down sweet rains as a matter of course. But against demons and heretics, they become bitter, freezing snow.",
+      "icon": "Skill_E_Ganyu_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 3739,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.70272,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.755424,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104313,
+              "name": "Teachings of Diligence",
+              "icon": "UI_ItemIcon_104313",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112038,
+              "name": "Whopperflower Nectar",
+              "icon": "UI_ItemIcon_112038",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.808128,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8784,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.931104,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.983808,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112039,
+              "name": "Shimmering Nectar",
+              "icon": "UI_ItemIcon_112039",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.05408,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.124352,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.194624,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.264896,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112040,
+              "name": "Energy Nectar",
+              "icon": "UI_ItemIcon_112040",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113015,
+              "name": "Shadow of the Warrior",
+              "icon": "UI_ItemIcon_113015",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.335168,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.40544,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.49328,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.58112,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Ice Shard DMG|{param1:P}",
+            "Duration|{param2:F1}s",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.66896,
+            15,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104161,
+        "name": "Shivada Jade Sliver",
+        "icon": "UI_ItemIcon_104161",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112038,
+        "name": "Whopperflower Nectar",
+        "icon": "UI_ItemIcon_112038",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112038,
+        "name": "Whopperflower Nectar",
+        "icon": "UI_ItemIcon_112038",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112039,
+        "name": "Shimmering Nectar",
+        "icon": "UI_ItemIcon_112039",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112039,
+        "name": "Shimmering Nectar",
+        "icon": "UI_ItemIcon_112039",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112040,
+        "name": "Energy Nectar",
+        "icon": "UI_ItemIcon_112040",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104164,
+        "name": "Shivada Jade Gemstone",
+        "icon": "UI_ItemIcon_104164",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100031,
+        "name": "Qingxin",
+        "icon": "UI_ItemIcon_100031",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112040,
+        "name": "Energy Nectar",
+        "icon": "UI_ItemIcon_112040",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113015,
+          "name": "Shadow of the Warrior",
+          "icon": "UI_ItemIcon_113015",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Undivided Heart",
+      "description": "After firing a Frostflake Arrow, the CRIT Rate of subsequent Frostflake Arrows and their resulting bloom effects is increased by 20% for 5s.",
+      "icon": "UI_Talent_S_Ganyu_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Harmony Between Heaven and Earth",
+      "description": "Celestial Shower grants a 20% Cryo DMG Bonus to active party members in the AoE.",
+      "icon": "UI_Talent_S_Ganyu_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Preserved for the Hunt",
+      "description": "Refunds 15% of the ore used when crafting Bow-type weapons.",
+      "icon": "UI_Talent_Forge_Bow",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Dew-Drinker",
+      "description": "Charge Level 2 Frostflake Arrows or Frostflake Arrow Blooms decrease opponents' Cryo RES by 15% for 6s upon hit.\\nA hit also regenerates 2 Energy for Ganyu. This effect can only occur once per Charge Level 2 Frostflake Arrow, regardless if Frostflake Arrow itself or its Bloom hits the target.",
+      "icon": "UI_Talent_S_Ganyu_01"
+    },
+    {
+      "name": "The Auspicious",
+      "description": "Trail of the Qilin gains 1 additional charge.",
+      "icon": "UI_Talent_S_Ganyu_02"
+    },
+    {
+      "name": "Cloud-Strider",
+      "description": "Increases the Level of Celestial Shower by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Ganyu_01"
+    },
+    {
+      "name": "Westward Sojourn",
+      "description": "Opponents standing within the AoE of Celestial Shower take increased DMG. This effect strengthens over time.\\nIncreased DMG taken begins at 5% and increases by 5% every 3s, up to a maximum of 25%.\\nThe effect lingers for 3s after the opponent leaves the AoE.",
+      "icon": "UI_Talent_S_Ganyu_03"
+    },
+    {
+      "name": "The Merciful",
+      "description": "Increases the Level of Trail of the Qilin by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Ganyu_02"
+    },
+    {
+      "name": "The Clement",
+      "description": "Using Trail of the Qilin causes the next Frostflake Arrow shot within 30s to not require charging.",
+      "icon": "UI_Talent_S_Ganyu_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 653.909
+        },
+        {
+          "name": "DEF",
+          "value": 42.066
+        },
+        {
+          "name": "ATK",
+          "value": 22.349
+        }
+      ],
+      "materials": [
+        {
+          "id": 104161,
+          "name": "Shivada Jade Sliver",
+          "icon": "UI_ItemIcon_104161",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1118.528
+        },
+        {
+          "name": "DEF",
+          "value": 71.955
+        },
+        {
+          "name": "ATK",
+          "value": 38.229
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1738.02
+        },
+        {
+          "name": "DEF",
+          "value": 111.807
+        },
+        {
+          "name": "ATK",
+          "value": 59.402
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2202.639
+        },
+        {
+          "name": "DEF",
+          "value": 141.696
+        },
+        {
+          "name": "ATK",
+          "value": 75.282
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2667.259
+        },
+        {
+          "name": "DEF",
+          "value": 171.585
+        },
+        {
+          "name": "ATK",
+          "value": 91.162
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3131.878
+        },
+        {
+          "name": "DEF",
+          "value": 201.474
+        },
+        {
+          "name": "ATK",
+          "value": 107.041
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.384
+        }
+      ],
+      "materials": [
+        {
+          "id": 104164,
+          "name": "Shivada Jade Gemstone",
+          "icon": "UI_ItemIcon_104164",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100031,
+          "name": "Qingxin",
+          "icon": "UI_ItemIcon_100031",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

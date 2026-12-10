@@ -1,0 +1,4105 @@
+{
+  "id": 10000015,
+  "name": "Kaeya",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "icon": "UI_AvatarIcon_Kaeya",
+  "splash": "UI_Gacha_AvatarImg_Kaeya",
+  "description": "An accomplished swordsman and a strategic thinker in the Knights of Favonius, rumored to hail from beyond Mondstadt.",
+  "welcome": "Kaeya, Knight of Favonius. Please allow me to join you on your journey. Guarding you on your journey sounds far more entertaining than any of the usual Favonius stuff.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108012,
+    "name": "Chicken-Mushroom Skewer",
+    "icon": "UI_ItemIcon_Recipe_1002",
+    "rarity": 1,
+    "description": "A skewer of mushrooms and poultry. Fresh poultry is complimented by fragrant mushrooms. Don't be picky, chow down!",
+    "effect": "Restores 9% of Max HP and an additional 1,000 HP to the selected character."
+  },
+  "baseStats": {
+    "hp": 975.6,
+    "atk": 18.7,
+    "def": 66.4,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Ceremonial Bladework",
+      "description": "Normal Attack\\nPerforms up to 5 rapid strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to unleash 2 rapid sword strikes.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_01",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 1531,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5375,
+            0.51686,
+            0.65274,
+            0.70864,
+            0.88236,
+            0.5504,
+            0.731,
+            20,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.58125,
+            0.55893,
+            0.70587,
+            0.76632,
+            0.95418,
+            0.5952,
+            0.7905,
+            20,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.625,
+            0.601,
+            0.759,
+            0.824,
+            1.026,
+            0.64,
+            0.85,
+            20,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6875,
+            0.6611,
+            0.8349,
+            0.9064,
+            1.1286,
+            0.704,
+            0.935,
+            20,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.73125,
+            0.70317,
+            0.88803,
+            0.96408,
+            1.20042,
+            0.7488,
+            0.9945,
+            20,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.78125,
+            0.75125,
+            0.94875,
+            1.03,
+            1.2825,
+            0.8,
+            1.0625,
+            20,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.85,
+            0.81736,
+            1.03224,
+            1.12064,
+            1.39536,
+            0.8704,
+            1.156,
+            20,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.91875,
+            0.88347,
+            1.11573,
+            1.21128,
+            1.50822,
+            0.9408,
+            1.2495,
+            20,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9875,
+            0.94958,
+            1.19922,
+            1.30192,
+            1.62108,
+            1.0112,
+            1.343,
+            20,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0625,
+            1.0217,
+            1.2903,
+            1.4008,
+            1.7442,
+            1.088,
+            1.445,
+            20,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.148438,
+            1.104337,
+            1.394662,
+            1.5141,
+            1.885275,
+            1.176,
+            1.561875,
+            20,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2495,
+            1.201519,
+            1.517393,
+            1.647341,
+            2.051179,
+            1.279488,
+            1.69932,
+            20,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.350562,
+            1.298701,
+            1.640123,
+            1.780582,
+            2.217083,
+            1.382976,
+            1.836765,
+            20,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.451625,
+            1.395883,
+            1.762853,
+            1.913822,
+            2.382988,
+            1.486464,
+            1.97421,
+            20,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack DMG|{param6:P}+{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.561875,
+            1.501899,
+            1.896741,
+            2.059176,
+            2.563974,
+            1.59936,
+            2.12415,
+            20,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Frostgnaw",
+      "description": "Unleashes a frigid blast, dealing Cryo DMG to opponents in front of Kaeya.\\n\\nKaeya seems affable, but his nature is that of unyielding ice.",
+      "icon": "Skill_S_Kaeya_01",
+      "cdTime": 6,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 1532,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.912,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0554,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.1988,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.39,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.5334,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.6768,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.868,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.0592,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.2504,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.4416,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.6328,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.824,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.063,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.302,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.541,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Glacial Waltz",
+      "description": "Coalescing the frost in the air, Kaeya summons 3 icicles that revolve around him.\\nThese icicles will follow the character around and deal Cryo DMG to opponents in their path for the ability's duration.\\n\\nA winsome smile, genial words, and the merciless hoarfrost that lies beneath... These are all Kaeya's weapons.",
+      "icon": "Skill_E_Kaeya_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 1539,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.776,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8342,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8924,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F1P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.97,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0282,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0864,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.164,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2416,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3192,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3968,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113008,
+              "name": "Spirit Locket of Boreas",
+              "icon": "UI_ItemIcon_113008",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.4744,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.552,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.649,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.746,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "Duration|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.843,
+            15,
+            8,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104161,
+        "name": "Shivada Jade Sliver",
+        "icon": "UI_ItemIcon_104161",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112035,
+        "name": "Treasure Hoarder Insignia",
+        "icon": "UI_ItemIcon_112035",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112035,
+        "name": "Treasure Hoarder Insignia",
+        "icon": "UI_ItemIcon_112035",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104162,
+        "name": "Shivada Jade Fragment",
+        "icon": "UI_ItemIcon_104162",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112036,
+        "name": "Silver Raven Insignia",
+        "icon": "UI_ItemIcon_112036",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112036,
+        "name": "Silver Raven Insignia",
+        "icon": "UI_ItemIcon_112036",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104163,
+        "name": "Shivada Jade Chunk",
+        "icon": "UI_ItemIcon_104163",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112037,
+        "name": "Golden Raven Insignia",
+        "icon": "UI_ItemIcon_112037",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104164,
+        "name": "Shivada Jade Gemstone",
+        "icon": "UI_ItemIcon_104164",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113010,
+        "name": "Hoarfrost Core",
+        "icon": "UI_ItemIcon_113010",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100056,
+        "name": "Calla Lily",
+        "icon": "UI_ItemIcon_100056",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112037,
+        "name": "Golden Raven Insignia",
+        "icon": "UI_ItemIcon_112037",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113008,
+          "name": "Spirit Locket of Boreas",
+          "icon": "UI_ItemIcon_113008",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Cold-Blooded Strike",
+      "description": "Every hit with Frostgnaw regenerates HP for Kaeya equal to 15% of his ATK.",
+      "icon": "UI_Talent_S_Kaeya_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Glacial Heart",
+      "description": "Opponents Frozen by Frostgnaw will drop additional Elemental Particles.\\nFrostgnaw may only produce a maximum of 2 additional Elemental Particles per use.",
+      "icon": "UI_Talent_S_Kaeya_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Hidden Strength",
+      "description": "Decreases sprinting Stamina consumption for your own party members by 20%.\\nNot stackable with Passive Talents that provide the exact same effects.",
+      "icon": "UI_Talent_Explosion_Sprint",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Excellent Blood",
+      "description": "The CRIT Rate of Kaeya's Normal and Charge Attacks against opponents affected by Cryo is increased by 15%.",
+      "icon": "UI_Talent_S_Kaeya_01"
+    },
+    {
+      "name": "Never-Ending Performance",
+      "description": "While Glacial Waltz is in effect, for each opponent defeated, its duration is increased by 2.5s, up to a maximum of 15s.",
+      "icon": "UI_Talent_S_Kaeya_02"
+    },
+    {
+      "name": "Dance of Frost",
+      "description": "Increases the Level of Frostgnaw by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Kaeya_01"
+    },
+    {
+      "name": "Frozen Kiss",
+      "description": "Triggers automatically when Kaeya's HP falls below 20%:\\nCreates a shield that absorbs damage equal to 30% of Kaeya's Max HP. Lasts for 20s.\\nThis shield absorbs Cryo DMG with 250% efficiency.\\nCan only occur once every 60s.",
+      "icon": "UI_Talent_S_Kaeya_03"
+    },
+    {
+      "name": "Frostbiting Embrace",
+      "description": "Increases the Level of Glacial Waltz by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Kaeya_02"
+    },
+    {
+      "name": "Glacial Whirlwind",
+      "description": "Glacial Waltz will generate 1 additional icicle, and will regenerate 15 Energy when cast.",
+      "icon": "UI_Talent_S_Kaeya_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 728.835
+        },
+        {
+          "name": "DEF",
+          "value": 49.59
+        },
+        {
+          "name": "ATK",
+          "value": 13.969
+        }
+      ],
+      "materials": [
+        {
+          "id": 104161,
+          "name": "Shivada Jade Sliver",
+          "icon": "UI_ItemIcon_104161",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1246.692
+        },
+        {
+          "name": "DEF",
+          "value": 84.825
+        },
+        {
+          "name": "ATK",
+          "value": 23.894
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.067
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1937.168
+        },
+        {
+          "name": "DEF",
+          "value": 131.805
+        },
+        {
+          "name": "ATK",
+          "value": 37.128
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.133
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "name": "Shivada Jade Fragment",
+          "icon": "UI_ItemIcon_104162",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2455.024
+        },
+        {
+          "name": "DEF",
+          "value": 167.04
+        },
+        {
+          "name": "ATK",
+          "value": 47.053
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.133
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2972.881
+        },
+        {
+          "name": "DEF",
+          "value": 202.275
+        },
+        {
+          "name": "ATK",
+          "value": 56.979
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "name": "Shivada Jade Chunk",
+          "icon": "UI_ItemIcon_104163",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3490.738
+        },
+        {
+          "name": "DEF",
+          "value": 237.51
+        },
+        {
+          "name": "ATK",
+          "value": 66.904
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.267
+        }
+      ],
+      "materials": [
+        {
+          "id": 104164,
+          "name": "Shivada Jade Gemstone",
+          "icon": "UI_ItemIcon_104164",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113010,
+          "name": "Hoarfrost Core",
+          "icon": "UI_ItemIcon_113010",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100056,
+          "name": "Calla Lily",
+          "icon": "UI_ItemIcon_100056",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

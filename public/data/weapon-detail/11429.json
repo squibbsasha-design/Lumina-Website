@@ -1,0 +1,71 @@
+{
+  "id": 11429,
+  "name": "Sword of Narzissenkreuz",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Purewill",
+  "description": "A sacred blade indwelt with great enough reason and will to create and destroy a universe, or a dream.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.09,
+    "level90": 0.413
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "\"Holy Sword\"",
+      "description": "In countless stories, the weapon that befits the legendary hero is also the key to opening all gates, required to surpass the climax and reach destiny's denouement.",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": []
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": []
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": []
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": []
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": []
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": []
+    }
+  ]
+}

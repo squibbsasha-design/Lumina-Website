@@ -1,0 +1,292 @@
+{
+  "id": 10000001,
+  "name": "Traveler",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "icon": "UI_AvatarIcon_Kate",
+  "description": "",
+  "baseStats": {
+    "hp": 166,
+    "atk": 5,
+    "def": 8,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "5 Hit combo",
+      "description": "",
+      "icon": "Skill_A_01",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 0,
+      "levels": []
+    },
+    "skill": {
+      "name": "Kate Test Skill",
+      "description": "",
+      "icon": "Skill_S_Kate_01",
+      "cdTime": 2,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 0,
+      "levels": []
+    },
+    "burst": {
+      "name": "Kate - Electric Current",
+      "description": "",
+      "icon": "Skill_E_Kate",
+      "cdTime": 8,
+      "costElemVal": 30,
+      "costStamina": 0,
+      "proudSkillGroupId": 0,
+      "levels": []
+    }
+  },
+  "passives": [],
+  "constellations": [],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 858.255
+        },
+        {
+          "name": "DEF",
+          "value": 52.326
+        },
+        {
+          "name": "ATK",
+          "value": 22.828
+        }
+      ],
+      "materials": [
+        {
+          "id": 104161,
+          "count": 1
+        },
+        {
+          "id": 101202,
+          "count": 3
+        },
+        {
+          "id": 112044,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1468.068
+        },
+        {
+          "name": "DEF",
+          "value": 89.505
+        },
+        {
+          "name": "ATK",
+          "value": 39.048
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "count": 3
+        },
+        {
+          "id": 113023,
+          "count": 2
+        },
+        {
+          "id": 101202,
+          "count": 10
+        },
+        {
+          "id": 112044,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2281.151
+        },
+        {
+          "name": "DEF",
+          "value": 139.077
+        },
+        {
+          "name": "ATK",
+          "value": 60.675
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104162,
+          "count": 6
+        },
+        {
+          "id": 113023,
+          "count": 4
+        },
+        {
+          "id": 101202,
+          "count": 20
+        },
+        {
+          "id": 112045,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2890.964
+        },
+        {
+          "name": "DEF",
+          "value": 176.256
+        },
+        {
+          "name": "ATK",
+          "value": 76.895
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "count": 3
+        },
+        {
+          "id": 113023,
+          "count": 8
+        },
+        {
+          "id": 101202,
+          "count": 30
+        },
+        {
+          "id": 112045,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3500.777
+        },
+        {
+          "name": "DEF",
+          "value": 213.435
+        },
+        {
+          "name": "ATK",
+          "value": 93.115
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104163,
+          "count": 6
+        },
+        {
+          "id": 113023,
+          "count": 12
+        },
+        {
+          "id": 101202,
+          "count": 45
+        },
+        {
+          "id": 112046,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4110.59
+        },
+        {
+          "name": "DEF",
+          "value": 250.614
+        },
+        {
+          "name": "ATK",
+          "value": 109.335
+        },
+        {
+          "name": "CRIT DMG",
+          "value": 0.384
+        }
+      ],
+      "materials": [
+        {
+          "id": 104164,
+          "count": 6
+        },
+        {
+          "id": 113023,
+          "count": 20
+        },
+        {
+          "id": 101202,
+          "count": 60
+        },
+        {
+          "id": 112046,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

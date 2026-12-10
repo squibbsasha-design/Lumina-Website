@@ -1,0 +1,263 @@
+{
+  "id": 15433,
+  "name": "Snare Hook",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Ilmarinen",
+  "description": "",
+  "baseAtk": {
+    "level1": 41.067,
+    "level90": 298.763
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.133,
+    "level90": 0.613
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "",
+      "description": "",
+      "values": [
+        60,
+        12,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "",
+      "description": "",
+      "values": [
+        75,
+        12,
+        75,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "",
+      "description": "",
+      "values": [
+        90,
+        12,
+        90,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "",
+      "description": "",
+      "values": [
+        105,
+        12,
+        105,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "",
+      "description": "",
+      "values": [
+        120,
+        12,
+        120,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114009,
+          "name": "Fetters of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112023,
+          "name": "Chaos Device",
+          "icon": "UI_ItemIcon_112023",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112024,
+          "name": "Chaos Circuit",
+          "icon": "UI_ItemIcon_112024",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112025,
+          "name": "Chaos Core",
+          "icon": "UI_ItemIcon_112025",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114012,
+          "name": "Dream of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114012",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112025,
+          "name": "Chaos Core",
+          "icon": "UI_ItemIcon_112025",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

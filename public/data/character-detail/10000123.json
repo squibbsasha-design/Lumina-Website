@@ -1,0 +1,4265 @@
+{
+  "id": 10000123,
+  "name": "Durin",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Sword",
+  "icon": "UI_AvatarIcon_Durin",
+  "splash": "UI_Gacha_AvatarImg_Durin",
+  "description": "",
+  "welcome": "It's been a long time. I'm Durin. Everyone used to call me Mini Durin, but as you can see, I'm not really \"mini\" anymore... Do you find my appearance strange? To tell you the truth, it's still a little strange to me... I have so much to learn — I hope you don't mind if I ask you for help.",
+  "welcomeVoice": 0,
+  "specialDish": {
+    "id": 108171,
+    "name": "Northern Apple Stew",
+    "icon": "UI_ItemIcon_108171",
+    "rarity": 3,
+    "description": "A dish with braised meat and apples. The meat goes down smooth, its flavor dense, and when cut open, the meat juice that flows out bears traces of apple flavoring. An eye-popping, refreshing dish indeed.",
+    "effect": "Restores 32% of Max HP and an additional 1,250 HP to the selected character."
+  },
+  "baseStats": {
+    "hp": 967.6,
+    "atk": 27,
+    "def": 64,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_A_01",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 12331,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.456505,
+            0.410048,
+            0.291617,
+            0.291617,
+            0.711521,
+            1.13434,
+            20,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.493663,
+            0.443424,
+            0.315354,
+            0.315354,
+            0.769436,
+            1.22667,
+            20,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112125,
+              "name": "",
+              "icon": "UI_ItemIcon_112125",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.53082,
+            0.4768,
+            0.33909,
+            0.33909,
+            0.82735,
+            1.319,
+            20,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.583902,
+            0.52448,
+            0.372999,
+            0.372999,
+            0.910085,
+            1.4509,
+            20,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.621059,
+            0.557856,
+            0.396735,
+            0.396735,
+            0.968,
+            1.54323,
+            20,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.663525,
+            0.596,
+            0.423863,
+            0.423863,
+            1.034188,
+            1.64875,
+            20,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.721915,
+            0.648448,
+            0.461162,
+            0.461162,
+            1.125196,
+            1.79384,
+            20,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.780305,
+            0.700896,
+            0.498462,
+            0.498462,
+            1.216205,
+            1.93893,
+            20,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.838696,
+            0.753344,
+            0.535762,
+            0.535762,
+            1.307213,
+            2.08402,
+            20,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.902394,
+            0.81056,
+            0.576453,
+            0.576453,
+            1.406495,
+            2.2423,
+            20,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.966092,
+            0.867776,
+            0.617144,
+            0.617144,
+            1.505777,
+            2.40058,
+            20,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.029791,
+            0.924992,
+            0.657835,
+            0.657835,
+            1.605059,
+            2.55886,
+            20,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.093489,
+            0.982208,
+            0.698525,
+            0.698525,
+            1.704341,
+            2.71714,
+            20,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.157188,
+            1.039424,
+            0.739216,
+            0.739216,
+            1.803623,
+            2.87542,
+            20,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.220886,
+            1.09664,
+            0.779907,
+            0.779907,
+            1.902905,
+            3.0337,
+            20,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_S_Durin_01",
+      "cdTime": 12,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 12332,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.056,
+            0.7224,
+            0.532,
+            0.6464,
+            6,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1352,
+            0.77658,
+            0.5719,
+            0.69488,
+            9,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112125,
+              "name": "",
+              "icon": "UI_ItemIcon_112125",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2144,
+            0.83076,
+            0.6118,
+            0.74336,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.32,
+            0.903,
+            0.665,
+            0.808,
+            15,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3992,
+            0.95718,
+            0.7049,
+            0.85648,
+            18,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.4784,
+            1.01136,
+            0.7448,
+            0.90496,
+            21,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.584,
+            1.0836,
+            0.798,
+            0.9696,
+            24,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.6896,
+            1.15584,
+            0.8512,
+            1.03424,
+            27,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7952,
+            1.22808,
+            0.9044,
+            1.09888,
+            30,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9008,
+            1.30032,
+            0.9576,
+            1.16352,
+            33,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0064,
+            1.37256,
+            1.0108,
+            1.22816,
+            36,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.112,
+            1.4448,
+            1.064,
+            1.2928,
+            39,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.244,
+            1.5351,
+            1.1305,
+            1.3736,
+            42,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.376,
+            1.6254,
+            1.197,
+            1.4544,
+            45,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.508,
+            1.7157,
+            1.2635,
+            1.5352,
+            48,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "",
+      "description": "",
+      "icon": "Skill_E_Durin_01",
+      "cdTime": 18,
+      "costElemVal": 70,
+      "costStamina": 0,
+      "proudSkillGroupId": 12339,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1896,
+            0.964,
+            1.1184,
+            1.2544,
+            1.0176,
+            1.1184,
+            0.9464,
+            1.2984,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.27882,
+            1.0363,
+            1.20228,
+            1.34848,
+            1.09392,
+            1.20228,
+            1.01738,
+            1.39578,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112125,
+              "name": "",
+              "icon": "UI_ItemIcon_112125",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.36804,
+            1.1086,
+            1.28616,
+            1.44256,
+            1.17024,
+            1.28616,
+            1.08836,
+            1.49316,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.487,
+            1.205,
+            1.398,
+            1.568,
+            1.272,
+            1.398,
+            1.183,
+            1.623,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.57622,
+            1.2773,
+            1.48188,
+            1.66208,
+            1.34832,
+            1.48188,
+            1.25398,
+            1.72038,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.66544,
+            1.3496,
+            1.56576,
+            1.75616,
+            1.42464,
+            1.56576,
+            1.32496,
+            1.81776,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112126,
+              "name": "",
+              "icon": "UI_ItemIcon_112126",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7844,
+            1.446,
+            1.6776,
+            1.8816,
+            1.5264,
+            1.6776,
+            1.4196,
+            1.9476,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.90336,
+            1.5424,
+            1.78944,
+            2.00704,
+            1.62816,
+            1.78944,
+            1.51424,
+            2.07744,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.02232,
+            1.6388,
+            1.90128,
+            2.13248,
+            1.72992,
+            1.90128,
+            1.60888,
+            2.20728,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.14128,
+            1.7352,
+            2.01312,
+            2.25792,
+            1.83168,
+            2.01312,
+            1.70352,
+            2.33712,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112127,
+              "name": "",
+              "icon": "UI_ItemIcon_112127",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113069,
+              "name": "Eroded Sunfire",
+              "icon": "UI_ItemIcon_113069",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.26024,
+            1.8316,
+            2.12496,
+            2.38336,
+            1.93344,
+            2.12496,
+            1.79816,
+            2.46696,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.3792,
+            1.928,
+            2.2368,
+            2.5088,
+            2.0352,
+            2.2368,
+            1.8928,
+            2.5968,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.5279,
+            2.0485,
+            2.3766,
+            2.6656,
+            2.1624,
+            2.3766,
+            2.0111,
+            2.7591,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.6766,
+            2.169,
+            2.5164,
+            2.8224,
+            2.2896,
+            2.5164,
+            2.1294,
+            2.9214,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.8253,
+            2.2895,
+            2.6562,
+            2.9792,
+            2.4168,
+            2.6562,
+            2.2477,
+            3.0837,
+            20,
+            20,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104151,
+        "name": "Vayuda Turquoise Sliver",
+        "icon": "UI_ItemIcon_104151",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104152,
+        "name": "Vayuda Turquoise Fragment",
+        "icon": "UI_ItemIcon_104152",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104153,
+        "name": "Vayuda Turquoise Chunk",
+        "icon": "UI_ItemIcon_104153",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104154,
+        "name": "Vayuda Turquoise Gemstone",
+        "icon": "UI_ItemIcon_104154",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113001,
+        "name": "Hurricane Seed",
+        "icon": "UI_ItemIcon_113001",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100057,
+        "name": "Dandelion Seed",
+        "icon": "UI_ItemIcon_100057",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113069,
+          "name": "Eroded Sunfire",
+          "icon": "UI_ItemIcon_113069",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_01",
+      "unlockPromote": 1
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_02",
+      "unlockPromote": 4
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_03"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_04"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_U_Durin_01"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_05"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_U_Durin_02"
+    },
+    {
+      "name": "",
+      "description": "",
+      "icon": "UI_Talent_S_Durin_06"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 829.646
+        },
+        {
+          "name": "DEF",
+          "value": 54.891
+        },
+        {
+          "name": "ATK",
+          "value": 23.148
+        }
+      ],
+      "materials": [
+        {
+          "id": 104151,
+          "name": "Vayuda Turquoise Sliver",
+          "icon": "UI_ItemIcon_104151",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1419.132
+        },
+        {
+          "name": "DEF",
+          "value": 93.893
+        },
+        {
+          "name": "ATK",
+          "value": 39.594
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2205.113
+        },
+        {
+          "name": "DEF",
+          "value": 145.895
+        },
+        {
+          "name": "ATK",
+          "value": 61.524
+        }
+      ],
+      "materials": [
+        {
+          "id": 104152,
+          "name": "Vayuda Turquoise Fragment",
+          "icon": "UI_ItemIcon_104152",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2794.599
+        },
+        {
+          "name": "DEF",
+          "value": 184.896
+        },
+        {
+          "name": "ATK",
+          "value": 77.971
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3384.084
+        },
+        {
+          "name": "DEF",
+          "value": 223.898
+        },
+        {
+          "name": "ATK",
+          "value": 94.417
+        }
+      ],
+      "materials": [
+        {
+          "id": 104153,
+          "name": "Vayuda Turquoise Chunk",
+          "icon": "UI_ItemIcon_104153",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3973.57
+        },
+        {
+          "name": "DEF",
+          "value": 262.899
+        },
+        {
+          "name": "ATK",
+          "value": 110.864
+        }
+      ],
+      "materials": [
+        {
+          "id": 104154,
+          "name": "Vayuda Turquoise Gemstone",
+          "icon": "UI_ItemIcon_104154",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113001,
+          "name": "Hurricane Seed",
+          "icon": "UI_ItemIcon_113001",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100057,
+          "name": "Dandelion Seed",
+          "icon": "UI_ItemIcon_100057",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

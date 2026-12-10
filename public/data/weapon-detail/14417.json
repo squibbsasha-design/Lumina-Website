@@ -1,0 +1,263 @@
+{
+  "id": 14417,
+  "name": "Fruit of Fulfillment",
+  "rarity": 4,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Arakalari",
+  "description": "A fruit you obtained from an Aranara tale. It holds the potential to conquer any crisis.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.1,
+    "level90": 0.459
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Full Circle",
+      "description": "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining 24 Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field.",
+      "values": [
+        -0.05,
+        24,
+        0.3,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Full Circle",
+      "description": "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining 27 Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field.",
+      "values": [
+        -0.05,
+        27,
+        0.3,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Full Circle",
+      "description": "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining 30 Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field.",
+      "values": [
+        -0.05,
+        30,
+        0.3,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Full Circle",
+      "description": "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining 33 Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field.",
+      "values": [
+        -0.05,
+        33,
+        0.3,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Full Circle",
+      "description": "Obtain the \"Wax and Wane\" effect after an Elemental Reaction is triggered, gaining 36 Elemental Mastery while losing 5% ATK. For every 0.3s, 1 stack of Wax and Wane can be gained. Max 5 stacks. For every 6s that go by without an Elemental Reaction being triggered, 1 stack will be lost. This effect can be triggered even when the character is off-field.",
+      "values": [
+        -0.05,
+        36,
+        0.3,
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114041,
+          "name": "Oasis Garden's Reminiscence",
+          "icon": "UI_ItemIcon_114041",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112017,
+          "name": "Gloomy Statuette",
+          "icon": "UI_ItemIcon_112017",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114042,
+          "name": "Oasis Garden's Kindness",
+          "icon": "UI_ItemIcon_114042",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112017,
+          "name": "Gloomy Statuette",
+          "icon": "UI_ItemIcon_112017",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114042,
+          "name": "Oasis Garden's Kindness",
+          "icon": "UI_ItemIcon_114042",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112018,
+          "name": "Dark Statuette",
+          "icon": "UI_ItemIcon_112018",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114043,
+          "name": "Oasis Garden's Mourning",
+          "icon": "UI_ItemIcon_114043",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112018,
+          "name": "Dark Statuette",
+          "icon": "UI_ItemIcon_112018",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114043,
+          "name": "Oasis Garden's Mourning",
+          "icon": "UI_ItemIcon_114043",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112019,
+          "name": "Deathly Statuette",
+          "icon": "UI_ItemIcon_112019",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114044,
+          "name": "Oasis Garden's Truth",
+          "icon": "UI_ItemIcon_114044",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112019,
+          "name": "Deathly Statuette",
+          "icon": "UI_ItemIcon_112019",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

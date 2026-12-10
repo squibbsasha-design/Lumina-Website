@@ -1,0 +1,4105 @@
+{
+  "id": 10000057,
+  "name": "Arataki Itto",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Claymore",
+  "icon": "UI_AvatarIcon_Itto",
+  "splash": "UI_Gacha_AvatarImg_Itto",
+  "description": "The first and greatest head of the Arataki Gang, famed throughout Inazuma City's Hanamizaka... Wait, what? You've never heard of them? Are you trying to be funny here?",
+  "welcome": "I'm the head honcho of the Arataki Gang, and everyone knows my name...s. Names, I have many. Arataki \"The One and Oni\" Itto, Arataki \"The Oni Sumo King\" Itto, Arataki \"The Pride of Oni\" Itto, Arataki \"Beetle Gladiator\" Itto, Arataki \"The Ultimate TCG Champion\" Itto, Arataki \"He Might Lose but He'll Never Admit Defeatto\"... Anyway, these are some of the ones I usually go by, so go ahead, take your pick. I'll respond to whichever one you choose, I promise. Hehe, you're welcome.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108292,
+    "name": "Mixed Yakisoba",
+    "icon": "UI_ItemIcon_108292",
+    "rarity": 2,
+    "description": "One of Inazuma's common household dishes. One merely needs to stir-fry the noodles and side dishes evenly before serving, making this an easy-to-make and filling dish. It is no wonder, then, that this dish is so sought after among Inazumans.",
+    "effect": "Revives a character and restores 400 HP."
+  },
+  "baseStats": {
+    "hp": 1001,
+    "atk": 17.7,
+    "def": 74.7,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Fight Club Legend",
+      "description": "Normal Attack\\nPerforms up to 4 consecutive strikes.\\nWhen the 2nd and 4th strikes hit opponents, Itto will gain 1 and 2 stacks of Superlative Superstrength, respectively.\\nMax 5 stacks. Triggering this effect will refresh the current duration of any existing stacks.\\n\\nAdditionally, Itto's Normal Attack combo does not immediately reset after sprinting or using his Elemental Skill, \"Masatsu Zetsugi: Akaushi Burst!\"\\n\\nCharged Attack\\nWhen holding to perform a Charged Attack, Itto unleashes a series of Arataki Kesagiri slashes without consuming Stamina. Instead, each Arataki Kesagiri slash consumes 1 stack of Superlative Superstrength. When the final stack is consumed, Itto delivers a powerful final slash.\\nIf no stacks of Superlative Superstrength are available, Itto will perform a single Saichimonji Slash.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_04",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 5731,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.792318,
+            0.76368,
+            0.916416,
+            1.172249,
+            0.90472,
+            0.9116,
+            1.9092,
+            20,
+            0.818335,
+            1.636323,
+            2.043855,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.856809,
+            0.82584,
+            0.991008,
+            1.267664,
+            0.97836,
+            0.9858,
+            2.0646,
+            20,
+            0.884943,
+            1.769512,
+            2.210216,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104323,
+              "name": "Teachings of Elegance",
+              "icon": "UI_ItemIcon_104323",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112002,
+              "name": "Slime Condensate",
+              "icon": "UI_ItemIcon_112002",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9213,
+            0.888,
+            1.0656,
+            1.36308,
+            1.052,
+            1.06,
+            2.22,
+            20,
+            0.951552,
+            1.902701,
+            2.376576,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.01343,
+            0.9768,
+            1.17216,
+            1.499388,
+            1.1572,
+            1.166,
+            2.442,
+            20,
+            1.046707,
+            2.092971,
+            2.614234,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.077921,
+            1.03896,
+            1.246752,
+            1.594804,
+            1.23084,
+            1.2402,
+            2.5974,
+            20,
+            1.113316,
+            2.22616,
+            2.780594,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.151625,
+            1.11,
+            1.332,
+            1.70385,
+            1.315,
+            1.325,
+            2.775,
+            20,
+            1.18944,
+            2.378376,
+            2.97072,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.252968,
+            1.20768,
+            1.449216,
+            1.853789,
+            1.43072,
+            1.4416,
+            3.0192,
+            20,
+            1.294111,
+            2.587673,
+            3.232143,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.354311,
+            1.30536,
+            1.566432,
+            2.003728,
+            1.54644,
+            1.5582,
+            3.2634,
+            20,
+            1.398781,
+            2.79697,
+            3.493567,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.455654,
+            1.40304,
+            1.683648,
+            2.153666,
+            1.66216,
+            1.6748,
+            3.5076,
+            20,
+            1.503452,
+            3.006267,
+            3.75499,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.56621,
+            1.5096,
+            1.81152,
+            2.317236,
+            1.7884,
+            1.802,
+            3.774,
+            20,
+            1.617638,
+            3.234591,
+            4.040179,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.692889,
+            1.6317,
+            1.95804,
+            2.504659,
+            1.93305,
+            1.94775,
+            4.07925,
+            20,
+            1.731825,
+            3.462915,
+            4.325368,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.841863,
+            1.77529,
+            2.130348,
+            2.72507,
+            2.103158,
+            2.119152,
+            4.438224,
+            20,
+            1.846011,
+            3.69124,
+            4.610557,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.990837,
+            1.918879,
+            2.302655,
+            2.94548,
+            2.273267,
+            2.290554,
+            4.797198,
+            20,
+            1.960197,
+            3.919564,
+            4.895747,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.139811,
+            2.062469,
+            2.474963,
+            3.16589,
+            2.443375,
+            2.461956,
+            5.156172,
+            20,
+            2.074383,
+            4.147888,
+            5.180936,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "Arataki Kesagiri Combo Slash DMG|{param6:F1P}",
+            "Arataki Kesagiri Final Slash DMG|{param7:F1P}",
+            "Superlative Superstrength Duration|{param12:F1}s",
+            "Saichimonji Slash DMG|{param5:F1P}",
+            "Saichimonji Slash Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.302329,
+            2.219112,
+            2.662934,
+            3.406337,
+            2.628948,
+            2.64894,
+            5.54778,
+            20,
+            2.18857,
+            4.376212,
+            5.466125,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104323,
+          "name": "Teachings of Elegance",
+          "icon": "UI_ItemIcon_104323",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Masatsu Zetsugi: Akaushi Burst!",
+      "description": "Hurls Ushi, the young akaushi bull and auxiliary member of the Arataki Gang, dealing Geo DMG to opponents on hit. When Ushi hits opponents, Arataki Itto gains 1 stack of Superlative Superstrength.\\n\\nUshi will remain on the field and provide support in the following ways:\\n· Taunts surrounding opponents and draws their attacks.\\n· Inherits HP based on a percentage of Arataki Itto's Max HP.\\n· When Ushi takes DMG, Arataki Itto gains 1 stack of Superlative Superstrength. Only 1 stack can be gained in this way every 2s.\\n· Ushi will flee when its HP reaches 0 or its duration ends. It will grant Arataki Itto 1 stack of Superlative Superstrength when it leaves.\\n\\nHold\\nAdjust throwing angle.\\n\\nUshi is considered a Geo construct. Arataki Itto can only deploy 1 Ushi on the field at any one time.\\n\\nThe name of this technique is derived from Onibudou (a light novel series written by Junkichi). However, calling it \"Onisatsu Zetsugi\" probably constitutes copyright infringement — not to mention how Itto himself is an oni and all...",
+      "icon": "Skill_S_Itto_01",
+      "cdTime": 10,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 5732,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.072,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.3024,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104323,
+              "name": "Teachings of Elegance",
+              "icon": "UI_ItemIcon_104323",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112002,
+              "name": "Slime Condensate",
+              "icon": "UI_ItemIcon_112002",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.5328,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.84,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.0704,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.3008,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.608,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.9152,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.2224,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.5296,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.8368,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.144,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.528,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.912,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Inherited HP|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.296,
+            1,
+            6,
+            2,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104323,
+          "name": "Teachings of Elegance",
+          "icon": "UI_ItemIcon_104323",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Royal Descent: Behold, Itto the Evil!",
+      "description": "Time to show 'em the might of the Arataki Gang! For a time, Itto lets out his inner Raging Oni King, wielding his Oni King's Kanabou in battle.\\nThis state has the following special properties:\\n· Converts Itto's Normal, Charged, and Plunging Attacks to Geo DMG. This cannot be overridden.\\n· Increases Itto's Normal Attack SPD. Also increases his ATK based on his DEF.\\n· On hit, the 1st and 3rd strikes of his attack combo will each grant Arataki Itto 1 stack of Superlative Superstrength.\\n· Decreases Itto's Elemental and Physical RES by 20%.\\n\\nThe Raging Oni King state will be cleared when Itto leaves the field.\\n\\nThis is the pinnacle technique of the ultimate fighting style (according to Itto). It would be pointless for Arataki Itto to reference any other fighting styles to improve his own, for he, and no other, is the strongest, most terrible oni in the land.\\nShouta thinks it looks really cool.",
+      "icon": "Skill_E_Itto_01",
+      "cdTime": 18,
+      "costElemVal": 70,
+      "costStamina": 0,
+      "proudSkillGroupId": 5739,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.576,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.6192,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104323,
+              "name": "Teachings of Elegance",
+              "icon": "UI_ItemIcon_104323",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112002,
+              "name": "Slime Condensate",
+              "icon": "UI_ItemIcon_112002",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.6624,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.72,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.7632,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.8064,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104324,
+              "name": "Guide to Elegance",
+              "icon": "UI_ItemIcon_104324",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112003,
+              "name": "Slime Secretions",
+              "icon": "UI_ItemIcon_112003",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.864,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.9216,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            0.9792,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            1.0368,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104325,
+              "name": "Philosophies of Elegance",
+              "icon": "UI_ItemIcon_104325",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112004,
+              "name": "Slime Concentrate",
+              "icon": "UI_ItemIcon_112004",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            1.0944,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            1.152,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            1.224,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            1.296,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "ATK Bonus|{param2:F1P} DEF",
+            "ATK SPD Bonus|{param1:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1,
+            1.368,
+            0.2,
+            11,
+            18,
+            70,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104323,
+          "name": "Teachings of Elegance",
+          "icon": "UI_ItemIcon_104323",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104171,
+        "name": "Prithiva Topaz Sliver",
+        "icon": "UI_ItemIcon_104171",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101201,
+        "name": "Onikabuto",
+        "icon": "UI_ItemIcon_101201",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112002,
+        "name": "Slime Condensate",
+        "icon": "UI_ItemIcon_112002",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101201,
+        "name": "Onikabuto",
+        "icon": "UI_ItemIcon_101201",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112002,
+        "name": "Slime Condensate",
+        "icon": "UI_ItemIcon_112002",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101201,
+        "name": "Onikabuto",
+        "icon": "UI_ItemIcon_101201",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112003,
+        "name": "Slime Secretions",
+        "icon": "UI_ItemIcon_112003",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101201,
+        "name": "Onikabuto",
+        "icon": "UI_ItemIcon_101201",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112003,
+        "name": "Slime Secretions",
+        "icon": "UI_ItemIcon_112003",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101201,
+        "name": "Onikabuto",
+        "icon": "UI_ItemIcon_101201",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112004,
+        "name": "Slime Concentrate",
+        "icon": "UI_ItemIcon_112004",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104174,
+        "name": "Prithiva Topaz Gemstone",
+        "icon": "UI_ItemIcon_104174",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101201,
+        "name": "Onikabuto",
+        "icon": "UI_ItemIcon_101201",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112004,
+        "name": "Slime Concentrate",
+        "icon": "UI_ItemIcon_112004",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104323,
+          "name": "Teachings of Elegance",
+          "icon": "UI_ItemIcon_104323",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104323,
+          "name": "Teachings of Elegance",
+          "icon": "UI_ItemIcon_104323",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104323,
+          "name": "Teachings of Elegance",
+          "icon": "UI_ItemIcon_104323",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104324,
+          "name": "Guide to Elegance",
+          "icon": "UI_ItemIcon_104324",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104325,
+          "name": "Philosophies of Elegance",
+          "icon": "UI_ItemIcon_104325",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Arataki Ichiban",
+      "description": "When Arataki Itto uses consecutive Arataki Kesagiri, he obtains the following effects:\\n· Each slash increases the ATK SPD of the next slash by 10%. Max ATK SPD increase is 30%.\\n· Increases his resistance to interruption.\\n\\nThese effects will be cleared once he stops performing consecutive slashes.",
+      "icon": "UI_Talent_S_Itto_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Bloodline of the Crimson Oni",
+      "description": "Arataki Kesagiri DMG is increased by 35% of Arataki Itto's DEF.",
+      "icon": "UI_Talent_S_Itto_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Woodchuck Chucked",
+      "description": "When a party member uses attacks to obtain wood from a tree, they have a 25% chance to get an additional log of wood.",
+      "icon": "UI_Talent_S_Itto_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Stay a While and Listen Up",
+      "description": "After using Royal Descent: Behold, Itto the Evil!, Arataki Itto gains 2 stacks of Superlative Superstrength. After 1s, Itto will gain 1 stack of Superlative Superstrength every 0.5s for 1.5s.",
+      "icon": "UI_Talent_S_Itto_01"
+    },
+    {
+      "name": "Gather 'Round, It's a Brawl!",
+      "description": "After using Royal Descent: Behold, Itto the Evil!, each party member whose Element is Geo will decrease that skill's CD by 1.5s and restore 6 Energy to Arataki Itto.\\nCD can be decreased by up to 4.5s in this manner. Max 18 Energy can be restored in this manner.",
+      "icon": "UI_Talent_S_Itto_02"
+    },
+    {
+      "name": "Horns Lowered, Coming Through",
+      "description": "Increases the Level of Masatsu Zetsugi: Akaushi Burst! by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Itto_01"
+    },
+    {
+      "name": "Jailhouse Bread and Butter",
+      "description": "When the Raging Oni King state caused by Royal Descent: Behold, Itto the Evil! ends, all nearby party members gain 20% DEF and 20% ATK for 10s.",
+      "icon": "UI_Talent_S_Itto_03"
+    },
+    {
+      "name": "10 Years of Hanamizaka Fame",
+      "description": "Increases the Level of Royal Descent: Behold, Itto the Evil! by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Itto_02"
+    },
+    {
+      "name": "Arataki Itto, Present!",
+      "description": "Arataki Itto's Charged Attacks deal +70% CRIT DMG. Additionally, when he uses Arataki Kesagiri, he has a 50% chance to not consume stacks of Superlative Superstrength.",
+      "icon": "UI_Talent_S_Itto_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 858.255
+        },
+        {
+          "name": "DEF",
+          "value": 64.022
+        },
+        {
+          "name": "ATK",
+          "value": 15.166
+        }
+      ],
+      "materials": [
+        {
+          "id": 104171,
+          "name": "Prithiva Topaz Sliver",
+          "icon": "UI_ItemIcon_104171",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101201,
+          "name": "Onikabuto",
+          "icon": "UI_ItemIcon_101201",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1468.068
+        },
+        {
+          "name": "DEF",
+          "value": 109.512
+        },
+        {
+          "name": "ATK",
+          "value": 25.941
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.048
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101201,
+          "name": "Onikabuto",
+          "icon": "UI_ItemIcon_101201",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2281.151
+        },
+        {
+          "name": "DEF",
+          "value": 170.165
+        },
+        {
+          "name": "ATK",
+          "value": 40.309
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101201,
+          "name": "Onikabuto",
+          "icon": "UI_ItemIcon_101201",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2890.964
+        },
+        {
+          "name": "DEF",
+          "value": 215.654
+        },
+        {
+          "name": "ATK",
+          "value": 51.084
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101201,
+          "name": "Onikabuto",
+          "icon": "UI_ItemIcon_101201",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3500.777
+        },
+        {
+          "name": "DEF",
+          "value": 261.144
+        },
+        {
+          "name": "ATK",
+          "value": 61.86
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101201,
+          "name": "Onikabuto",
+          "icon": "UI_ItemIcon_101201",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4110.59
+        },
+        {
+          "name": "DEF",
+          "value": 306.634
+        },
+        {
+          "name": "ATK",
+          "value": 72.635
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104174,
+          "name": "Prithiva Topaz Gemstone",
+          "icon": "UI_ItemIcon_104174",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101201,
+          "name": "Onikabuto",
+          "icon": "UI_ItemIcon_101201",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

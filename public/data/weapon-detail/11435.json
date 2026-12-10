@@ -1,0 +1,248 @@
+{
+  "id": 11435,
+  "name": "Heretic's Molten Blade",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_SerpentTooth",
+  "description": "",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 2,
+      "name": "",
+      "description": "",
+      "values": [
+        14,
+        14,
+        0.22499999403953552,
+        0.44999998807907104,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "",
+      "description": "",
+      "values": [
+        14,
+        14,
+        0.27000001072883606,
+        0.5400000214576721,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "",
+      "description": "",
+      "values": [
+        14,
+        14,
+        0.3149999976158142,
+        0.6299999952316284,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "",
+      "description": "",
+      "values": [
+        14,
+        14,
+        0.36000001430511475,
+        0.7200000286102295,
+        7,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114061,
+          "name": "Blazing Sacrificial Heart's Terror",
+          "icon": "UI_ItemIcon_114061",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112119,
+          "name": "",
+          "icon": "UI_ItemIcon_112119",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112119,
+          "name": "",
+          "icon": "UI_ItemIcon_112119",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112120,
+          "name": "",
+          "icon": "UI_ItemIcon_112120",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112120,
+          "name": "",
+          "icon": "UI_ItemIcon_112120",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112121,
+          "name": "",
+          "icon": "UI_ItemIcon_112121",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114064,
+          "name": "Blazing Sacrificial Heart's Splendor",
+          "icon": "UI_ItemIcon_114064",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112121,
+          "name": "",
+          "icon": "UI_ItemIcon_112121",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

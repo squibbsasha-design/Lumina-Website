@@ -1,0 +1,263 @@
+{
+  "id": 12406,
+  "name": "Prototype Archaic",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Proto",
+  "description": "An ancient greatsword discovered in the Blackcliff Forge. It swings with such an immense force that one feels it could cut straight through reality itself.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Crush",
+      "description": "On hit, Normal or Charged Attacks have a 50% chance to deal an additional 240% ATK DMG to opponents within a small AoE. Can only occur once every 15s.",
+      "values": [
+        0.5,
+        2.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Crush",
+      "description": "On hit, Normal or Charged Attacks have a 50% chance to deal an additional 300% ATK DMG to opponents within a small AoE. Can only occur once every 15s.",
+      "values": [
+        0.5,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Crush",
+      "description": "On hit, Normal or Charged Attacks have a 50% chance to deal an additional 360% ATK DMG to opponents within a small AoE. Can only occur once every 15s.",
+      "values": [
+        0.5,
+        3.6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Crush",
+      "description": "On hit, Normal or Charged Attacks have a 50% chance to deal an additional 420% ATK DMG to opponents within a small AoE. Can only occur once every 15s.",
+      "values": [
+        0.5,
+        4.2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Crush",
+      "description": "On hit, Normal or Charged Attacks have a 50% chance to deal an additional 480% ATK DMG to opponents within a small AoE. Can only occur once every 15s.",
+      "values": [
+        0.5,
+        4.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114021,
+          "name": "Grain of Aerosiderite",
+          "icon": "UI_ItemIcon_114021",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114024,
+          "name": "Chunk of Aerosiderite",
+          "icon": "UI_ItemIcon_114024",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 14426,
+  "name": "Ballad of the Boundless Blue",
+  "rarity": 4,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_DandelionPoem",
+  "description": "An anthology of exquisite poetry. It contains quite a few poems beloved by Mondstadters, concerning the skies, dandelions, and other such topics.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.067,
+    "level90": 0.306
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Azure Skies",
+      "description": "Within 6s after Normal or Charged Attacks hit an opponent, Normal Attack DMG will be increased by 8% and Charged Attack DMG will be increased by 6%. Max 3 stacks. This effect can be triggered once every 0.3s.",
+      "values": [
+        6,
+        0.3,
+        0.08,
+        0.06,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Azure Skies",
+      "description": "Within 6s after Normal or Charged Attacks hit an opponent, Normal Attack DMG will be increased by 10% and Charged Attack DMG will be increased by 7.5%. Max 3 stacks. This effect can be triggered once every 0.3s.",
+      "values": [
+        6,
+        0.3,
+        0.1,
+        0.075,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Azure Skies",
+      "description": "Within 6s after Normal or Charged Attacks hit an opponent, Normal Attack DMG will be increased by 12% and Charged Attack DMG will be increased by 9%. Max 3 stacks. This effect can be triggered once every 0.3s.",
+      "values": [
+        6,
+        0.3,
+        0.12,
+        0.09,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Azure Skies",
+      "description": "Within 6s after Normal or Charged Attacks hit an opponent, Normal Attack DMG will be increased by 14% and Charged Attack DMG will be increased by 10.5%. Max 3 stacks. This effect can be triggered once every 0.3s.",
+      "values": [
+        6,
+        0.3,
+        0.14,
+        0.105,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Azure Skies",
+      "description": "Within 6s after Normal or Charged Attacks hit an opponent, Normal Attack DMG will be increased by 16% and Charged Attack DMG will be increased by 12%. Max 3 stacks. This effect can be triggered once every 0.3s.",
+      "values": [
+        6,
+        0.3,
+        0.16,
+        0.12,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114005,
+          "name": "Boreal Wolf's Milk Tooth",
+          "icon": "UI_ItemIcon_114005",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114008,
+          "name": "Boreal Wolf's Nostalgia",
+          "icon": "UI_ItemIcon_114008",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

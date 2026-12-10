@@ -1,0 +1,263 @@
+{
+  "id": 15418,
+  "name": "End of the Line",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Fin",
+  "description": "This seems to be a now-extinct fish. Its body is sufficiently elastic that a string may be attached to it to let it serve as a bow.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.1,
+    "level90": 0.459
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Net Snapper",
+      "description": "Triggers the Flowrider effect after using an Elemental Skill, dealing 80% ATK as AoE DMG upon hitting an opponent with an attack. Flowrider will be removed after 15s or after causing 3 instances of AoE DMG. Only 1 instance of AoE DMG can be caused every 2s in this way. Flowrider can be triggered once every 12s.",
+      "values": [
+        0.8,
+        15,
+        3,
+        2,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Net Snapper",
+      "description": "Triggers the Flowrider effect after using an Elemental Skill, dealing 100% ATK as AoE DMG upon hitting an opponent with an attack. Flowrider will be removed after 15s or after causing 3 instances of AoE DMG. Only 1 instance of AoE DMG can be caused every 2s in this way. Flowrider can be triggered once every 12s.",
+      "values": [
+        1,
+        15,
+        3,
+        2,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Net Snapper",
+      "description": "Triggers the Flowrider effect after using an Elemental Skill, dealing 120% ATK as AoE DMG upon hitting an opponent with an attack. Flowrider will be removed after 15s or after causing 3 instances of AoE DMG. Only 1 instance of AoE DMG can be caused every 2s in this way. Flowrider can be triggered once every 12s.",
+      "values": [
+        1.2,
+        15,
+        3,
+        2,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Net Snapper",
+      "description": "Triggers the Flowrider effect after using an Elemental Skill, dealing 140% ATK as AoE DMG upon hitting an opponent with an attack. Flowrider will be removed after 15s or after causing 3 instances of AoE DMG. Only 1 instance of AoE DMG can be caused every 2s in this way. Flowrider can be triggered once every 12s.",
+      "values": [
+        1.4,
+        15,
+        3,
+        2,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Net Snapper",
+      "description": "Triggers the Flowrider effect after using an Elemental Skill, dealing 160% ATK as AoE DMG upon hitting an opponent with an attack. Flowrider will be removed after 15s or after causing 3 instances of AoE DMG. Only 1 instance of AoE DMG can be caused every 2s in this way. Flowrider can be triggered once every 12s.",
+      "values": [
+        1.6,
+        15,
+        3,
+        2,
+        12,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114045,
+          "name": "Echo of Scorching Might",
+          "icon": "UI_ItemIcon_114045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112062,
+          "name": "Inactivated Fungal Nucleus",
+          "icon": "UI_ItemIcon_112062",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112062,
+          "name": "Inactivated Fungal Nucleus",
+          "icon": "UI_ItemIcon_112062",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112063,
+          "name": "Dormant Fungal Nucleus",
+          "icon": "UI_ItemIcon_112063",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112063,
+          "name": "Dormant Fungal Nucleus",
+          "icon": "UI_ItemIcon_112063",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112064,
+          "name": "Robust Fungal Nucleus",
+          "icon": "UI_ItemIcon_112064",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114048,
+          "name": "Olden Days of Scorching Might",
+          "icon": "UI_ItemIcon_114048",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112064,
+          "name": "Robust Fungal Nucleus",
+          "icon": "UI_ItemIcon_112064",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4105 @@
+{
+  "id": 10000098,
+  "name": "Clorinde",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "icon": "UI_AvatarIcon_Clorinde",
+  "splash": "UI_Gacha_AvatarImg_Clorinde",
+  "description": "An undefeated Champion Duelist. Sword in hand, she defends justice in the Court of Fontaine.",
+  "welcome": "Greetings. I am Clorinde, a Champion Duelist of the Court of Fontaine. If you wish to hire my services, please state the nature of your dispute... You may leave out any extraneous details, those are no concern of mine.",
+  "welcomeVoice": "1006",
+  "specialDish": {
+    "id": 108676,
+    "name": "Bulle Sauce Duck Breast",
+    "icon": "UI_ItemIcon_108676",
+    "rarity": 2,
+    "description": "A meat dish with the fragrant fullness of fruit. After sautéeing the duck breast, slice it and plate the meat before drizzling Bulle Fruit sauce atop it. Crisp skin, sumptuous tender meat, and sauce mingling sweet and sour come together in an ensemble that is a classic Fontainian delicacy.",
+    "effect": "Restores 50 Stamina."
+  },
+  "baseStats": {
+    "hp": 1008.6,
+    "atk": 26.3,
+    "def": 61,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Oath of Hunting Shadows",
+      "description": "Normal Attack\\nPerforms up to 5 rapid strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina and fires Suppressing Shots in a fan pattern with her pistolet.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_01",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 9831,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.540596,
+            0.516284,
+            0.34185,
+            0.34185,
+            0.23134,
+            0.23134,
+            0.23134,
+            0,
+            0,
+            0.900102,
+            1.2814,
+            20,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.584598,
+            0.558307,
+            0.369675,
+            0.369675,
+            0.25017,
+            0.25017,
+            0.25017,
+            0,
+            0,
+            0.973366,
+            1.3857,
+            20,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104341,
+              "name": "Teachings of Justice",
+              "icon": "UI_ItemIcon_104341",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112080,
+              "name": "Transoceanic Pearl",
+              "icon": "UI_ItemIcon_112080",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.6286,
+            0.60033,
+            0.3975,
+            0.3975,
+            0.269,
+            0.269,
+            0.269,
+            0,
+            0,
+            1.04663,
+            1.49,
+            20,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.69146,
+            0.660363,
+            0.43725,
+            0.43725,
+            0.2959,
+            0.2959,
+            0.2959,
+            0,
+            0,
+            1.151293,
+            1.639,
+            20,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.735462,
+            0.702386,
+            0.465075,
+            0.465075,
+            0.31473,
+            0.31473,
+            0.31473,
+            0,
+            0,
+            1.224557,
+            1.7433,
+            20,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.78575,
+            0.750413,
+            0.496875,
+            0.496875,
+            0.33625,
+            0.33625,
+            0.33625,
+            0,
+            0,
+            1.308288,
+            1.8625,
+            20,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.854896,
+            0.816449,
+            0.5406,
+            0.5406,
+            0.36584,
+            0.36584,
+            0.36584,
+            0,
+            0,
+            1.423417,
+            2.0264,
+            20,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.924042,
+            0.882485,
+            0.584325,
+            0.584325,
+            0.39543,
+            0.39543,
+            0.39543,
+            0,
+            0,
+            1.538546,
+            2.1903,
+            20,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.993188,
+            0.948521,
+            0.62805,
+            0.62805,
+            0.42502,
+            0.42502,
+            0.42502,
+            0,
+            0,
+            1.653675,
+            2.3542,
+            20,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.06862,
+            1.020561,
+            0.67575,
+            0.67575,
+            0.4573,
+            0.4573,
+            0.4573,
+            0,
+            0,
+            1.779271,
+            2.533,
+            20,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.144052,
+            1.092601,
+            0.72345,
+            0.72345,
+            0.48958,
+            0.48958,
+            0.48958,
+            0,
+            0,
+            1.904867,
+            2.7118,
+            20,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.219484,
+            1.16464,
+            0.77115,
+            0.77115,
+            0.52186,
+            0.52186,
+            0.52186,
+            0,
+            0,
+            2.030462,
+            2.8906,
+            20,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.294916,
+            1.23668,
+            0.81885,
+            0.81885,
+            0.55414,
+            0.55414,
+            0.55414,
+            0,
+            0,
+            2.156058,
+            3.0694,
+            20,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.370348,
+            1.308719,
+            0.86655,
+            0.86655,
+            0.58642,
+            0.58642,
+            0.58642,
+            0,
+            0,
+            2.281653,
+            3.2482,
+            20,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}+{param7:F1P}",
+            "5-Hit DMG|{param10:F1P}",
+            "Charged Attack DMG|{param11:F1P}",
+            "Charged Attack Stamina Cost|{param12:F1}",
+            "Plunge DMG|{param13:F1P}",
+            "Low/High Plunge DMG|{param14:P}/{param15:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.44578,
+            1.380759,
+            0.91425,
+            0.91425,
+            0.6187,
+            0.6187,
+            0.6187,
+            0,
+            0,
+            2.407249,
+            3.427,
+            20,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Hunter's Vigil",
+      "description": "Preparing her pistolet, she enters the \"Night Vigil\" state, using steel and shot together. In this state, Clorinde's Normal Attacks will be transformed into \"Swift Hunt\" pistolet attacks, and the DMG dealt is converted into Electro DMG that cannot be overridden by infusions, and she will be unable to use Charged Attacks. Using her Elemental Skill will transform it into \"Impale the Night\": Perform a lunging attack, dealing Electro DMG. The DMG done through the aforementioned method is considered Normal Attack DMG.\\n\\nSwift Hunt\\n· When her Bond of Life is equal to or greater than 100% of her max HP: Performs a pistolet shot.\\n· When her Bond of Life is less than 100%, firing her pistolet will grant her Bond of Life, with the amount gained based on her max HP. The shots she fires can pierce opponents, and DMG dealt to opponents in their path is increased.\\n\\nImpale the Night\\nThe current percentage value of Clorinde's Bond of Life determines its effect:\\n· When the Bond of Life value is 0%, perform a normal lunging strike;\\n· When the Bond of Life value is less than 100% of her max HP, Clorinde is healed based on the Bond of Life value, and the AoE of the lunging attack and the DMG dealt is increased;\\n· When the value of the Bond of Life is equal to or greater than 100% of her max HP, use Impale the Night: Pact. The healing multiplier is increased, and the AoE and DMG dealt by the lunge is increased even further.\\n\\nIn addition, when Clorinde is in the Night Vigil state, healing effects other than Impale the Night will not take effect and will instead be converted into a Bond of Life that is a percentage of the healing that would have been received.\\n\\nClorinde will exit the \"Night Vigil\" state when she leaves the field.\\n\\nArkhe: Ousia\\nPeriodically, when Clorinde's Swift Hunt shots strike opponents, she will summon a Surging Blade at the position hit that deals Ousia-aligned Electro DMG.\\n\\nThough the evil that lurked in the shadows of the night had been purged across thousands of years, a shadow that the light could not reach clouded human hearts.\\nEven now, the warning left by the Golden Hunter is etched into her memory: Those of the Night Vigil, carrying aloft lit candles against the blackness, have greater need still to remain vigilant. Be not corrupted by the cold dark.",
+      "icon": "Skill_S_Clorinde_01",
+      "cdTime": 16,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 9832,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.267632,
+            0.38786,
+            0.35,
+            0.329724,
+            0.439632,
+            1.04,
+            0.25112,
+            1.1,
+            0.8,
+            0.432,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.289416,
+            0.41943,
+            0.35,
+            0.356562,
+            0.475416,
+            1.04,
+            0.27156,
+            1.1,
+            0.8,
+            0.4644,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104341,
+              "name": "Teachings of Justice",
+              "icon": "UI_ItemIcon_104341",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112080,
+              "name": "Transoceanic Pearl",
+              "icon": "UI_ItemIcon_112080",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.3112,
+            0.451,
+            0.35,
+            0.3834,
+            0.5112,
+            1.04,
+            0.292,
+            1.1,
+            0.8,
+            0.4968,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.34232,
+            0.4961,
+            0.35,
+            0.42174,
+            0.56232,
+            1.04,
+            0.3212,
+            1.1,
+            0.8,
+            0.54,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.364104,
+            0.52767,
+            0.35,
+            0.448578,
+            0.598104,
+            1.04,
+            0.34164,
+            1.1,
+            0.8,
+            0.5724,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.389,
+            0.56375,
+            0.35,
+            0.47925,
+            0.639,
+            1.04,
+            0.365,
+            1.1,
+            0.8,
+            0.6048,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.423232,
+            0.61336,
+            0.35,
+            0.521424,
+            0.695232,
+            1.04,
+            0.39712,
+            1.1,
+            0.8,
+            0.648,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.457464,
+            0.66297,
+            0.35,
+            0.563598,
+            0.751464,
+            1.04,
+            0.42924,
+            1.1,
+            0.8,
+            0.6912,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.491696,
+            0.71258,
+            0.35,
+            0.605772,
+            0.807696,
+            1.04,
+            0.46136,
+            1.1,
+            0.8,
+            0.7344,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.52904,
+            0.7667,
+            0.35,
+            0.65178,
+            0.86904,
+            1.04,
+            0.4964,
+            1.1,
+            0.8,
+            0.7776,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.566384,
+            0.82082,
+            0.35,
+            0.697788,
+            0.930384,
+            1.04,
+            0.53144,
+            1.1,
+            0.8,
+            0.8208,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.603728,
+            0.87494,
+            0.35,
+            0.743796,
+            0.991728,
+            1.04,
+            0.56648,
+            1.1,
+            0.8,
+            0.864,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.641072,
+            0.92906,
+            0.35,
+            0.789804,
+            1.053072,
+            1.04,
+            0.60152,
+            1.1,
+            0.8,
+            0.918,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.678416,
+            0.98318,
+            0.35,
+            0.835812,
+            1.114416,
+            1.04,
+            0.63656,
+            1.1,
+            0.8,
+            0.972,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Swift Hunt DMG|{param1:F1P}/{param2:F1P}",
+            "Swift Hunt Bond of Life Gain|{param3:F1P} Max HP",
+            "Impale the Night DMG|{param4:F1P}/{param5:F1P}/{param7:F1P}×3",
+            "Impale the Night Healing|0%/{param6:F1P}/{param8:F1P} Bond of Life",
+            "Bond of Life Conversion|{param9:P} Healing",
+            "Surging Blade DMG|{param10:F1P}",
+            "Surging Blade Interval|{param11:F1}s",
+            "Night Vigil Duration|{param12:F1}s",
+            "CD|{param13:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.71576,
+            1.0373,
+            0.35,
+            0.88182,
+            1.17576,
+            1.04,
+            0.6716,
+            1.1,
+            0.8,
+            1.026,
+            10,
+            7.5,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Last Lightfall",
+      "description": "Grants herself a Bond of Life based upon her own max HP before swiftly evading and striking with saber and sidearm as one, dealing AoE Electro DMG.\\n\\nIt is said the legacy of the ancient art of resisting non-human beings with but a mortal body can be traced back to the Lochknights who resisted the Remurian Empire.\\nBe that as it may, so long as one can find a way to control the level of force used, it's not as if it cannot be used in duels against ordinary opponents.",
+      "icon": "Skill_E_Clorinde_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 9839,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.2688,
+            0.66,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.36396,
+            0.72,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104341,
+              "name": "Teachings of Justice",
+              "icon": "UI_ItemIcon_104341",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112080,
+              "name": "Transoceanic Pearl",
+              "icon": "UI_ItemIcon_112080",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.45912,
+            0.78,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.586,
+            0.84,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.68116,
+            0.9,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.77632,
+            0.96,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104342,
+              "name": "Guide to Justice",
+              "icon": "UI_ItemIcon_104342",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112081,
+              "name": "Transoceanic Chunk",
+              "icon": "UI_ItemIcon_112081",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9032,
+            1.02,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.03008,
+            1.08,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.15696,
+            1.14,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.28384,
+            1.2,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104343,
+              "name": "Philosophies of Justice",
+              "icon": "UI_ItemIcon_104343",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112082,
+              "name": "Xenochromatic Crystal",
+              "icon": "UI_ItemIcon_112082",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113048,
+              "name": "Everamber",
+              "icon": "UI_ItemIcon_113048",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.41072,
+            1.26,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.5376,
+            1.32,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.6962,
+            1.38,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.8548,
+            1.44,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:F1P}×5",
+            "Bond of Life Gain|{param2:F1P} Max HP",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.0134,
+            1.5,
+            15,
+            60,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104141,
+        "name": "Vajrada Amethyst Sliver",
+        "icon": "UI_ItemIcon_104141",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112080,
+        "name": "Transoceanic Pearl",
+        "icon": "UI_ItemIcon_112080",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112080,
+        "name": "Transoceanic Pearl",
+        "icon": "UI_ItemIcon_112080",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112081,
+        "name": "Transoceanic Chunk",
+        "icon": "UI_ItemIcon_112081",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112081,
+        "name": "Transoceanic Chunk",
+        "icon": "UI_ItemIcon_112081",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112082,
+        "name": "Xenochromatic Crystal",
+        "icon": "UI_ItemIcon_112082",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104144,
+        "name": "Vajrada Amethyst Gemstone",
+        "icon": "UI_ItemIcon_104144",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113053,
+        "name": "Fontemer Unihorn",
+        "icon": "UI_ItemIcon_113053",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101237,
+        "name": "Lumitoile",
+        "icon": "UI_ItemIcon_101237",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112082,
+        "name": "Xenochromatic Crystal",
+        "icon": "UI_ItemIcon_112082",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104341,
+          "name": "Teachings of Justice",
+          "icon": "UI_ItemIcon_104341",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104342,
+          "name": "Guide to Justice",
+          "icon": "UI_ItemIcon_104342",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104343,
+          "name": "Philosophies of Justice",
+          "icon": "UI_ItemIcon_104343",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113048,
+          "name": "Everamber",
+          "icon": "UI_ItemIcon_113048",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Dark-Shattering Flame",
+      "description": "After a nearby party member triggers an Electro-related reaction against an opponent, Electro DMG dealt by Clorinde's Normal Attacks and Last Lightfall will be increased by 20% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. The Maximum DMG increase achievable this way for the above attacks is 1,800.",
+      "icon": "UI_Talent_S_Clorinde_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Lawful Remuneration",
+      "description": "If Clorinde's Bond of Life is equal to or greater than 100% of her Max HP, her CRIT Rate will increase by 10% for 15s whenever her Bond of Life value increases or decreases. Max 2 stacks. Each stack is counted independently.\\nAdditionally, Hunter's Vigil's Night Vigil state is buffed: While it is active, the percent of healing converted to Bond of Life increases to 100%.",
+      "icon": "UI_Talent_S_Clorinde_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Night Vigil's Harvest",
+      "description": "Displays the location of nearby resources unique to Fontaine on the mini-map.",
+      "icon": "UI_Talent_S_Liney_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "\"From This Day, I Pass the Candle's Shadow-Veil\"",
+      "description": "While Hunter's Vigil's Night Vigil state is active, when Electro DMG from Clorinde's Normal Attacks hit opponents, they will trigger 2 coordinated attacks from a Nightvigil Shade summoned near the hit opponent, each dealing 30% of Clorinde's ATK as Electro DMG.\\nThis effect can occur once every 1.2s. DMG dealt this way is considered Normal Attack DMG.",
+      "icon": "UI_Talent_S_Clorinde_01"
+    },
+    {
+      "name": "\"Now, As We Face the Perils of the Long Night\"",
+      "description": "Enhance the Passive Talent \"Dark-Shattering Flame\": After a nearby party member triggers an Electro-related reaction against an opponent, Electro DMG dealt by Clorinde's Normal Attacks and Last Lightfall will be increased by 30% of Clorinde's ATK for 15s. Max 3 stacks. Each stack is counted independently. When you have 3 stacks, Clorinde's interruption resistance will be increased. The Maximum DMG increase achievable this way for the above attacks is 2,700.\\nYou must first unlock the Passive Talent \"Dark-Shattering Flame.\"",
+      "icon": "UI_Talent_S_Clorinde_02"
+    },
+    {
+      "name": "\"I Pledge to Remember the Oath of Daylight\"",
+      "description": "Increases the Level of Hunter's Vigil by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Clorinde_02"
+    },
+    {
+      "name": "\"To Enshrine Tears, Life, and Love\"",
+      "description": "When Last Lightfall deals DMG to opponent(s), DMG dealt is increased based on Clorinde's Bond of Life percentage. Every 1% of her current Bond of Life will increase Last Lightfall DMG by 2%. The maximum Last Lightfall DMG increase achievable this way is 200%.",
+      "icon": "UI_Talent_S_Clorinde_03"
+    },
+    {
+      "name": "\"Holding Dawn's Coming as My Votive\"",
+      "description": "Increases the Level of Last Lightfall by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Clorinde_01"
+    },
+    {
+      "name": "\"And So Shall I Never Despair\"",
+      "description": "For 12s after Hunter's Vigil is used, Clorinde's CRIT Rate will be increased by 10%, and her CRIT DMG by 70%.\\nAdditionally, while Night Vigil is active, a Glimbright Shade will appear under specific circumstances, executing an attack that deals 200% of Clorinde's ATK as Electro DMG. DMG dealt this way is considered Normal Attack DMG.\\nThe Glimbright Shade will appear under the following circumstances:\\n· When Clorinde is about to be hit by an attack.\\n· When Clorinde uses Impale the Night: Pact.\\n1 Glimbright Shade can be summoned in the aforementioned ways every 1s. 6 Shades can be summoned per single Night Vigil duration.\\nIn addition, while Night Vigil is active, the DMG Clorinde receives is decreased by 80% and her interruption resistance is increased. This effect will disappear after the Night Vigil state ends or 1s after she summons 6 Glimbright Shades.",
+      "icon": "UI_Talent_S_Clorinde_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 864.794
+        },
+        {
+          "name": "DEF",
+          "value": 52.326
+        },
+        {
+          "name": "ATK",
+          "value": 22.509
+        }
+      ],
+      "materials": [
+        {
+          "id": 104141,
+          "name": "Vajrada Amethyst Sliver",
+          "icon": "UI_ItemIcon_104141",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1479.253
+        },
+        {
+          "name": "DEF",
+          "value": 89.505
+        },
+        {
+          "name": "ATK",
+          "value": 38.502
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.048
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2298.532
+        },
+        {
+          "name": "DEF",
+          "value": 139.077
+        },
+        {
+          "name": "ATK",
+          "value": 59.826
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2912.991
+        },
+        {
+          "name": "DEF",
+          "value": 176.256
+        },
+        {
+          "name": "ATK",
+          "value": 75.82
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.096
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3527.45
+        },
+        {
+          "name": "DEF",
+          "value": 213.435
+        },
+        {
+          "name": "ATK",
+          "value": 91.813
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4141.908
+        },
+        {
+          "name": "DEF",
+          "value": 250.614
+        },
+        {
+          "name": "ATK",
+          "value": 107.806
+        },
+        {
+          "name": "CRIT Rate",
+          "value": 0.192
+        }
+      ],
+      "materials": [
+        {
+          "id": 104144,
+          "name": "Vajrada Amethyst Gemstone",
+          "icon": "UI_ItemIcon_104144",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113053,
+          "name": "Fontemer Unihorn",
+          "icon": "UI_ItemIcon_113053",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101237,
+          "name": "Lumitoile",
+          "icon": "UI_ItemIcon_101237",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

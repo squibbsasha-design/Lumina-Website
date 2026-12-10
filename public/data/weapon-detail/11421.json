@@ -1,0 +1,71 @@
+{
+  "id": 11421,
+  "name": "Prized Isshin Blade",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_YoutouEnchanted",
+  "description": "An ominous purple aura clings to this bizarre blade. Its wicked aura and hostility have both decreased greatly.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.045,
+    "level90": 0.207
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Wandering Striker",
+      "description": "When a Normal, Charged, or Plunging Attack hits an opponent, it will release an Accursed Spirit, dealing AoE DMG equal to 180% of ATK and restoring 100% of ATK as HP. This effect can be triggered once every 8s. The DMG done by this weapon's wielder is decreased by 50%.",
+      "values": [
+        1.8,
+        1,
+        8,
+        -0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": []
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": []
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": []
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": []
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": []
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": []
+    }
+  ]
+}

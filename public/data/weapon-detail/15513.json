@@ -1,0 +1,263 @@
+{
+  "id": 15513,
+  "name": "Silvershower Heartstrings",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Arcdange",
+  "description": "Legendary bow of the fairies. Whether on the stage or the battlefield, it can easily touch the hearts of the listener.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.144,
+    "level90": 0.662
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Dryas's Nocturne",
+      "description": "The equipping character can gain the Remedy effect. When they possess 1/2/3 Remedy stacks, Max HP will increase by 12%/24%/40%. 1 stack may be gained when the following conditions are met: 1 stack for 25s when using an Elemental Skill; 1 stack for 25s when the value of a Bond of Life value increases; 1 stack for 20s for performing healing. Stacks can still be triggered when the equipping character is not on the field. Each stack's duration is counted independently. In addition, when 3 stacks are active, Elemental Burst CRIT Rate will be increased by 28%. This effect will be canceled 4s after falling under 3 stacks.",
+      "values": [
+        0.12,
+        0.24,
+        0.4,
+        25,
+        25,
+        20,
+        0.28,
+        4
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Dryas's Nocturne",
+      "description": "The equipping character can gain the Remedy effect. When they possess 1/2/3 Remedy stacks, Max HP will increase by 15%/30%/50%. 1 stack may be gained when the following conditions are met: 1 stack for 25s when using an Elemental Skill; 1 stack for 25s when the value of a Bond of Life value increases; 1 stack for 20s for performing healing. Stacks can still be triggered when the equipping character is not on the field. Each stack's duration is counted independently. In addition, when 3 stacks are active, Elemental Burst CRIT Rate will be increased by 35%. This effect will be canceled 4s after falling under 3 stacks.",
+      "values": [
+        0.15,
+        0.3,
+        0.5,
+        25,
+        25,
+        20,
+        0.35,
+        4
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Dryas's Nocturne",
+      "description": "The equipping character can gain the Remedy effect. When they possess 1/2/3 Remedy stacks, Max HP will increase by 18%/36%/60%. 1 stack may be gained when the following conditions are met: 1 stack for 25s when using an Elemental Skill; 1 stack for 25s when the value of a Bond of Life value increases; 1 stack for 20s for performing healing. Stacks can still be triggered when the equipping character is not on the field. Each stack's duration is counted independently. In addition, when 3 stacks are active, Elemental Burst CRIT Rate will be increased by 42%. This effect will be canceled 4s after falling under 3 stacks.",
+      "values": [
+        0.18,
+        0.36,
+        0.6,
+        25,
+        25,
+        20,
+        0.42,
+        4
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Dryas's Nocturne",
+      "description": "The equipping character can gain the Remedy effect. When they possess 1/2/3 Remedy stacks, Max HP will increase by 21%/42%/70%. 1 stack may be gained when the following conditions are met: 1 stack for 25s when using an Elemental Skill; 1 stack for 25s when the value of a Bond of Life value increases; 1 stack for 20s for performing healing. Stacks can still be triggered when the equipping character is not on the field. Each stack's duration is counted independently. In addition, when 3 stacks are active, Elemental Burst CRIT Rate will be increased by 49%. This effect will be canceled 4s after falling under 3 stacks.",
+      "values": [
+        0.21,
+        0.42,
+        0.7,
+        25,
+        25,
+        20,
+        0.49,
+        4
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Dryas's Nocturne",
+      "description": "The equipping character can gain the Remedy effect. When they possess 1/2/3 Remedy stacks, Max HP will increase by 24%/48%/80%. 1 stack may be gained when the following conditions are met: 1 stack for 25s when using an Elemental Skill; 1 stack for 25s when the value of a Bond of Life value increases; 1 stack for 20s for performing healing. Stacks can still be triggered when the equipping character is not on the field. Each stack's duration is counted independently. In addition, when 3 stacks are active, Elemental Burst CRIT Rate will be increased by 56%. This effect will be canceled 4s after falling under 3 stacks.",
+      "values": [
+        0.24,
+        0.48,
+        0.8,
+        25,
+        25,
+        20,
+        0.56,
+        4
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114053,
+          "name": "Dross of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114053",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114054,
+          "name": "Sublimation of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114054",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114055,
+          "name": "Spring of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114055",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114056,
+          "name": "Essence of Pure Sacred Dewdrop",
+          "icon": "UI_ItemIcon_114056",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

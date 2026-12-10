@@ -1,0 +1,4105 @@
+{
+  "id": 10000048,
+  "name": "Yanfei",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Catalyst",
+  "icon": "UI_AvatarIcon_Feiyan",
+  "splash": "UI_Gacha_AvatarImg_Feiyan",
+  "description": "",
+  "welcome": "My name is Yanfei, top legal expert in Liyue — and for the avoidance of doubt, no one else comes close! From commercial litigation, to civil mediation, to criminal lawsuits, I'm fully versed in every area of the law, and I guarantee you a swift and satisfactory conclusion to your case! My contact details... Where should I write this down? ...Hmm, paper will just get lost, and it'll only rub off if I write it on the back of your hand, so... Aha! I know, I'll just write it here, on the clothes of this... whatever this thing is that follows you around.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108177,
+    "name": "Crab Roe Tofu",
+    "icon": "UI_ItemIcon_108177",
+    "rarity": 2,
+    "description": "A dish with a tender mouthfeel. Crab roe is stir-fried till the oil within oozes out before being added to boiled tofu and accented with broth. Simple, yes, but gloriously fresh.",
+    "effect": "Revives a character and restores 400 HP."
+  },
+  "baseStats": {
+    "hp": 784.1,
+    "atk": 20.1,
+    "def": 49.2,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Seal of Approval",
+      "description": "Normal Attack\\nShoots fireballs that deal up to three counts of Pyro DMG.\\nWhen Yanfei's Normal Attacks hit enemies, they will grant her a single Scarlet Seal. Yanfei may possess a maximum of 3 Scarlet Seals, and each time this effect is triggered, the duration of currently possessed Scarlet Seals will refresh.\\nEach Scarlet Seal will decrease Yanfei's Stamina consumption and will disappear when she leaves the field.\\n\\nCharged Attack\\nConsumes Stamina and all Scarlet Seals before dealing AoE Pyro DMG to opponents after a short casting time.\\nThis Charged Attack's AoE and DMG will increase according to the amount of Scarlet Seals consumed.\\n\\nPlunging Attack\\nGathering the power of Pyro, Yanfei plunges towards the ground from mid-air, damaging all opponents in her path. Deals AoE Pyro DMG upon impact with the ground.",
+      "icon": "Skill_A_Catalyst_MD",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 4831,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.583416,
+            0.521256,
+            0.760128,
+            0.982294,
+            1.15564,
+            1.328986,
+            1.502332,
+            1.675678,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.568288,
+            1.136335,
+            1.419344,
+            10,
+            10
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.627172,
+            0.56035,
+            0.817138,
+            1.041114,
+            1.22484,
+            1.408566,
+            1.592292,
+            1.776018,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.614544,
+            1.228828,
+            1.534872,
+            10,
+            10
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.670928,
+            0.599444,
+            0.874147,
+            1.099934,
+            1.29404,
+            1.488146,
+            1.682252,
+            1.876358,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.6608,
+            1.32132,
+            1.6504,
+            10,
+            10
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.72927,
+            0.65157,
+            0.95016,
+            1.1764,
+            1.384,
+            1.5916,
+            1.7992,
+            2.0068,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.72688,
+            1.453452,
+            1.81544,
+            10,
+            10
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.773026,
+            0.690664,
+            1.00717,
+            1.23522,
+            1.4532,
+            1.67118,
+            1.88916,
+            2.10714,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.773136,
+            1.545944,
+            1.930968,
+            10,
+            10
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.816782,
+            0.729758,
+            1.064179,
+            1.29404,
+            1.5224,
+            1.75076,
+            1.97912,
+            2.20748,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.826,
+            1.65165,
+            2.063,
+            10,
+            10
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.875124,
+            0.781884,
+            1.140192,
+            1.370506,
+            1.61236,
+            1.854214,
+            2.096068,
+            2.337922,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.898688,
+            1.796995,
+            2.244544,
+            10,
+            10
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.933466,
+            0.83401,
+            1.216205,
+            1.446972,
+            1.70232,
+            1.957668,
+            2.213016,
+            2.468364,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            0.971376,
+            1.94234,
+            2.426088,
+            10,
+            10
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.991807,
+            0.886135,
+            1.292218,
+            1.523438,
+            1.79228,
+            2.061122,
+            2.329964,
+            2.598806,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.044064,
+            2.087686,
+            2.607632,
+            10,
+            10
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.050149,
+            0.938261,
+            1.36823,
+            1.599904,
+            1.88224,
+            2.164576,
+            2.446912,
+            2.729248,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.12336,
+            2.246244,
+            2.80568,
+            10,
+            10
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.10849,
+            0.990386,
+            1.444243,
+            1.67637,
+            1.9722,
+            2.26803,
+            2.56386,
+            2.85969,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.202656,
+            2.404802,
+            3.003728,
+            10,
+            10
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.166832,
+            1.042512,
+            1.520256,
+            1.752836,
+            2.06216,
+            2.371484,
+            2.680808,
+            2.990132,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.281952,
+            2.563361,
+            3.201776,
+            10,
+            10
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.239759,
+            1.107669,
+            1.615272,
+            1.829302,
+            2.15212,
+            2.474938,
+            2.797756,
+            3.120574,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.361248,
+            2.721919,
+            3.399824,
+            10,
+            10
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.312686,
+            1.172826,
+            1.710288,
+            1.905768,
+            2.24208,
+            2.578392,
+            2.914704,
+            3.251016,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.440544,
+            2.880478,
+            3.597872,
+            10,
+            10
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "Charged Attack|{param4:P}/{param5:P}/{param6:P}/{param7:P}/{param8:P}",
+            "Charged Attack Stamina Cost|{param14:F1}",
+            "Scarlet Seal Stamina Consumption Decrease|{param15:F1P} Per Seal",
+            "Scarlet Seal Duration|{param19:F1}s",
+            "Plunge DMG|{param16:F1P}",
+            "Low/High Plunge DMG|{param17:P}/{param18:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.385613,
+            1.237983,
+            1.805304,
+            1.982234,
+            2.33204,
+            2.681846,
+            3.031652,
+            3.381458,
+            2.5,
+            3,
+            3.5,
+            4,
+            4,
+            50,
+            0.15,
+            1.51984,
+            3.039036,
+            3.79592,
+            10,
+            10
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Signed Edict",
+      "description": "Summons blistering flames that deal AoE Pyro DMG.\\nOpponents hit by the flames will grant Yanfei the maximum number of Scarlet Seals.\\n\\nApart from their legal uses, Yanfei's seals also come with her customized additional terms and conditions. Well, it's not as if the Ministry of Civil Affairs can change the laws of nature.",
+      "icon": "Skill_S_Feiyan_01",
+      "cdTime": 9,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 4832,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.696,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.8232,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9504,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.12,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.2472,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.3744,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.544,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.7136,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.8832,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.0528,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.2224,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.392,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.604,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.816,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "CD|{param2:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.028,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Done Deal",
+      "description": "Triggers a spray of intense flames that rush at nearby opponents, dealing AoE Pyro DMG, granting Yanfei the maximum number of Scarlet Seals, and applying Brilliance to her.\\n\\nBrilliance\\nHas the following effects:\\n·Grants Yanfei a Scarlet Seal at fixed intervals.\\n·Increases the DMG dealt by her Charged Attacks.\\nThe effects of Brilliance will end if Yanfei leaves the field or falls in battle.\\n\\n\"Here are the full terms for this matter of life and death — by which I mean my life and your death!\"",
+      "icon": "Skill_E_Feiyan_01",
+      "cdTime": 20,
+      "costElemVal": 80,
+      "costStamina": 0,
+      "proudSkillGroupId": 4839,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.824,
+            0.334,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9608,
+            0.354,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0976,
+            0.374,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.28,
+            0.4,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.4168,
+            0.42,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.5536,
+            0.44,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.736,
+            0.466,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.9184,
+            0.492,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.1008,
+            0.518,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.2832,
+            0.544,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.4656,
+            0.57,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.648,
+            0.596,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.876,
+            0.622,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.104,
+            0.648,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "",
+            "Scarlet Seal Grant Interval|{param4:F1}s",
+            "Charged Attack DMG Bonus|{param2:P}",
+            "Duration|{param3:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.332,
+            0.674,
+            15,
+            1,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104111,
+        "name": "Agnidus Agate Sliver",
+        "icon": "UI_ItemIcon_104111",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112035,
+        "name": "Treasure Hoarder Insignia",
+        "icon": "UI_ItemIcon_112035",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104112,
+        "name": "Agnidus Agate Fragment",
+        "icon": "UI_ItemIcon_104112",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112035,
+        "name": "Treasure Hoarder Insignia",
+        "icon": "UI_ItemIcon_112035",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104112,
+        "name": "Agnidus Agate Fragment",
+        "icon": "UI_ItemIcon_104112",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112036,
+        "name": "Silver Raven Insignia",
+        "icon": "UI_ItemIcon_112036",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104113,
+        "name": "Agnidus Agate Chunk",
+        "icon": "UI_ItemIcon_104113",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112036,
+        "name": "Silver Raven Insignia",
+        "icon": "UI_ItemIcon_112036",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104113,
+        "name": "Agnidus Agate Chunk",
+        "icon": "UI_ItemIcon_104113",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112037,
+        "name": "Golden Raven Insignia",
+        "icon": "UI_ItemIcon_112037",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104114,
+        "name": "Agnidus Agate Gemstone",
+        "icon": "UI_ItemIcon_104114",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113016,
+        "name": "Juvenile Jade",
+        "icon": "UI_ItemIcon_113016",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112037,
+        "name": "Golden Raven Insignia",
+        "icon": "UI_ItemIcon_112037",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Proviso",
+      "description": "When Yanfei consumes Scarlet Seals by using a Charged Attack, each Scarlet Seal will increase Yanfei's Pyro DMG Bonus by 5%. This effect lasts for 6s. When a Charged Attack is used again during the effect's duration, it will dispel the previous effect.",
+      "icon": "UI_Talent_S_Feiyan_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Blazing Eye",
+      "description": "When Yanfei's Charged Attack deals a CRIT Hit to opponents, she will deal an additional instance of AoE Pyro DMG equal to 80% of her ATK. This DMG counts as Charged Attack DMG.",
+      "icon": "UI_Talent_S_Feiyan_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Encyclopedic Expertise",
+      "description": "Displays the location of nearby resources unique to Liyue on the mini-map.",
+      "icon": "UI_Talent_Collect_Local_Liyue",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "The Law Knows No Kindness",
+      "description": "When Yanfei uses her Charged Attack, each existing Scarlet Seal additionally reduces the stamina cost of this Charged Attack by 10% and increases resistance against interruption during its release.",
+      "icon": "UI_Talent_S_Feiyan_01"
+    },
+    {
+      "name": "Right of Final Interpretation",
+      "description": "Increases Yanfei's Charged Attack CRIT Rate by 20% against enemies below 50% HP.",
+      "icon": "UI_Talent_S_Feiyan_02"
+    },
+    {
+      "name": "Samadhi Fire-Forged",
+      "description": "Increases the Level of Signed Edict by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Feiyan_01"
+    },
+    {
+      "name": "Supreme Amnesty",
+      "description": "When Done Deal is used:\\nCreates a shield that absorbs up to 45% of Yanfei's Max HP for 15s.\\nThis shield absorbs Pyro DMG 250% more effectively.",
+      "icon": "UI_Talent_S_Feiyan_03"
+    },
+    {
+      "name": "Abiding Affidavit",
+      "description": "Increases the Level of Done Deal by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Feiyan_02"
+    },
+    {
+      "name": "Extra Clause",
+      "description": "Increases the maximum number of Scarlet Seals by 1.",
+      "icon": "UI_Talent_S_Feiyan_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 585.793
+        },
+        {
+          "name": "DEF",
+          "value": 36.765
+        },
+        {
+          "name": "ATK",
+          "value": 15.033
+        }
+      ],
+      "materials": [
+        {
+          "id": 104111,
+          "name": "Agnidus Agate Sliver",
+          "icon": "UI_ItemIcon_104111",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1002.014
+        },
+        {
+          "name": "DEF",
+          "value": 62.888
+        },
+        {
+          "name": "ATK",
+          "value": 25.715
+        },
+        {
+          "name": "Pyro DMG",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104112,
+          "name": "Agnidus Agate Fragment",
+          "icon": "UI_ItemIcon_104112",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1556.976
+        },
+        {
+          "name": "DEF",
+          "value": 97.718
+        },
+        {
+          "name": "ATK",
+          "value": 39.957
+        },
+        {
+          "name": "Pyro DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104112,
+          "name": "Agnidus Agate Fragment",
+          "icon": "UI_ItemIcon_104112",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1973.197
+        },
+        {
+          "name": "DEF",
+          "value": 123.84
+        },
+        {
+          "name": "ATK",
+          "value": 50.638
+        },
+        {
+          "name": "Pyro DMG",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104113,
+          "name": "Agnidus Agate Chunk",
+          "icon": "UI_ItemIcon_104113",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2389.419
+        },
+        {
+          "name": "DEF",
+          "value": 149.963
+        },
+        {
+          "name": "ATK",
+          "value": 61.32
+        },
+        {
+          "name": "Pyro DMG",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104113,
+          "name": "Agnidus Agate Chunk",
+          "icon": "UI_ItemIcon_104113",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2805.64
+        },
+        {
+          "name": "DEF",
+          "value": 176.085
+        },
+        {
+          "name": "ATK",
+          "value": 72.002
+        },
+        {
+          "name": "Pyro DMG",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104114,
+          "name": "Agnidus Agate Gemstone",
+          "icon": "UI_ItemIcon_104114",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113016,
+          "name": "Juvenile Jade",
+          "icon": "UI_ItemIcon_113016",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

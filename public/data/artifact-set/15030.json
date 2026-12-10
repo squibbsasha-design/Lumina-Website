@@ -1,0 +1,48 @@
+{
+  "id": 15030,
+  "name": "Vourukasha's Glow",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15030_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Feast of Boundless Joy",
+      "icon": "UI_RelicIcon_15030_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Vibrant Pinion",
+      "icon": "UI_RelicIcon_15030_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Heart of Khvarena's Brilliance",
+      "icon": "UI_RelicIcon_15030_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Stamen of Khvarena's Origin",
+      "icon": "UI_RelicIcon_15030_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Ancient Abscission",
+      "icon": "UI_RelicIcon_15030_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "HP +20%"
+    },
+    {
+      "pieces": 4,
+      "description": "Elemental Skill and Elemental Burst DMG will be increased by 10%. After the equipping character takes DMG, the aforementioned DMG Bonus is increased by 80% for 5s. This effect increase can have 5 stacks. The duration of each stack is counted independently. These effects can be triggered even when the equipping character is not on the field."
+    }
+  ]
+}

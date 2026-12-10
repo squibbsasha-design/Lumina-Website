@@ -1,0 +1,4105 @@
+{
+  "id": 10000024,
+  "name": "Beidou",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Claymore",
+  "icon": "UI_AvatarIcon_Beidou",
+  "splash": "UI_Gacha_AvatarImg_Beidou",
+  "description": "Captain of her crew, The Crux. She's quite an unbound and forthright woman.",
+  "welcome": "I'm Beidou. You've heard of my ship, The Crux and its crew? If you too love adventure, then join me. I've got your back.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108099,
+    "name": "Stir-Fried Filet",
+    "icon": "UI_ItemIcon_108099",
+    "rarity": 1,
+    "description": "Sliced meat flash-fried in a wok. The mild Jueyun Chili adds just the right amount of kick to the delicious aroma of the meat. Perfect as an appetizer and also goes well with rice.",
+    "effect": "Revives a character and restores 100 HP."
+  },
+  "baseStats": {
+    "hp": 1094.1,
+    "atk": 18.9,
+    "def": 54.4,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Oceanborne",
+      "description": "Normal Attack\\nPerforms up to 5 consecutive strikes.\\n\\nCharged Attack\\nDrains Stamina over time to perform continuous slashes.\\nAt the end of the sequence, performs a more powerful slash.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_04",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 2431,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.71122,
+            0.70864,
+            0.88322,
+            0.86516,
+            1.12144,
+            0.56244,
+            1.01824,
+            40,
+            5,
+            0.745878,
+            1.49144,
+            1.862889,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.76911,
+            0.76632,
+            0.95511,
+            0.93558,
+            1.21272,
+            0.60822,
+            1.10112,
+            40,
+            5,
+            0.806589,
+            1.612836,
+            2.01452,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.827,
+            0.824,
+            1.027,
+            1.006,
+            1.304,
+            0.654,
+            1.184,
+            40,
+            5,
+            0.8673,
+            1.734233,
+            2.16615,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.9097,
+            0.9064,
+            1.1297,
+            1.1066,
+            1.4344,
+            0.7194,
+            1.3024,
+            40,
+            5,
+            0.95403,
+            1.907656,
+            2.382765,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.96759,
+            0.96408,
+            1.20159,
+            1.17702,
+            1.52568,
+            0.76518,
+            1.38528,
+            40,
+            5,
+            1.014741,
+            2.029052,
+            2.534396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.03375,
+            1.03,
+            1.28375,
+            1.2575,
+            1.63,
+            0.8175,
+            1.48,
+            40,
+            5,
+            1.084125,
+            2.167791,
+            2.707688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.12472,
+            1.12064,
+            1.39672,
+            1.36816,
+            1.77344,
+            0.88944,
+            1.61024,
+            40,
+            5,
+            1.179528,
+            2.358556,
+            2.945964,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cyclic DMG|{param6:F1P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.21569,
+            1.21128,
+            1.50969,
+            1.47882,
+            1.91688,
+            0.96138,
+            1.74048,
+            40,
+            5,
+            1.274931,
+            2.549322,
+            3.184241,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.30666,
+            1.30192,
+            1.62266,
+            1.58948,
+            2.06032,
+            1.03332,
+            1.87072,
+            40,
+            5,
+            1.370334,
+            2.740087,
+            3.422517,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.4059,
+            1.4008,
+            1.7459,
+            1.7102,
+            2.2168,
+            1.1118,
+            2.0128,
+            40,
+            5,
+            1.47441,
+            2.948195,
+            3.682455,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.519613,
+            1.5141,
+            1.887112,
+            1.848525,
+            2.3961,
+            1.201725,
+            2.1756,
+            40,
+            5,
+            1.578486,
+            3.156303,
+            3.942393,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.653338,
+            1.647341,
+            2.053178,
+            2.011195,
+            2.606957,
+            1.307477,
+            2.367053,
+            40,
+            5,
+            1.682562,
+            3.364411,
+            4.202331,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.787064,
+            1.780582,
+            2.219244,
+            2.173865,
+            2.817814,
+            1.413229,
+            2.558506,
+            40,
+            5,
+            1.786638,
+            3.572519,
+            4.462269,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.92079,
+            1.913822,
+            2.38531,
+            2.336536,
+            3.02867,
+            1.51898,
+            2.749958,
+            40,
+            5,
+            1.890714,
+            3.780627,
+            4.722207,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:P}",
+            "2-Hit DMG|{param2:P}",
+            "3-Hit DMG|{param3:P}",
+            "4-Hit DMG|{param4:P}",
+            "5-Hit DMG|{param5:P}",
+            "Charged Attack Cycling DMG|{param6:P}",
+            "Charged Attack Final DMG|{param7:P}",
+            "Charged Attack Stamina Cost|{param8:F1}/s",
+            "Max Duration|{param9:F1}s",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.066673,
+            2.059176,
+            2.566473,
+            2.513994,
+            3.258696,
+            1.634346,
+            2.958816,
+            40,
+            5,
+            1.99479,
+            3.988735,
+            4.982145,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Tidecaller",
+      "description": "#Nothing to worry about. Should anyone raise a hand against her or her men, she will avenge it ten-fold with sword and thunder.\\n\\n{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press}\\nAccumulating the power of lightning, Beidou swings her blade forward fiercely, dealing Electro DMG.\\n\\nHold\\nLifts her weapon up as a shield. Max DMG absorbed scales off Beidou's Max HP.\\nAttacks using the energy stored within the greatsword upon release or once this ability's duration expires, dealing Electro DMG. DMG dealt scales with the number of times Beidou is attacked in the skill's duration. The greatest DMG Bonus will be attained once this effect is triggered twice.\\nThe shield possesses the following properties:\\n·Has 250% Electro DMG Absorption Efficiency.\\n·Applies the Electro element to Beidou upon activation.\\n\\nConquer the high seas! Pursue the waves and chase the storm!",
+      "icon": "Skill_S_Beidou_01",
+      "cdTime": 7.5,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 2432,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.144,
+            1386.3678,
+            1.216,
+            1.6,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1548,
+            1525.0239,
+            1.3072,
+            1.72,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1656,
+            1675.2346,
+            1.3984,
+            1.84,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.18,
+            1837,
+            1.52,
+            2,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.1908,
+            2010.3201,
+            1.6112,
+            2.12,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2016,
+            2195.1948,
+            1.7024,
+            2.24,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.216,
+            2391.6243,
+            1.824,
+            2.4,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2304,
+            2599.6084,
+            1.9456,
+            2.56,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2448,
+            2819.147,
+            2.0672,
+            2.72,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2592,
+            3050.2405,
+            2.1888,
+            2.88,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.2736,
+            3292.8887,
+            2.3104,
+            3.04,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.288,
+            3547.0913,
+            2.432,
+            3.2,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.306,
+            3812.8489,
+            2.584,
+            3.4,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.324,
+            4090.161,
+            2.736,
+            3.6,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Shield DMG Absorption|{param1:F1P} Max HP+{param2:I}",
+            "Base DMG|{param3:P}",
+            "DMG Bonus on Hit Taken|{param4:P}",
+            "CD|{param5:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.342,
+            4379.028,
+            2.888,
+            3.8,
+            7.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Stormbreaker",
+      "description": "Recalling her slaying of the great beast Haishan, Beidou calls upon that monstrous strength and the lightning to create a Thunderbeast's Targe around herself, dealing Electro DMG to nearby opponents.\\n\\nThunderbeast's Targe\\n·When Normal and Charged Attacks hit, they create a lightning discharge that can jump between opponents, dealing Electro DMG.\\n·Increases the character's resistance to interruption, and decreases DMG taken.\\n\\nA maximum of 1 lightning discharge can be triggered per second.\\n\\nWith a peal of thunder, Haishan is slain.",
+      "icon": "Skill_E_Beidou_01",
+      "cdTime": 20,
+      "costElemVal": 80,
+      "costStamina": 0,
+      "proudSkillGroupId": 2439,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:F1P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.216,
+            0.96,
+            0.2,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3072,
+            1.032,
+            0.21,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104316,
+              "name": "Teachings of Gold",
+              "icon": "UI_ItemIcon_104316",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112035,
+              "name": "Treasure Hoarder Insignia",
+              "icon": "UI_ItemIcon_112035",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.3984,
+            1.104,
+            0.22,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.52,
+            1.2,
+            0.24,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.6112,
+            1.272,
+            0.25,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7024,
+            1.344,
+            0.26,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104317,
+              "name": "Guide to Gold",
+              "icon": "UI_ItemIcon_104317",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112036,
+              "name": "Silver Raven Insignia",
+              "icon": "UI_ItemIcon_112036",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.824,
+            1.44,
+            0.28,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.9456,
+            1.536,
+            0.3,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0672,
+            1.632,
+            0.32,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.1888,
+            1.728,
+            0.34,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104318,
+              "name": "Philosophies of Gold",
+              "icon": "UI_ItemIcon_104318",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112037,
+              "name": "Golden Raven Insignia",
+              "icon": "UI_ItemIcon_112037",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113005,
+              "name": "Dvalin's Sigh",
+              "icon": "UI_ItemIcon_113005",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.3104,
+            1.824,
+            0.35,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.432,
+            1.92,
+            0.36,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.584,
+            2.04,
+            0.37,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.736,
+            2.16,
+            0.38,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Lightning DMG|{param2:P}",
+            "DMG Reduction|{param3:P}",
+            "Duration|{param4:F1}s",
+            "CD|{param5:F1}s",
+            "Energy Cost|{param6:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.888,
+            2.28,
+            0.39,
+            15,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104141,
+        "name": "Vajrada Amethyst Sliver",
+        "icon": "UI_ItemIcon_104141",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112035,
+        "name": "Treasure Hoarder Insignia",
+        "icon": "UI_ItemIcon_112035",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113002,
+        "name": "Lightning Prism",
+        "icon": "UI_ItemIcon_113002",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112035,
+        "name": "Treasure Hoarder Insignia",
+        "icon": "UI_ItemIcon_112035",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113002,
+        "name": "Lightning Prism",
+        "icon": "UI_ItemIcon_113002",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112036,
+        "name": "Silver Raven Insignia",
+        "icon": "UI_ItemIcon_112036",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113002,
+        "name": "Lightning Prism",
+        "icon": "UI_ItemIcon_113002",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112036,
+        "name": "Silver Raven Insignia",
+        "icon": "UI_ItemIcon_112036",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113002,
+        "name": "Lightning Prism",
+        "icon": "UI_ItemIcon_113002",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112037,
+        "name": "Golden Raven Insignia",
+        "icon": "UI_ItemIcon_112037",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104144,
+        "name": "Vajrada Amethyst Gemstone",
+        "icon": "UI_ItemIcon_104144",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113002,
+        "name": "Lightning Prism",
+        "icon": "UI_ItemIcon_113002",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100028,
+        "name": "Noctilucous Jade",
+        "icon": "UI_ItemIcon_100028",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112037,
+        "name": "Golden Raven Insignia",
+        "icon": "UI_ItemIcon_112037",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104316,
+          "name": "Teachings of Gold",
+          "icon": "UI_ItemIcon_104316",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104317,
+          "name": "Guide to Gold",
+          "icon": "UI_ItemIcon_104317",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104318,
+          "name": "Philosophies of Gold",
+          "icon": "UI_ItemIcon_104318",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113005,
+          "name": "Dvalin's Sigh",
+          "icon": "UI_ItemIcon_113005",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Retribution",
+      "description": "Counterattacking with Tidecaller at the precise moment when the character is hit grants the maximum DMG Bonus.",
+      "icon": "UI_Talent_S_Beidou_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Lightning Storm",
+      "description": "Gain the following effects for 10s after unleashing Tidecaller with its maximum DMG Bonus: \\n·DMG dealt by Normal and Charged Attacks is increased by 15%. ATK SPD of Normal and Charged Attacks is increased by 15%.\\n·Greatly reduced delay before unleashing Charged Attacks.",
+      "icon": "UI_Talent_S_Beidou_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Conqueror of Tides",
+      "description": "Decreases swimming Stamina consumption for your own party members by 20%.\\nNot stackable with Passive Talents that provide the exact same effects.",
+      "icon": "UI_Talent_Explosion_Swim",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Sea Beast's Scourge",
+      "description": "When Stormbreaker is used:\\nCreates a shield that absorbs up to 16% of Beidou's Max HP for 15s.\\nThis shield absorbs Electro DMG 250% more effectively.",
+      "icon": "UI_Talent_S_Beidou_02"
+    },
+    {
+      "name": "Upon the Turbulent Sea, the Thunder Arises",
+      "description": "Stormbreaker's arc lightning can jump to 2 additional targets.",
+      "icon": "UI_Talent_S_Beidou_01"
+    },
+    {
+      "name": "Summoner of Storm",
+      "description": "Increases the Level of Tidecaller by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Beidou_01"
+    },
+    {
+      "name": "Stunning Revenge",
+      "description": "Upon being attacked, Beidou's Normal Attacks gain an additional instance of 20% Electro DMG for 10s.",
+      "icon": "UI_Talent_S_Beidou_03"
+    },
+    {
+      "name": "Crimson Tidewalker",
+      "description": "Increases the Level of Stormbreaker by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Beidou_02"
+    },
+    {
+      "name": "Bane of Evil",
+      "description": "During the duration of Stormbreaker, the Electro RES of surrounding opponents is decreased by 15%.",
+      "icon": "UI_Talent_S_Beidou_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 817.386
+        },
+        {
+          "name": "DEF",
+          "value": 40.613
+        },
+        {
+          "name": "ATK",
+          "value": 14.102
+        }
+      ],
+      "materials": [
+        {
+          "id": 104141,
+          "name": "Vajrada Amethyst Sliver",
+          "icon": "UI_ItemIcon_104141",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1398.159
+        },
+        {
+          "name": "DEF",
+          "value": 69.469
+        },
+        {
+          "name": "ATK",
+          "value": 24.122
+        },
+        {
+          "name": "FIGHT_PROP_ELEC_ADD_HURT",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113002,
+          "name": "Lightning Prism",
+          "icon": "UI_ItemIcon_113002",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2172.525
+        },
+        {
+          "name": "DEF",
+          "value": 107.944
+        },
+        {
+          "name": "ATK",
+          "value": 37.482
+        },
+        {
+          "name": "FIGHT_PROP_ELEC_ADD_HURT",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113002,
+          "name": "Lightning Prism",
+          "icon": "UI_ItemIcon_113002",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2753.298
+        },
+        {
+          "name": "DEF",
+          "value": 136.8
+        },
+        {
+          "name": "ATK",
+          "value": 47.502
+        },
+        {
+          "name": "FIGHT_PROP_ELEC_ADD_HURT",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113002,
+          "name": "Lightning Prism",
+          "icon": "UI_ItemIcon_113002",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3334.072
+        },
+        {
+          "name": "DEF",
+          "value": 165.656
+        },
+        {
+          "name": "ATK",
+          "value": 57.521
+        },
+        {
+          "name": "FIGHT_PROP_ELEC_ADD_HURT",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113002,
+          "name": "Lightning Prism",
+          "icon": "UI_ItemIcon_113002",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3914.846
+        },
+        {
+          "name": "DEF",
+          "value": 194.513
+        },
+        {
+          "name": "ATK",
+          "value": 67.541
+        },
+        {
+          "name": "FIGHT_PROP_ELEC_ADD_HURT",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104144,
+          "name": "Vajrada Amethyst Gemstone",
+          "icon": "UI_ItemIcon_104144",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113002,
+          "name": "Lightning Prism",
+          "icon": "UI_ItemIcon_113002",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100028,
+          "name": "Noctilucous Jade",
+          "icon": "UI_ItemIcon_100028",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

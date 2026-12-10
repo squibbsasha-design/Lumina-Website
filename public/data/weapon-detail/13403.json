@@ -1,0 +1,263 @@
+{
+  "id": 13403,
+  "name": "Crescent Pike",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Exotic",
+  "description": "An exotic weapon with an extremely long blade on the top and a crescent blade at the bottom. It found its way into Liyue through foreign traders. With practice, it can deal heavy damage.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "Physical DMG",
+    "level1": 0.075,
+    "level90": 0.345
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Infusion Needle",
+      "description": "After picking up an Elemental Orb/Particle, Normal and Charged Attacks deal additional DMG equal to 20% of ATK for 5s.",
+      "values": [
+        0.2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Infusion Needle",
+      "description": "After picking up an Elemental Orb/Particle, Normal and Charged Attacks deal additional DMG equal to 25% of ATK for 5s.",
+      "values": [
+        0.25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Infusion Needle",
+      "description": "After picking up an Elemental Orb/Particle, Normal and Charged Attacks deal additional DMG equal to 30% of ATK for 5s.",
+      "values": [
+        0.3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Infusion Needle",
+      "description": "After picking up an Elemental Orb/Particle, Normal and Charged Attacks deal additional DMG equal to 35% of ATK for 5s.",
+      "values": [
+        0.35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Infusion Needle",
+      "description": "After picking up an Elemental Orb/Particle, Normal and Charged Attacks deal additional DMG equal to 40% of ATK for 5s.",
+      "values": [
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114013,
+          "name": "Luminous Sands from Guyun",
+          "icon": "UI_ItemIcon_114013",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114016,
+          "name": "Divine Body from Guyun",
+          "icon": "UI_ItemIcon_114016",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

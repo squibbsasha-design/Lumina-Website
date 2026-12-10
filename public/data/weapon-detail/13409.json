@@ -1,0 +1,263 @@
+{
+  "id": 13409,
+  "name": "Dragonspine Spear",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Everfrost",
+  "description": "A spear created from the fang of a dragon. It is oddly warm to the touch.",
+  "baseAtk": {
+    "level1": 41.067,
+    "level90": 298.763
+  },
+  "subStat": {
+    "name": "Physical DMG",
+    "level1": 0.15,
+    "level90": 0.69
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Frost Burial",
+      "description": "Hitting an opponent with Normal and Charged Attacks has a 60% chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to 80% of ATK. Opponents affected by Cryo are instead dealt DMG equal to 200% of ATK. Can only occur once every 10s.",
+      "values": [
+        0.6,
+        0.8,
+        2,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Frost Burial",
+      "description": "Hitting an opponent with Normal and Charged Attacks has a 70% chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to 95% of ATK. Opponents affected by Cryo are instead dealt DMG equal to 240% of ATK. Can only occur once every 10s.",
+      "values": [
+        0.7,
+        0.95,
+        2.4,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Frost Burial",
+      "description": "Hitting an opponent with Normal and Charged Attacks has an 80% chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to 110% of ATK. Opponents affected by Cryo are instead dealt DMG equal to 280% of ATK. Can only occur once every 10s.",
+      "values": [
+        0.8,
+        1.1,
+        2.8,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Frost Burial",
+      "description": "Hitting an opponent with Normal and Charged Attacks has a 90% chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to 125% of ATK. Opponents affected by Cryo are instead dealt DMG equal to 320% of ATK. Can only occur once every 10s.",
+      "values": [
+        0.9,
+        1.25,
+        3.2,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Frost Burial",
+      "description": "Hitting an opponent with Normal and Charged Attacks has a 100% chance of forming and dropping an Everfrost Icicle above them, dealing AoE DMG equal to 140% of ATK. Opponents affected by Cryo are instead dealt DMG equal to 360% of ATK. Can only occur once every 10s.",
+      "values": [
+        1,
+        1.4,
+        3.6,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114005,
+          "name": "Boreal Wolf's Milk Tooth",
+          "icon": "UI_ItemIcon_114005",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112026,
+          "name": "Mist Grass Pollen",
+          "icon": "UI_ItemIcon_112026",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112026,
+          "name": "Mist Grass Pollen",
+          "icon": "UI_ItemIcon_112026",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112027,
+          "name": "Mist Grass",
+          "icon": "UI_ItemIcon_112027",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112027,
+          "name": "Mist Grass",
+          "icon": "UI_ItemIcon_112027",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112028,
+          "name": "Mist Grass Wick",
+          "icon": "UI_ItemIcon_112028",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114008,
+          "name": "Boreal Wolf's Nostalgia",
+          "icon": "UI_ItemIcon_114008",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112028,
+          "name": "Mist Grass Wick",
+          "icon": "UI_ItemIcon_112028",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

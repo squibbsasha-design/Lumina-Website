@@ -1,0 +1,48 @@
+{
+  "id": 14004,
+  "name": "Maiden Beloved",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_14004_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Maiden's Fleeting Leisure",
+      "icon": "UI_RelicIcon_14004_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Maiden's Heart-Stricken Infatuation",
+      "icon": "UI_RelicIcon_14004_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Maiden's Fading Beauty",
+      "icon": "UI_RelicIcon_14004_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Maiden's Distant Love",
+      "icon": "UI_RelicIcon_14004_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Maiden's Passing Youth",
+      "icon": "UI_RelicIcon_14004_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Character Healing Effectiveness +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "Using an Elemental Skill or Burst increases healing received by all party members by 20% for 10s."
+    }
+  ]
+}

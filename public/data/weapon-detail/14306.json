@@ -1,0 +1,131 @@
+{
+  "id": 14306,
+  "name": "Amber Bead",
+  "rarity": 3,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Amber",
+  "description": "A catalyst carved out of amber that gains a warm halo under the sun.",
+  "baseAtk": {
+    "level1": 38.741,
+    "level90": 284.594
+  },
+  "subStat": {
+    "name": "Elemental Mastery",
+    "level1": 30.6,
+    "level90": 140.576
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Elemental Mastery",
+      "description": "Normal Attack hits increase all Elemental DMG by 6% for 6s. Max 2 stacks.",
+      "values": [
+        0.06,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Elemental Mastery",
+      "description": "Normal Attack hits increase all Elemental DMG by 7.5% for 6s. Max 2 stacks.",
+      "values": [
+        0.075,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Elemental Mastery",
+      "description": "Normal Attack hits increase all Elemental DMG by 9% for 6s. Max 2 stacks.",
+      "values": [
+        0.09,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Elemental Mastery",
+      "description": "Normal Attack hits increase all Elemental DMG by 10.5% for 6s. Max 2 stacks.",
+      "values": [
+        0.105,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Elemental Mastery",
+      "description": "Normal Attack hits increase all Elemental DMG by 12% for 6s. Max 2 stacks.",
+      "values": [
+        0.12,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": []
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": []
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": []
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": []
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": []
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": []
+    }
+  ]
+}

@@ -1,0 +1,4105 @@
+{
+  "id": 10000038,
+  "name": "Albedo",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Sword",
+  "icon": "UI_AvatarIcon_Albedo",
+  "splash": "UI_Gacha_AvatarImg_Albedo",
+  "description": "",
+  "welcome": "I am Albedo, Chief Alchemist of the Knights of Favonius. You carry the aura of the stars, interesting... I would like to study you, if you do not mind. I'm certain we will have many opportunities to be alone in the future.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108208,
+    "name": "Sunshine Sprat",
+    "icon": "UI_ItemIcon_108208",
+    "rarity": 3,
+    "description": "Gently fried fish dish. Cooked with the right heat and duration to maintain freshness for a long time. Tender and flaky, it is delicately browned thanks to the layer of aromatic butter on top, which creates a multi-layered and unique flavor.",
+    "effect": "Increases all party members' Shield Strength by 25% for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 1029.6,
+    "atk": 19.6,
+    "def": 68.2,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Favonius Bladework - Weiss",
+      "description": "Normal Attack\\nPerforms up to 5 rapid strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to unleash 2 rapid sword strikes.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_01",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 3831,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.367392,
+            0.367392,
+            0.474548,
+            0.49751,
+            0.620739,
+            0.473,
+            0.602,
+            20,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.397296,
+            0.397296,
+            0.513174,
+            0.538005,
+            0.671265,
+            0.5115,
+            0.651,
+            20,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.4272,
+            0.4272,
+            0.5518,
+            0.5785,
+            0.72179,
+            0.55,
+            0.7,
+            20,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.46992,
+            0.46992,
+            0.60698,
+            0.63635,
+            0.793969,
+            0.605,
+            0.77,
+            20,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.499824,
+            0.499824,
+            0.645606,
+            0.676845,
+            0.844494,
+            0.6435,
+            0.819,
+            20,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.534,
+            0.534,
+            0.68975,
+            0.723125,
+            0.902238,
+            0.6875,
+            0.875,
+            20,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.580992,
+            0.580992,
+            0.750448,
+            0.78676,
+            0.981634,
+            0.748,
+            0.952,
+            20,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.627984,
+            0.627984,
+            0.811146,
+            0.850395,
+            1.061031,
+            0.8085,
+            1.029,
+            20,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.674976,
+            0.674976,
+            0.871844,
+            0.91403,
+            1.140428,
+            0.869,
+            1.106,
+            20,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.72624,
+            0.72624,
+            0.93806,
+            0.98345,
+            1.227043,
+            0.935,
+            1.19,
+            20,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.78498,
+            0.78498,
+            1.013932,
+            1.062994,
+            1.326289,
+            1.010625,
+            1.28625,
+            20,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.854058,
+            0.854058,
+            1.103159,
+            1.156537,
+            1.443003,
+            1.09956,
+            1.39944,
+            20,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.923136,
+            0.923136,
+            1.192385,
+            1.250081,
+            1.559716,
+            1.188495,
+            1.51263,
+            20,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.992215,
+            0.992215,
+            1.281611,
+            1.343624,
+            1.676429,
+            1.27743,
+            1.62582,
+            20,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}",
+            "4-Hit DMG|{param4:F1P}",
+            "5-Hit DMG|{param5:F1P}",
+            "Charged Attack DMG|{param6:F1P}+{param7:F1P}",
+            "Charged Attack Stamina Cost|{param8:F1}",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.067573,
+            1.067573,
+            1.378948,
+            1.445671,
+            1.803753,
+            1.37445,
+            1.7493,
+            20,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Abiogenesis: Solar Isotoma",
+      "description": "Albedo creates a Solar Isotoma using alchemy, which deals AoE Geo DMG on appearance.\\n\\nSolar Isotoma\\nhas the following properties:\\n·When opponents within the Solar Isotoma field take DMG, the Solar Isotoma will generate Transient Blossoms which deal AoE Geo DMG. DMG dealt scales off Albedo's DEF. \\n·Transient Blossoms can only be generated once every 2s.\\n·When a character is located at the locus of the Solar Isotoma, the Solar Isotoma will accumulate Geo power to form a crystallized platform that lifts the character up to a certain height. Only one crystallized platform can exist at a time.\\n·Solar Isotoma is considered a Geo construct. Only one Solar Isotoma created by Albedo himself can exist at a time. \\n\\nHold to designate the location of the skill.\\n\\nThis Geo bloom has an unusual property mirrored in the aim of alchemy. To rise from the earth, soar into the sky, and become the sun.",
+      "icon": "Skill_S_Albedo_01",
+      "cdTime": 4,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 3832,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.304,
+            1.336,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.4018,
+            1.4362,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.4996,
+            1.5364,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.63,
+            1.67,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7278,
+            1.7702,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.8256,
+            1.8704,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.956,
+            2.004,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.0864,
+            2.1376,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.2168,
+            2.2712,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.3472,
+            2.4048,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.4776,
+            2.5384,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.608,
+            2.672,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.771,
+            2.839,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.934,
+            3.006,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "Transient Blossom DMG|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Skill CD|{param4:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.097,
+            3.173,
+            30,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Rite of Progeniture: Tectonic Tide",
+      "description": "Under Albedo's command, Geo crystals surge and burst forth, dealing AoE Geo DMG in front of him.\\nIf a Solar Isotoma created by Albedo himself is on the field, 7 Fatal Blossoms will be generated in the Solar Isotoma field, bursting violently into bloom and dealing AoE Geo DMG.\\n\\nTectonic Tide DMG and Fatal Blossom DMG will not generate Transient Blossoms.\\n\\nUnder the Kreideprinz's command, the tectonic tide of creation seethes into life.",
+      "icon": "Skill_E_Albedo_01",
+      "cdTime": 12,
+      "costElemVal": 40,
+      "costStamina": 0,
+      "proudSkillGroupId": 3839,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.672,
+            0.72,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.9474,
+            0.774,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104307,
+              "name": "Teachings of Ballad",
+              "icon": "UI_ItemIcon_104307",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112008,
+              "name": "Divining Scroll",
+              "icon": "UI_ItemIcon_112008",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.2228,
+            0.828,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.59,
+            0.9,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.8654,
+            0.954,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.1408,
+            1.008,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104308,
+              "name": "Guide to Ballad",
+              "icon": "UI_ItemIcon_104308",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112009,
+              "name": "Sealed Scroll",
+              "icon": "UI_ItemIcon_112009",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.508,
+            1.08,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.8752,
+            1.152,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.2424,
+            1.224,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.6096,
+            1.296,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104309,
+              "name": "Philosophies of Ballad",
+              "icon": "UI_ItemIcon_104309",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112010,
+              "name": "Forbidden Curse Scroll",
+              "icon": "UI_ItemIcon_112010",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113013,
+              "name": "Tusk of Monoceros Caeli",
+              "icon": "UI_ItemIcon_113013",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            6.9768,
+            1.368,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.344,
+            1.44,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            7.803,
+            1.53,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            8.262,
+            1.62,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Burst DMG|{param1:P}",
+            "Fatal Blossom DMG|{param2:F1P} each",
+            "CD|{param3:F1}s",
+            "Energy Cost|{param4:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            8.721,
+            1.71,
+            12,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104171,
+        "name": "Prithiva Topaz Sliver",
+        "icon": "UI_ItemIcon_104171",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100023,
+        "name": "Cecilia",
+        "icon": "UI_ItemIcon_100023",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112008,
+        "name": "Divining Scroll",
+        "icon": "UI_ItemIcon_112008",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100023,
+        "name": "Cecilia",
+        "icon": "UI_ItemIcon_100023",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112008,
+        "name": "Divining Scroll",
+        "icon": "UI_ItemIcon_112008",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100023,
+        "name": "Cecilia",
+        "icon": "UI_ItemIcon_100023",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112009,
+        "name": "Sealed Scroll",
+        "icon": "UI_ItemIcon_112009",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100023,
+        "name": "Cecilia",
+        "icon": "UI_ItemIcon_100023",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112009,
+        "name": "Sealed Scroll",
+        "icon": "UI_ItemIcon_112009",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100023,
+        "name": "Cecilia",
+        "icon": "UI_ItemIcon_100023",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112010,
+        "name": "Forbidden Curse Scroll",
+        "icon": "UI_ItemIcon_112010",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104174,
+        "name": "Prithiva Topaz Gemstone",
+        "icon": "UI_ItemIcon_104174",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113009,
+        "name": "Basalt Pillar",
+        "icon": "UI_ItemIcon_113009",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100023,
+        "name": "Cecilia",
+        "icon": "UI_ItemIcon_100023",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112010,
+        "name": "Forbidden Curse Scroll",
+        "icon": "UI_ItemIcon_112010",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104307,
+          "name": "Teachings of Ballad",
+          "icon": "UI_ItemIcon_104307",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104308,
+          "name": "Guide to Ballad",
+          "icon": "UI_ItemIcon_104308",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104309,
+          "name": "Philosophies of Ballad",
+          "icon": "UI_ItemIcon_104309",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113013,
+          "name": "Tusk of Monoceros Caeli",
+          "icon": "UI_ItemIcon_113013",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "Calcite Might",
+      "description": "Transient Blossoms generated by Abiogenesis: Solar Isotoma deal 25% more DMG to opponents whose HP is below 50%.",
+      "icon": "UI_Talent_S_Albedo_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Homuncular Nature",
+      "description": "Using Rite of Progeniture: Tectonic Tide increases the Elemental Mastery of nearby party members by 125 for 10s.",
+      "icon": "UI_Talent_S_Albedo_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Flash of Genius",
+      "description": "When Albedo crafts Weapon Ascension Materials, he has a 10% chance to receive double the product.",
+      "icon": "UI_Talent_Combine_Weapon_Double",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Flower of Eden",
+      "description": "Transient Blossoms generated by Albedo's Abiogenesis: Solar Isotoma regenerate 1.2 Energy for Albedo.",
+      "icon": "UI_Talent_S_Albedo_01"
+    },
+    {
+      "name": "Opening of Phanerozoic",
+      "description": "Transient Blossoms generated by Abiogenesis: Solar Isotoma grant Albedo Fatal Reckoning for 30s:\\n·Unleashing Rite of Progeniture: Tectonic Tide consumes all stacks of Fatal Reckoning. Each stack of Fatal Reckoning consumed increases the DMG dealt by Fatal Blossoms and Rite of Progeniture: Tectonic Tide's burst DMG by 30% of Albedo's DEF.\\n·This effect stacks up to 4 times.",
+      "icon": "UI_Talent_S_Albedo_02"
+    },
+    {
+      "name": "Grace of Helios",
+      "description": "Increases the Level of Abiogenesis: Solar Isotoma by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Albedo_01"
+    },
+    {
+      "name": "Descent of Divinity",
+      "description": "Active party members within the Solar Isotoma field have their Plunging Attack DMG increased by 30%.",
+      "icon": "UI_Talent_S_Albedo_03"
+    },
+    {
+      "name": "Tide of Hadean",
+      "description": "Increases the Level of Rite of Progeniture: Tectonic Tide by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Albedo_02"
+    },
+    {
+      "name": "Dust of Purification",
+      "description": "Active party members within the Solar Isotoma field who are protected by a shield created by Crystallize have their DMG increased by 17%.",
+      "icon": "UI_Talent_S_Albedo_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 882.777
+        },
+        {
+          "name": "DEF",
+          "value": 58.482
+        },
+        {
+          "name": "ATK",
+          "value": 16.762
+        }
+      ],
+      "materials": [
+        {
+          "id": 104171,
+          "name": "Prithiva Topaz Sliver",
+          "icon": "UI_ItemIcon_104171",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100023,
+          "name": "Cecilia",
+          "icon": "UI_ItemIcon_100023",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1510.013
+        },
+        {
+          "name": "DEF",
+          "value": 100.035
+        },
+        {
+          "name": "ATK",
+          "value": 28.672
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.072
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100023,
+          "name": "Cecilia",
+          "icon": "UI_ItemIcon_100023",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112008,
+          "name": "Divining Scroll",
+          "icon": "UI_ItemIcon_112008",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2346.327
+        },
+        {
+          "name": "DEF",
+          "value": 155.439
+        },
+        {
+          "name": "ATK",
+          "value": 44.552
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100023,
+          "name": "Cecilia",
+          "icon": "UI_ItemIcon_100023",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2973.563
+        },
+        {
+          "name": "DEF",
+          "value": 196.992
+        },
+        {
+          "name": "ATK",
+          "value": 56.461
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.144
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100023,
+          "name": "Cecilia",
+          "icon": "UI_ItemIcon_100023",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112009,
+          "name": "Sealed Scroll",
+          "icon": "UI_ItemIcon_112009",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3600.799
+        },
+        {
+          "name": "DEF",
+          "value": 238.545
+        },
+        {
+          "name": "ATK",
+          "value": 68.371
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.216
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100023,
+          "name": "Cecilia",
+          "icon": "UI_ItemIcon_100023",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 4228.035
+        },
+        {
+          "name": "DEF",
+          "value": 280.098
+        },
+        {
+          "name": "ATK",
+          "value": 80.281
+        },
+        {
+          "name": "Geo DMG",
+          "value": 0.288
+        }
+      ],
+      "materials": [
+        {
+          "id": 104174,
+          "name": "Prithiva Topaz Gemstone",
+          "icon": "UI_ItemIcon_104174",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113009,
+          "name": "Basalt Pillar",
+          "icon": "UI_ItemIcon_113009",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100023,
+          "name": "Cecilia",
+          "icon": "UI_ItemIcon_100023",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112010,
+          "name": "Forbidden Curse Scroll",
+          "icon": "UI_ItemIcon_112010",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

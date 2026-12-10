@@ -1,0 +1,4105 @@
+{
+  "id": 10000068,
+  "name": "Dori",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Claymore",
+  "icon": "UI_AvatarIcon_Dori",
+  "splash": "UI_Gacha_AvatarImg_Dori",
+  "description": "",
+  "welcome": "Oh! Well if it isn't the renowned Traveler! I'm Dori Sangemah Bay, a traveling merchant. As an introductory gift, you can enjoy a 10% discount on all my wares and merchandise. Feel free to have a look. I'll even help package up your purchase, free of charge.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108392,
+    "name": "Butter Chicken",
+    "icon": "UI_ItemIcon_108392",
+    "rarity": 3,
+    "description": "A flavorful dish. Spice and chopped tomatoes were mixed with warm butter, and then cooked into a creamy sauce. Into it went marinated and pan-fried chicken pieces. People from Sumeru prefer eating the dish with rice or flatbread, which allows them to savor the dish's enticing flavor better.",
+    "effect": "Increases all party members' ATK by 194 for 300s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 1039.4,
+    "atk": 18.7,
+    "def": 60.7,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Marvelous Sword-Dance (Modified)",
+      "description": "Normal Attack\\nPerforms up to 3 consecutive strikes.\\n\\nCharged Attack\\nDrains Stamina over time to perform continuous spinning attacks against all nearby opponents.\\nAt the end of the sequence, performs a more powerful slash. \\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_04",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 6831,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.90214,
+            0.410736,
+            0.431204,
+            1.28398,
+            0.625455,
+            1.1309,
+            40,
+            5,
+            0.745878,
+            1.49144,
+            1.862889,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.97557,
+            0.444168,
+            0.466302,
+            1.38849,
+            0.676364,
+            1.22295,
+            40,
+            5,
+            0.806589,
+            1.612836,
+            2.01452,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104332,
+              "name": "Teachings of Ingenuity",
+              "icon": "UI_ItemIcon_104332",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112065,
+              "name": "Faded Red Satin",
+              "icon": "UI_ItemIcon_112065",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.049,
+            0.4776,
+            0.5014,
+            1.493,
+            0.727273,
+            1.315,
+            40,
+            5,
+            0.8673,
+            1.734233,
+            2.16615,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.1539,
+            0.52536,
+            0.55154,
+            1.6423,
+            0.8,
+            1.4465,
+            40,
+            5,
+            0.95403,
+            1.907656,
+            2.382765,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.22733,
+            0.558792,
+            0.586638,
+            1.74681,
+            0.850909,
+            1.53855,
+            40,
+            5,
+            1.014741,
+            2.029052,
+            2.534396,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.31125,
+            0.597,
+            0.62675,
+            1.86625,
+            0.909091,
+            1.64375,
+            40,
+            5,
+            1.084125,
+            2.167791,
+            2.707688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.42664,
+            0.649536,
+            0.681904,
+            2.03048,
+            0.989091,
+            1.7884,
+            40,
+            5,
+            1.179528,
+            2.358556,
+            2.945964,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.54203,
+            0.702072,
+            0.737058,
+            2.19471,
+            1.069091,
+            1.93305,
+            40,
+            5,
+            1.274931,
+            2.549322,
+            3.184241,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.65742,
+            0.754608,
+            0.792212,
+            2.35894,
+            1.149091,
+            2.0777,
+            40,
+            5,
+            1.370334,
+            2.740087,
+            3.422517,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.7833,
+            0.81192,
+            0.85238,
+            2.5381,
+            1.236364,
+            2.2355,
+            40,
+            5,
+            1.47441,
+            2.948195,
+            3.682455,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.90918,
+            0.869232,
+            0.912548,
+            2.71726,
+            1.336364,
+            2.416313,
+            40,
+            5,
+            1.578486,
+            3.156303,
+            3.942393,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.03506,
+            0.926544,
+            0.972716,
+            2.89642,
+            1.453964,
+            2.628948,
+            40,
+            5,
+            1.682562,
+            3.364411,
+            4.202331,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.16094,
+            0.983856,
+            1.032884,
+            3.07558,
+            1.571564,
+            2.841584,
+            40,
+            5,
+            1.786638,
+            3.572519,
+            4.462269,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.28682,
+            1.041168,
+            1.093052,
+            3.25474,
+            1.689164,
+            3.054219,
+            40,
+            5,
+            1.890714,
+            3.780627,
+            4.722207,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}+{param3:F1P}",
+            "3-Hit DMG|{param4:F1P}",
+            "Charged Attack Spinning DMG|{param5:F1P}",
+            "Charged Attack Final DMG|{param6:P}",
+            "Charged Attack Stamina Cost|{param7:F1}/s",
+            "Max Duration|{param8:F1}s",
+            "Plunge DMG|{param9:F1P}",
+            "Low/High Plunge DMG|{param10:P}/{param11:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.4127,
+            1.09848,
+            1.15322,
+            3.4339,
+            1.817455,
+            3.286185,
+            40,
+            5,
+            1.99479,
+            3.988735,
+            4.982145,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Spirit-Warding Lamp: Troubleshooter Cannon",
+      "description": "Directs a Spirit-Warding Lamp to fire off a Troubleshooter Shot at opponents, dealing Electro DMG.\\nAfter the Troubleshooter Shot hits, it will create 2 After-Sales Service Rounds that will automatically track nearby opponents and deal Electro DMG.\\n\\nIt is said that Dori can fix any problem for you... for the right price.",
+      "icon": "Skill_S_Dori_01",
+      "cdTime": 9,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 6832,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.4728,
+            0.3156,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.58326,
+            0.33927,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104332,
+              "name": "Teachings of Ingenuity",
+              "icon": "UI_ItemIcon_104332",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112065,
+              "name": "Faded Red Satin",
+              "icon": "UI_ItemIcon_112065",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.69372,
+            0.36294,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.841,
+            0.3945,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.95146,
+            0.41817,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.06192,
+            0.44184,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.2092,
+            0.4734,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.35648,
+            0.50496,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.50376,
+            0.53652,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.65104,
+            0.56808,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.79832,
+            0.59964,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.9456,
+            0.6312,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.1297,
+            0.67065,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.3138,
+            0.7101,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Troubleshooter Shot DMG|{param1:F1P}",
+            "After-Sales Service Round DMG|{param2:F1P}",
+            "CD|{param3:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.4979,
+            0.74955,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Alcazarzaray's Exactitude",
+      "description": "Summons forth the Jinni within the lamp to give the client various kinds of aid.\\n\\nJinni\\nConnects to a nearby character. The connected character will:\\n· Continuously restore HP based on Dori's Max HP.\\n· Continuously regenerate Energy.\\n· Be affected by Electro.\\nWhen the connector between the Jinni and the character touches opponents, it will deal one instance of Electro DMG to them every 0.4s.\\n\\nOnly one Jinni can exist at one time.\\n\\n\"Hmm? You'll pick this lamp, will you? Oh my, you've got good taste! Unfortunately, there's no price on this treasure — comparable, I'd say, to how you will not sell that mascot by your side for any price in the world.\"",
+      "icon": "Skill_E_Dori_01",
+      "cdTime": 20,
+      "costElemVal": 80,
+      "costStamina": 0,
+      "proudSkillGroupId": 6839,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.158824,
+            0.0667,
+            641.97955,
+            1.6,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.170736,
+            0.071702,
+            706.18646,
+            1.7,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104332,
+              "name": "Teachings of Ingenuity",
+              "icon": "UI_ItemIcon_104332",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112065,
+              "name": "Faded Red Satin",
+              "icon": "UI_ItemIcon_112065",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.182648,
+            0.076705,
+            775.7439,
+            1.8,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.19853,
+            0.083375,
+            850.6519,
+            1.9,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.210442,
+            0.088377,
+            930.9105,
+            2,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.222354,
+            0.09338,
+            1016.5197,
+            2.1,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104333,
+              "name": "Guide to Ingenuity",
+              "icon": "UI_ItemIcon_104333",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112066,
+              "name": "Trimmed Red Silk",
+              "icon": "UI_ItemIcon_112066",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.238236,
+            0.10005,
+            1107.4795,
+            2.2,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.254118,
+            0.10672,
+            1203.7898,
+            2.3,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.270001,
+            0.11339,
+            1305.4507,
+            2.4,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.285883,
+            0.12006,
+            1412.4622,
+            2.5,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104334,
+              "name": "Philosophies of Ingenuity",
+              "icon": "UI_ItemIcon_104334",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112067,
+              "name": "Rich Red Brocade",
+              "icon": "UI_ItemIcon_112067",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113018,
+              "name": "Bloodjade Branch",
+              "icon": "UI_ItemIcon_113018",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.301766,
+            0.12673,
+            1524.8242,
+            2.5,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.317648,
+            0.1334,
+            1642.5369,
+            2.5,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.337501,
+            0.141737,
+            1765.6,
+            2.5,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.357354,
+            0.150075,
+            1894.0138,
+            2.5,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Connector DMG|{param1:P}",
+            "Continuous Healing|{param2:F1P} Max HP+{param3:I}",
+            "Energy Regeneration|{param4:F1}",
+            "Duration|{param5:F1}s",
+            "CD|{param6:F1}s",
+            "Energy Cost|{param7:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.377207,
+            0.158412,
+            2027.7781,
+            2.5,
+            12,
+            20,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104141,
+        "name": "Vajrada Amethyst Sliver",
+        "icon": "UI_ItemIcon_104141",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112065,
+        "name": "Faded Red Satin",
+        "icon": "UI_ItemIcon_112065",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113037,
+        "name": "Thunderclap Fruitcore",
+        "icon": "UI_ItemIcon_113037",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112065,
+        "name": "Faded Red Satin",
+        "icon": "UI_ItemIcon_112065",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104142,
+        "name": "Vajrada Amethyst Fragment",
+        "icon": "UI_ItemIcon_104142",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113037,
+        "name": "Thunderclap Fruitcore",
+        "icon": "UI_ItemIcon_113037",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112066,
+        "name": "Trimmed Red Silk",
+        "icon": "UI_ItemIcon_112066",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113037,
+        "name": "Thunderclap Fruitcore",
+        "icon": "UI_ItemIcon_113037",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112066,
+        "name": "Trimmed Red Silk",
+        "icon": "UI_ItemIcon_112066",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104143,
+        "name": "Vajrada Amethyst Chunk",
+        "icon": "UI_ItemIcon_104143",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113037,
+        "name": "Thunderclap Fruitcore",
+        "icon": "UI_ItemIcon_113037",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112067,
+        "name": "Rich Red Brocade",
+        "icon": "UI_ItemIcon_112067",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104144,
+        "name": "Vajrada Amethyst Gemstone",
+        "icon": "UI_ItemIcon_104144",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113037,
+        "name": "Thunderclap Fruitcore",
+        "icon": "UI_ItemIcon_113037",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 101217,
+        "name": "Kalpalata Lotus",
+        "icon": "UI_ItemIcon_101217",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112067,
+        "name": "Rich Red Brocade",
+        "icon": "UI_ItemIcon_112067",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104332,
+          "name": "Teachings of Ingenuity",
+          "icon": "UI_ItemIcon_104332",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104333,
+          "name": "Guide to Ingenuity",
+          "icon": "UI_ItemIcon_104333",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104334,
+          "name": "Philosophies of Ingenuity",
+          "icon": "UI_ItemIcon_104334",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113018,
+          "name": "Bloodjade Branch",
+          "icon": "UI_ItemIcon_113018",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "An Eye for Gold",
+      "description": "After a character connected to the Jinni triggers an Electro-Charged, Superconduct, Overloaded, Quicken, Aggravate, Hyperbloom, or an Electro Swirl or Crystallize reaction, the CD of Spirit-Warding Lamp: Troubleshooter Cannon is decreased by 1s.\\nThis effect can be triggered once every 3s.",
+      "icon": "UI_Talent_S_Dori_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Compound Interest",
+      "description": "When the Troubleshooter Shots or After-Sales Service Rounds from Spirit-Warding Lamp: Troubleshooter Cannon hit opponents, Dori will restore 5 Elemental Energy for every 100% Energy Recharge possessed.\\nPer Spirit-Warding Lamp: Troubleshooter Cannon, only one instance of Energy restoration can be triggered and a maximum of 15 Energy can be restored this way.",
+      "icon": "UI_Talent_S_Dori_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Unexpected Order",
+      "description": "Has a 25% chance to recover some of the materials used when crafting Character and Weapon Materials.",
+      "icon": "UI_Talent_S_Dori_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Additional Investment",
+      "description": "The number of After-Sales Service Rounds created by Troubleshooter Shots is increased by 1.",
+      "icon": "UI_Talent_S_Dori_01"
+    },
+    {
+      "name": "Special Franchise",
+      "description": "When you are in combat and the Jinni heals the character it is connected to, it will fire a Jinni Toop from that character's position that deals 50% of Dori's ATK DMG.",
+      "icon": "UI_Talent_S_Dori_02"
+    },
+    {
+      "name": "Wonders Never Cease",
+      "description": "Increases the Level of Alcazarzaray's Exactitude by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Dori_02"
+    },
+    {
+      "name": "Discretionary Supplement",
+      "description": "The character connected to the Jinni will obtain the following buffs based on their current HP and Energy:\\n·When their HP is lower than 50%, they gain 50% Incoming Healing Bonus.\\n·When their Energy is less than 50%, they gain 30% Energy Recharge.",
+      "icon": "UI_Talent_S_Dori_03"
+    },
+    {
+      "name": "Value for Mora",
+      "description": "Increases the Level of Spirit-Warding Lamp: Troubleshooter Cannon by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Dori_01"
+    },
+    {
+      "name": "Sprinkling Weight",
+      "description": "Dori gains the following effects for 3s after using Spirit-Warding Lamp: Troubleshooter Cannon:\\n·Electro Infusion.\\n·When Normal Attacks hit opponents, all nearby party members will heal HP equivalent to 4% of Dori's Max HP. This type of healing can occur once every 0.1s.",
+      "icon": "UI_Talent_S_Dori_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 776.516
+        },
+        {
+          "name": "DEF",
+          "value": 45.315
+        },
+        {
+          "name": "ATK",
+          "value": 13.969
+        }
+      ],
+      "materials": [
+        {
+          "id": 104141,
+          "name": "Vajrada Amethyst Sliver",
+          "icon": "UI_ItemIcon_104141",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1328.251
+        },
+        {
+          "name": "DEF",
+          "value": 77.513
+        },
+        {
+          "name": "ATK",
+          "value": 23.894
+        },
+        {
+          "name": "HP",
+          "value": 0.06
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113037,
+          "name": "Thunderclap Fruitcore",
+          "icon": "UI_ItemIcon_113037",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2063.898
+        },
+        {
+          "name": "DEF",
+          "value": 120.443
+        },
+        {
+          "name": "ATK",
+          "value": 37.128
+        },
+        {
+          "name": "HP",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104142,
+          "name": "Vajrada Amethyst Fragment",
+          "icon": "UI_ItemIcon_104142",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113037,
+          "name": "Thunderclap Fruitcore",
+          "icon": "UI_ItemIcon_113037",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2615.634
+        },
+        {
+          "name": "DEF",
+          "value": 152.64
+        },
+        {
+          "name": "ATK",
+          "value": 47.053
+        },
+        {
+          "name": "HP",
+          "value": 0.12
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113037,
+          "name": "Thunderclap Fruitcore",
+          "icon": "UI_ItemIcon_113037",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3167.369
+        },
+        {
+          "name": "DEF",
+          "value": 184.838
+        },
+        {
+          "name": "ATK",
+          "value": 56.979
+        },
+        {
+          "name": "HP",
+          "value": 0.18
+        }
+      ],
+      "materials": [
+        {
+          "id": 104143,
+          "name": "Vajrada Amethyst Chunk",
+          "icon": "UI_ItemIcon_104143",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113037,
+          "name": "Thunderclap Fruitcore",
+          "icon": "UI_ItemIcon_113037",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3719.104
+        },
+        {
+          "name": "DEF",
+          "value": 217.035
+        },
+        {
+          "name": "ATK",
+          "value": 66.904
+        },
+        {
+          "name": "HP",
+          "value": 0.24
+        }
+      ],
+      "materials": [
+        {
+          "id": 104144,
+          "name": "Vajrada Amethyst Gemstone",
+          "icon": "UI_ItemIcon_104144",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113037,
+          "name": "Thunderclap Fruitcore",
+          "icon": "UI_ItemIcon_113037",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 101217,
+          "name": "Kalpalata Lotus",
+          "icon": "UI_ItemIcon_101217",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

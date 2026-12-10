@@ -1,0 +1,263 @@
+{
+  "id": 15427,
+  "name": "Range Gauge",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Mechanic",
+  "description": "A measuring instrument that you can rarely find nowadays. It is capable of firing arrows.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Masons' Ditty",
+      "description": "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain 3% ATK and 7% All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field.",
+      "values": [
+        30,
+        10,
+        15,
+        0.03,
+        0.07,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Masons' Ditty",
+      "description": "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain 4% ATK and 8.5% All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field.",
+      "values": [
+        30,
+        10,
+        15,
+        0.04,
+        0.085,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Masons' Ditty",
+      "description": "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain 5% ATK and 10% All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field.",
+      "values": [
+        30,
+        10,
+        15,
+        0.05,
+        0.1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Masons' Ditty",
+      "description": "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain 6% ATK and 11.5% All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field.",
+      "values": [
+        30,
+        10,
+        15,
+        0.06,
+        0.115,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Masons' Ditty",
+      "description": "When the wielder is healed or heals others, they will gain a Unity's Symbol that lasts 30s, up to a maximum of 3 Symbols. When using their Elemental Skill or Burst, all Symbols will be consumed and the Struggle effect will be granted for 10s. For each Symbol consumed, gain 7% ATK and 13% All Elemental DMG Bonus. The Struggle effect can be triggered once every 15s, and Symbols can be gained even when the character is not on the field.",
+      "values": [
+        30,
+        10,
+        15,
+        0.07,
+        0.13,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114049,
+          "name": "Fragment of an Ancient Chord",
+          "icon": "UI_ItemIcon_114049",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114052,
+          "name": "Echo of an Ancient Chord",
+          "icon": "UI_ItemIcon_114052",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

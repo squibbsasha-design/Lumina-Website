@@ -1,0 +1,263 @@
+{
+  "id": 13414,
+  "name": "Kitain Cross Spear",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Bakufu",
+  "description": "A special lance that was once used by a famed warrior who guarded the Tatarigami on Yashiori Island.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "Elemental Mastery",
+    "level1": 24,
+    "level90": 110.256
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Samurai Conduct",
+      "description": "Increases Elemental Skill DMG by 6%. After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates 3 Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field.",
+      "values": [
+        0.06,
+        3,
+        3,
+        6,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Samurai Conduct",
+      "description": "Increases Elemental Skill DMG by 7.5%. After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates 3.5 Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field.",
+      "values": [
+        0.075,
+        3,
+        3.5,
+        6,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Samurai Conduct",
+      "description": "Increases Elemental Skill DMG by 9%. After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates 4 Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field.",
+      "values": [
+        0.09,
+        3,
+        4,
+        6,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Samurai Conduct",
+      "description": "Increases Elemental Skill DMG by 10.5%. After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates 4.5 Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field.",
+      "values": [
+        0.105,
+        3,
+        4.5,
+        6,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Samurai Conduct",
+      "description": "Increases Elemental Skill DMG by 12%. After Elemental Skill hits an opponent, the character loses 3 Energy but regenerates 5 Energy every 2s for the next 6s. This effect can occur once every 10s. Can be triggered even when the character is not on the field.",
+      "values": [
+        0.12,
+        3,
+        5,
+        6,
+        10,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114033,
+          "name": "Mask of the Wicked Lieutenant",
+          "icon": "UI_ItemIcon_114033",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112047,
+          "name": "Chaos Gear",
+          "icon": "UI_ItemIcon_112047",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114034,
+          "name": "Mask of the Tiger's Bite",
+          "icon": "UI_ItemIcon_114034",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112047,
+          "name": "Chaos Gear",
+          "icon": "UI_ItemIcon_112047",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114034,
+          "name": "Mask of the Tiger's Bite",
+          "icon": "UI_ItemIcon_114034",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112048,
+          "name": "Chaos Axis",
+          "icon": "UI_ItemIcon_112048",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114035,
+          "name": "Mask of the One-Horned",
+          "icon": "UI_ItemIcon_114035",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112048,
+          "name": "Chaos Axis",
+          "icon": "UI_ItemIcon_112048",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114035,
+          "name": "Mask of the One-Horned",
+          "icon": "UI_ItemIcon_114035",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112049,
+          "name": "Chaos Oculus",
+          "icon": "UI_ItemIcon_112049",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114036,
+          "name": "Mask of the Kijin",
+          "icon": "UI_ItemIcon_114036",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112049,
+          "name": "Chaos Oculus",
+          "icon": "UI_ItemIcon_112049",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

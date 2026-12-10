@@ -1,0 +1,133 @@
+{
+  "id": 14201,
+  "name": "Pocket Grimoire",
+  "rarity": 2,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Pocket",
+  "description": "A carefully compiled notebook featuring the essentials needed to pass a magic exam.",
+  "baseAtk": {
+    "level1": 32.93,
+    "level90": 241.904
+  },
+  "subStat": {
+    "name": "FIGHT_PROP_NONE",
+    "level1": 0,
+    "level90": 0
+  },
+  "refinement": [],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114001,
+          "name": "Tile of Decarabian's Tower",
+          "icon": "UI_ItemIcon_114001",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 1
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 1
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 13505,
+  "name": "Primordial Jade Winged-Spear",
+  "rarity": 5,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Morax",
+  "description": "A jade polearm made by the archons, capable of slaying ancient beasts.",
+  "baseAtk": {
+    "level1": 47.537,
+    "level90": 487.635
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.048,
+    "level90": 0.221
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Eagle Spear of Justice",
+      "description": "On hit, increases ATK by 3.2% for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by 12%.",
+      "values": [
+        0.032,
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Eagle Spear of Justice",
+      "description": "On hit, increases ATK by 3.9% for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by 15%.",
+      "values": [
+        0.039,
+        0.15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Eagle Spear of Justice",
+      "description": "On hit, increases ATK by 4.6% for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by 18%.",
+      "values": [
+        0.046,
+        0.18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Eagle Spear of Justice",
+      "description": "On hit, increases ATK by 5.3% for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by 21%.",
+      "values": [
+        0.053,
+        0.21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Eagle Spear of Justice",
+      "description": "On hit, increases ATK by 6% for 6s. Max 7 stacks. This effect can only occur once every 0.3s. While in possession of the maximum possible stacks, DMG dealt is increased by 24%.",
+      "values": [
+        0.06,
+        0.24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114013,
+          "name": "Luminous Sands from Guyun",
+          "icon": "UI_ItemIcon_114013",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114016,
+          "name": "Divine Body from Guyun",
+          "icon": "UI_ItemIcon_114016",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

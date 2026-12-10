@@ -1,0 +1,263 @@
+{
+  "id": 13405,
+  "name": "Deathmatch",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Gladiator",
+  "description": "A sharp crimson polearm that was once a gladiator's priceless treasure. Its awl has been stained by the blood of countless beasts and men.",
+  "baseAtk": {
+    "level1": 41.067,
+    "level90": 298.763
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.08,
+    "level90": 0.368
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Gladiator",
+      "description": "If there are at least 2 opponents nearby, ATK is increased by 16% and DEF is increased by 16%. If there are fewer than 2 opponents nearby, ATK is increased by 24%.",
+      "values": [
+        2,
+        0.24,
+        0.16,
+        0.16,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Gladiator",
+      "description": "If there are at least 2 opponents nearby, ATK is increased by 20% and DEF is increased by 20%. If there are fewer than 2 opponents nearby, ATK is increased by 30%.",
+      "values": [
+        2,
+        0.3,
+        0.2,
+        0.2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Gladiator",
+      "description": "If there are at least 2 opponents nearby, ATK is increased by 24% and DEF is increased by 24%. If there are fewer than 2 opponents nearby, ATK is increased by 36%.",
+      "values": [
+        2,
+        0.36,
+        0.24,
+        0.24,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Gladiator",
+      "description": "If there are at least 2 opponents nearby, ATK is increased by 28% and DEF is increased by 28%. If there are fewer than 2 opponents nearby, ATK is increased by 42%.",
+      "values": [
+        2,
+        0.42,
+        0.28,
+        0.28,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Gladiator",
+      "description": "If there are at least 2 opponents nearby, ATK is increased by 32% and DEF is increased by 32%. If there are fewer than 2 opponents nearby, ATK is increased by 48%.",
+      "values": [
+        2,
+        0.48,
+        0.32,
+        0.32,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114005,
+          "name": "Boreal Wolf's Milk Tooth",
+          "icon": "UI_ItemIcon_114005",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112022,
+          "name": "Ley Line Sprout",
+          "icon": "UI_ItemIcon_112022",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114008,
+          "name": "Boreal Wolf's Nostalgia",
+          "icon": "UI_ItemIcon_114008",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112022,
+          "name": "Ley Line Sprout",
+          "icon": "UI_ItemIcon_112022",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

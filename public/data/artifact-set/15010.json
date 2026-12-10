@@ -1,0 +1,20 @@
+{
+  "id": 15010,
+  "name": "Prayers for Destiny",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15010_3",
+  "pieces": [
+    {
+      "type": "Circlet",
+      "name": "Tiara of Torrents",
+      "icon": "UI_RelicIcon_15010_3",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 1,
+      "description": "Affected by Hydro for 40% less time."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 15511,
+  "name": "Hunter's Path",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Ayus",
+  "description": "This gilded bow was made using precious white branches. It has felled countless wicked beasts attempting to infiltrate the woods.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.096,
+    "level90": 0.441
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "At the End of the Beast-Paths",
+      "description": "Gain 12% All Elemental DMG Bonus. Obtain the Tireless Hunt effect after hitting an opponent with a Charged Attack. This effect increases Charged Attack DMG by 160% of Elemental Mastery. This effect will be removed after 12 Charged Attacks or 10s. Only 1 instance of Tireless Hunt can be gained every 12s.",
+      "values": [
+        0.12,
+        1.6,
+        12,
+        10,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "At the End of the Beast-Paths",
+      "description": "Gain 15% All Elemental DMG Bonus. Obtain the Tireless Hunt effect after hitting an opponent with a Charged Attack. This effect increases Charged Attack DMG by 200% of Elemental Mastery. This effect will be removed after 12 Charged Attacks or 10s. Only 1 instance of Tireless Hunt can be gained every 12s.",
+      "values": [
+        0.15,
+        2,
+        12,
+        10,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "At the End of the Beast-Paths",
+      "description": "Gain 18% All Elemental DMG Bonus. Obtain the Tireless Hunt effect after hitting an opponent with a Charged Attack. This effect increases Charged Attack DMG by 240% of Elemental Mastery. This effect will be removed after 12 Charged Attacks or 10s. Only 1 instance of Tireless Hunt can be gained every 12s.",
+      "values": [
+        0.18,
+        2.4,
+        12,
+        10,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "At the End of the Beast-Paths",
+      "description": "Gain 21% All Elemental DMG Bonus. Obtain the Tireless Hunt effect after hitting an opponent with a Charged Attack. This effect increases Charged Attack DMG by 280% of Elemental Mastery. This effect will be removed after 12 Charged Attacks or 10s. Only 1 instance of Tireless Hunt can be gained every 12s.",
+      "values": [
+        0.21,
+        2.8,
+        12,
+        10,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "At the End of the Beast-Paths",
+      "description": "Gain 24% All Elemental DMG Bonus. Obtain the Tireless Hunt effect after hitting an opponent with a Charged Attack. This effect increases Charged Attack DMG by 320% of Elemental Mastery. This effect will be removed after 12 Charged Attacks or 10s. Only 1 instance of Tireless Hunt can be gained every 12s.",
+      "values": [
+        0.24,
+        3.2,
+        12,
+        10,
+        12,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114045,
+          "name": "Echo of Scorching Might",
+          "icon": "UI_ItemIcon_114045",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112062,
+          "name": "Inactivated Fungal Nucleus",
+          "icon": "UI_ItemIcon_112062",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112062,
+          "name": "Inactivated Fungal Nucleus",
+          "icon": "UI_ItemIcon_112062",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112063,
+          "name": "Dormant Fungal Nucleus",
+          "icon": "UI_ItemIcon_112063",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112063,
+          "name": "Dormant Fungal Nucleus",
+          "icon": "UI_ItemIcon_112063",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112064,
+          "name": "Robust Fungal Nucleus",
+          "icon": "UI_ItemIcon_112064",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114048,
+          "name": "Olden Days of Scorching Might",
+          "icon": "UI_ItemIcon_114048",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112064,
+          "name": "Robust Fungal Nucleus",
+          "icon": "UI_ItemIcon_112064",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

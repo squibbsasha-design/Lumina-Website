@@ -1,0 +1,263 @@
+{
+  "id": 15512,
+  "name": "The First Great Magic",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Pledge",
+  "description": "A stage prop once used by a past \"Great Magician.\" Its final secret was that it was also a weapon beyond the pale.",
+  "baseAtk": {
+    "level1": 45.936,
+    "level90": 421.375
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.144,
+    "level90": 0.662
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Parsifal the Great",
+      "description": "DMG dealt by Charged Attacks increased by 16%. For every party member with the same Elemental Type as the wielder (including the wielder themselves), gain 1 Gimmick stack. For every party member with a different Elemental Type from the wielder, gain 1 Theatrics stack. When the wielder has 1/2/3 or more Gimmick stacks, ATK will be increased by 16%/32%/48%. When the wielder has 1/2/3 or more Theatrics stacks, Movement SPD will be increased by 4%/7%/10%.",
+      "values": [
+        0.16,
+        0.16,
+        0.32,
+        0.48,
+        0.04,
+        0.07,
+        0.1,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Parsifal the Great",
+      "description": "DMG dealt by Charged Attacks increased by 20%. For every party member with the same Elemental Type as the wielder (including the wielder themselves), gain 1 Gimmick stack. For every party member with a different Elemental Type from the wielder, gain 1 Theatrics stack. When the wielder has 1/2/3 or more Gimmick stacks, ATK will be increased by 20%/40%/60%. When the wielder has 1/2/3 or more Theatrics stacks, Movement SPD will be increased by 6%/9%/12%.",
+      "values": [
+        0.2,
+        0.2,
+        0.4,
+        0.6,
+        0.06,
+        0.09,
+        0.12,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Parsifal the Great",
+      "description": "DMG dealt by Charged Attacks increased by 24%. For every party member with the same Elemental Type as the wielder (including the wielder themselves), gain 1 Gimmick stack. For every party member with a different Elemental Type from the wielder, gain 1 Theatrics stack. When the wielder has 1/2/3 or more Gimmick stacks, ATK will be increased by 24%/48%/72%. When the wielder has 1/2/3 or more Theatrics stacks, Movement SPD will be increased by 8%/11%/14%.",
+      "values": [
+        0.24,
+        0.24,
+        0.48,
+        0.72,
+        0.08,
+        0.11,
+        0.14,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Parsifal the Great",
+      "description": "DMG dealt by Charged Attacks increased by 28%. For every party member with the same Elemental Type as the wielder (including the wielder themselves), gain 1 Gimmick stack. For every party member with a different Elemental Type from the wielder, gain 1 Theatrics stack. When the wielder has 1/2/3 or more Gimmick stacks, ATK will be increased by 28%/56%/84%. When the wielder has 1/2/3 or more Theatrics stacks, Movement SPD will be increased by 10%/13%/16%.",
+      "values": [
+        0.28,
+        0.28,
+        0.56,
+        0.84,
+        0.1,
+        0.13,
+        0.16,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Parsifal the Great",
+      "description": "DMG dealt by Charged Attacks increased by 32%. For every party member with the same Elemental Type as the wielder (including the wielder themselves), gain 1 Gimmick stack. For every party member with a different Elemental Type from the wielder, gain 1 Theatrics stack. When the wielder has 1/2/3 or more Gimmick stacks, ATK will be increased by 32%/64%/96%. When the wielder has 1/2/3 or more Theatrics stacks, Movement SPD will be increased by 12%/15%/18%.",
+      "values": [
+        0.32,
+        0.32,
+        0.64,
+        0.96,
+        0.12,
+        0.15,
+        0.18,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114049,
+          "name": "Fragment of an Ancient Chord",
+          "icon": "UI_ItemIcon_114049",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112086,
+          "name": "Drop of Tainted Water",
+          "icon": "UI_ItemIcon_112086",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112087,
+          "name": "Scoop of Tainted Water",
+          "icon": "UI_ItemIcon_112087",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114052,
+          "name": "Echo of an Ancient Chord",
+          "icon": "UI_ItemIcon_114052",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112088,
+          "name": "Newborn Tainted Hydro Phantasm",
+          "icon": "UI_ItemIcon_112088",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 11432,
+  "name": "Calamity of Eshu",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_SacrificialNgombe",
+  "description": "A ceremonial blade forged by Sanhaj, the great high priest of the Masters of the Night-Wind. In tales of bygone days, Sanhaj could use this curved blade to perform rituals, blurring the boundary between the Night Kingdom and the present world.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Diffusing Boundary",
+      "description": "While characters are protected by a Shield, DMG dealt by Normal and Charged Attacks is increased by 20%, and Normal and Charged Attack CRIT Rate is increased by 8%.",
+      "values": [
+        0.2,
+        0.08,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Diffusing Boundary",
+      "description": "While characters are protected by a Shield, DMG dealt by Normal and Charged Attacks is increased by 25%, and Normal and Charged Attack CRIT Rate is increased by 10%.",
+      "values": [
+        0.25,
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Diffusing Boundary",
+      "description": "While characters are protected by a Shield, DMG dealt by Normal and Charged Attacks is increased by 30%, and Normal and Charged Attack CRIT Rate is increased by 12%.",
+      "values": [
+        0.3,
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Diffusing Boundary",
+      "description": "While characters are protected by a Shield, DMG dealt by Normal and Charged Attacks is increased by 35%, and Normal and Charged Attack CRIT Rate is increased by 14%.",
+      "values": [
+        0.35,
+        0.14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Diffusing Boundary",
+      "description": "While characters are protected by a Shield, DMG dealt by Normal and Charged Attacks is increased by 40%, and Normal and Charged Attack CRIT Rate is increased by 16%.",
+      "values": [
+        0.4,
+        0.16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114065,
+          "name": "Delirious Decadence of the Sacred Lord",
+          "icon": "UI_ItemIcon_114065",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112116,
+          "name": "Refractive Bud",
+          "icon": "UI_ItemIcon_112116",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114066,
+          "name": "Delirious Desolation of the Sacred Lord",
+          "icon": "UI_ItemIcon_114066",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112116,
+          "name": "Refractive Bud",
+          "icon": "UI_ItemIcon_112116",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112104,
+          "name": "Sentry's Wooden Whistle",
+          "icon": "UI_ItemIcon_112104",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114066,
+          "name": "Delirious Desolation of the Sacred Lord",
+          "icon": "UI_ItemIcon_114066",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112117,
+          "name": "Bewildering Broadleaf",
+          "icon": "UI_ItemIcon_112117",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114067,
+          "name": "Delirious Demeanor of the Sacred Lord",
+          "icon": "UI_ItemIcon_114067",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112117,
+          "name": "Bewildering Broadleaf",
+          "icon": "UI_ItemIcon_112117",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112105,
+          "name": "Warrior's Metal Whistle",
+          "icon": "UI_ItemIcon_112105",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114067,
+          "name": "Delirious Demeanor of the Sacred Lord",
+          "icon": "UI_ItemIcon_114067",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112118,
+          "name": "Illusory Leafcoil",
+          "icon": "UI_ItemIcon_112118",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114068,
+          "name": "Delirious Divinity of the Sacred Lord",
+          "icon": "UI_ItemIcon_114068",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112118,
+          "name": "Illusory Leafcoil",
+          "icon": "UI_ItemIcon_112118",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112106,
+          "name": "Saurian-Crowned Warrior's Golden Whistle",
+          "icon": "UI_ItemIcon_112106",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

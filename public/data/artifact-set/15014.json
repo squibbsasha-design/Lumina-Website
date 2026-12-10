@@ -1,0 +1,48 @@
+{
+  "id": 15014,
+  "name": "Archaic Petra",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15014_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Goblet of Chiseled Crag",
+      "icon": "UI_RelicIcon_15014_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Feather of Jagged Peaks",
+      "icon": "UI_RelicIcon_15014_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Mask of Solitude Basalt",
+      "icon": "UI_RelicIcon_15014_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Flower of Creviced Cliff",
+      "icon": "UI_RelicIcon_15014_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Sundial of Enduring Jade",
+      "icon": "UI_RelicIcon_15014_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Gain a 15% Geo DMG Bonus."
+    },
+    {
+      "pieces": 4,
+      "description": "Upon obtaining an Elemental Shard created through a Crystallize Reaction, all party members gain a 35% DMG Bonus for that particular element for 10s. Only one form of Elemental DMG Bonus can be gained in this manner at any one time."
+    }
+  ]
+}

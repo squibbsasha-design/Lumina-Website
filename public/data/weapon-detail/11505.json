@@ -1,0 +1,263 @@
+{
+  "id": 11505,
+  "name": "Primordial Jade Cutter",
+  "rarity": 5,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Morax",
+  "description": "A ceremonial sword masterfully carved from pure jade. There almost seems to be an audible sigh in the wind as it is swung.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.096,
+    "level90": 0.441
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Protector's Virtue",
+      "description": "HP increased by 20%. Additionally, provides an ATK Bonus based on 1.2% of the wielder's Max HP.",
+      "values": [
+        0.2,
+        0.012,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Protector's Virtue",
+      "description": "HP increased by 25%. Additionally, provides an ATK Bonus based on 1.5% of the wielder's Max HP.",
+      "values": [
+        0.25,
+        0.015,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Protector's Virtue",
+      "description": "HP increased by 30%. Additionally, provides an ATK Bonus based on 1.8% of the wielder's Max HP.",
+      "values": [
+        0.3,
+        0.018,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Protector's Virtue",
+      "description": "HP increased by 35%. Additionally, provides an ATK Bonus based on 2.1% of the wielder's Max HP.",
+      "values": [
+        0.35,
+        0.021,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Protector's Virtue",
+      "description": "HP increased by 40%. Additionally, provides an ATK Bonus based on 2.4% of the wielder's Max HP.",
+      "values": [
+        0.4,
+        0.024,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114017,
+          "name": "Mist Veiled Lead Elixir",
+          "icon": "UI_ItemIcon_114017",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112026,
+          "name": "Mist Grass Pollen",
+          "icon": "UI_ItemIcon_112026",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114018,
+          "name": "Mist Veiled Mercury Elixir",
+          "icon": "UI_ItemIcon_114018",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112026,
+          "name": "Mist Grass Pollen",
+          "icon": "UI_ItemIcon_112026",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112035,
+          "name": "Treasure Hoarder Insignia",
+          "icon": "UI_ItemIcon_112035",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114018,
+          "name": "Mist Veiled Mercury Elixir",
+          "icon": "UI_ItemIcon_114018",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112027,
+          "name": "Mist Grass",
+          "icon": "UI_ItemIcon_112027",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114019,
+          "name": "Mist Veiled Gold Elixir",
+          "icon": "UI_ItemIcon_114019",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112027,
+          "name": "Mist Grass",
+          "icon": "UI_ItemIcon_112027",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112036,
+          "name": "Silver Raven Insignia",
+          "icon": "UI_ItemIcon_112036",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114019,
+          "name": "Mist Veiled Gold Elixir",
+          "icon": "UI_ItemIcon_114019",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112028,
+          "name": "Mist Grass Wick",
+          "icon": "UI_ItemIcon_112028",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114020,
+          "name": "Mist Veiled Primo Elixir",
+          "icon": "UI_ItemIcon_114020",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112028,
+          "name": "Mist Grass Wick",
+          "icon": "UI_ItemIcon_112028",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112037,
+          "name": "Golden Raven Insignia",
+          "icon": "UI_ItemIcon_112037",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

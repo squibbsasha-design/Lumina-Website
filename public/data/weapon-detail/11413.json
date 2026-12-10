@@ -1,0 +1,263 @@
+{
+  "id": 11413,
+  "name": "Festering Desire",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Magnum",
+  "description": "A creepy straight sword that almost seems to yearn for life. It drips with a shriveling venom that could even corrupt a mighty dragon.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.1,
+    "level90": 0.459
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Undying Admiration",
+      "description": "Increases Elemental Skill DMG by 16% and Elemental Skill CRIT Rate by 6%.",
+      "values": [
+        0.16,
+        0.06,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Undying Admiration",
+      "description": "Increases Elemental Skill DMG by 20% and Elemental Skill CRIT Rate by 7.5%.",
+      "values": [
+        0.2,
+        0.075,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Undying Admiration",
+      "description": "Increases Elemental Skill DMG by 24% and Elemental Skill CRIT Rate by 9%.",
+      "values": [
+        0.24,
+        0.09,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Undying Admiration",
+      "description": "Increases Elemental Skill DMG by 28% and Elemental Skill CRIT Rate by 10.5%.",
+      "values": [
+        0.28,
+        0.105,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Undying Admiration",
+      "description": "Increases Elemental Skill DMG by 32% and Elemental Skill CRIT Rate by 12%.",
+      "values": [
+        0.32,
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114009,
+          "name": "Fetters of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114012,
+          "name": "Dream of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114012",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

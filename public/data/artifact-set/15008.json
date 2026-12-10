@@ -1,0 +1,48 @@
+{
+  "id": 15008,
+  "name": "Bloodstained Chivalry",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15008_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Bloodstained Chevalier's Goblet",
+      "icon": "UI_RelicIcon_15008_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Bloodstained Black Plume",
+      "icon": "UI_RelicIcon_15008_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Bloodstained Iron Mask",
+      "icon": "UI_RelicIcon_15008_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Bloodstained Flower of Iron",
+      "icon": "UI_RelicIcon_15008_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Bloodstained Final Hour",
+      "icon": "UI_RelicIcon_15008_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Physical DMG +25%"
+    },
+    {
+      "pieces": 4,
+      "description": "After defeating an opponent, increases Charged Attack DMG by 50%, and reduces its Stamina cost to 0 for 10s."
+    }
+  ]
+}

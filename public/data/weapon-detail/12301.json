@@ -1,0 +1,263 @@
+{
+  "id": 12301,
+  "name": "Ferrous Shadow",
+  "rarity": 3,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Glaive",
+  "description": "A replica of the famed sword of Arundolyn, the Lion of Light. Feel the power of a legendary hero as you hold this sword in your hand! Imagine yourself as the great warrior himself! Note: Daydreaming not recommended in live combat.",
+  "baseAtk": {
+    "level1": 38.741,
+    "level90": 284.594
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.077,
+    "level90": 0.352
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Unbending",
+      "description": "When HP falls below 70%, increases Charged Attack DMG by 30% and Charged Attacks become harder to interrupt.",
+      "values": [
+        0.7,
+        0.3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Unbending",
+      "description": "When HP falls below 75%, increases Charged Attack DMG by 35% and Charged Attacks become harder to interrupt.",
+      "values": [
+        0.75,
+        0.35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Unbending",
+      "description": "When HP falls below 80%, increases Charged Attack DMG by 40% and Charged Attacks become harder to interrupt.",
+      "values": [
+        0.8,
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Unbending",
+      "description": "When HP falls below 85%, increases Charged Attack DMG by 45% and Charged Attacks become harder to interrupt.",
+      "values": [
+        0.85,
+        0.45,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Unbending",
+      "description": "When HP falls below 90%, increases Charged Attack DMG by 50% and Charged Attacks become harder to interrupt.",
+      "values": [
+        0.9,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114001,
+          "name": "Tile of Decarabian's Tower",
+          "icon": "UI_ItemIcon_114001",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112014,
+          "name": "Heavy Horn",
+          "icon": "UI_ItemIcon_112014",
+          "rarity": 2,
+          "count": 8
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114002,
+          "name": "Debris of Decarabian's City",
+          "icon": "UI_ItemIcon_114002",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 112015,
+          "name": "Black Bronze Horn",
+          "icon": "UI_ItemIcon_112015",
+          "rarity": 3,
+          "count": 8
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114003,
+          "name": "Fragment of Decarabian's Epic",
+          "icon": "UI_ItemIcon_114003",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114004,
+          "name": "Scattered Piece of Decarabian's Dream",
+          "icon": "UI_ItemIcon_114004",
+          "rarity": 5,
+          "count": 3
+        },
+        {
+          "id": 112016,
+          "name": "Black Crystal Horn",
+          "icon": "UI_ItemIcon_112016",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

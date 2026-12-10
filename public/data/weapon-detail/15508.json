@@ -1,0 +1,263 @@
+{
+  "id": 15508,
+  "name": "Aqua Simulacra",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Kirin",
+  "description": "This longbow's color is unpredictable. Under the light, it takes on a lustrous, watery blue.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.192,
+    "level90": 0.882
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "The Cleansing Form",
+      "description": "HP is increased by 16%. When there are opponents nearby, the DMG dealt by the wielder of this weapon is increased by 20%. This will take effect whether the character is on-field or not.",
+      "values": [
+        0.16,
+        0.2,
+        0.5,
+        1.2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "The Cleansing Form",
+      "description": "HP is increased by 20%. When there are opponents nearby, the DMG dealt by the wielder of this weapon is increased by 25%. This will take effect whether the character is on-field or not.",
+      "values": [
+        0.2,
+        0.25,
+        0.5,
+        1.2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "The Cleansing Form",
+      "description": "HP is increased by 24%. When there are opponents nearby, the DMG dealt by the wielder of this weapon is increased by 30%. This will take effect whether the character is on-field or not.",
+      "values": [
+        0.24,
+        0.3,
+        0.5,
+        1.2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "The Cleansing Form",
+      "description": "HP is increased by 28%. When there are opponents nearby, the DMG dealt by the wielder of this weapon is increased by 35%. This will take effect whether the character is on-field or not.",
+      "values": [
+        0.28,
+        0.35,
+        0.5,
+        1.2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "The Cleansing Form",
+      "description": "HP is increased by 32%. When there are opponents nearby, the DMG dealt by the wielder of this weapon is increased by 40%. This will take effect whether the character is on-field or not.",
+      "values": [
+        0.32,
+        0.4,
+        0.5,
+        1.2,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114013,
+          "name": "Luminous Sands from Guyun",
+          "icon": "UI_ItemIcon_114013",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112017,
+          "name": "Gloomy Statuette",
+          "icon": "UI_ItemIcon_112017",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112017,
+          "name": "Gloomy Statuette",
+          "icon": "UI_ItemIcon_112017",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112018,
+          "name": "Dark Statuette",
+          "icon": "UI_ItemIcon_112018",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112018,
+          "name": "Dark Statuette",
+          "icon": "UI_ItemIcon_112018",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112019,
+          "name": "Deathly Statuette",
+          "icon": "UI_ItemIcon_112019",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114016,
+          "name": "Divine Body from Guyun",
+          "icon": "UI_ItemIcon_114016",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112019,
+          "name": "Deathly Statuette",
+          "icon": "UI_ItemIcon_112019",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

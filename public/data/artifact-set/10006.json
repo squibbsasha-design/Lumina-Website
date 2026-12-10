@@ -1,0 +1,48 @@
+{
+  "id": 10006,
+  "name": "Martial Artist",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10006_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Martial Artist's Wine Cup",
+      "icon": "UI_RelicIcon_10006_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Martial Artist's Feather Accessory",
+      "icon": "UI_RelicIcon_10006_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Martial Artist's Bandana",
+      "icon": "UI_RelicIcon_10006_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Martial Artist's Red Flower",
+      "icon": "UI_RelicIcon_10006_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Martial Artist's Water Hourglass",
+      "icon": "UI_RelicIcon_10006_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Normal and Charged Attack DMG +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "After using Elemental Skill, increases Normal Attack and Charged Attack DMG by 25% for 8s."
+    }
+  ]
+}

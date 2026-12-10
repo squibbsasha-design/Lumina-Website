@@ -1,0 +1,263 @@
+{
+  "id": 13424,
+  "name": "Ballad of the Fjords",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Shanty",
+  "description": "A polearm used by those seeking to catch fish in the tundra. It lets none escape.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Tales of the Tundra",
+      "description": "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by 120.",
+      "values": [
+        120,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Tales of the Tundra",
+      "description": "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by 150.",
+      "values": [
+        150,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Tales of the Tundra",
+      "description": "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by 180.",
+      "values": [
+        180,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Tales of the Tundra",
+      "description": "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by 210.",
+      "values": [
+        210,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Tales of the Tundra",
+      "description": "When there are at least 3 different Elemental Types in your party, Elemental Mastery will be increased by 240.",
+      "values": [
+        240,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114057,
+          "name": "Broken Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114057",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112077,
+          "name": "A Flower Yet to Bloom",
+          "icon": "UI_ItemIcon_112077",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114058,
+          "name": "Wine Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114058",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112077,
+          "name": "A Flower Yet to Bloom",
+          "icon": "UI_ItemIcon_112077",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114058,
+          "name": "Wine Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114058",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112078,
+          "name": "Treasured Flower",
+          "icon": "UI_ItemIcon_112078",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114059,
+          "name": "Silver Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114059",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112078,
+          "name": "Treasured Flower",
+          "icon": "UI_ItemIcon_112078",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114059,
+          "name": "Silver Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114059",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112079,
+          "name": "Wanderer's Blooming Flower",
+          "icon": "UI_ItemIcon_112079",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114060,
+          "name": "Golden Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114060",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112079,
+          "name": "Wanderer's Blooming Flower",
+          "icon": "UI_ItemIcon_112079",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

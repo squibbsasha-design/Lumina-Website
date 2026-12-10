@@ -1,0 +1,263 @@
+{
+  "id": 11407,
+  "name": "Iron Sting",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Exotic",
+  "description": "An exotic long-bladed rapier that somehow found its way into Liyue via foreign traders. It is light, agile, and sharp.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "Elemental Mastery",
+    "level1": 36,
+    "level90": 165.384
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Infusion Stinger",
+      "description": "Dealing Elemental DMG increases all DMG by 6% for 6s. Max 2 stacks. Can occur once every 1s.",
+      "values": [
+        0.06,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Infusion Stinger",
+      "description": "Dealing Elemental DMG increases all DMG by 7.5% for 6s. Max 2 stacks. Can occur once every 1s.",
+      "values": [
+        0.075,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Infusion Stinger",
+      "description": "Dealing Elemental DMG increases all DMG by 9% for 6s. Max 2 stacks. Can occur once every 1s.",
+      "values": [
+        0.09,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Infusion Stinger",
+      "description": "Dealing Elemental DMG increases all DMG by 10.5% for 6s. Max 2 stacks. Can occur once every 1s.",
+      "values": [
+        0.105,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Infusion Stinger",
+      "description": "Dealing Elemental DMG increases all DMG by 12% for 6s. Max 2 stacks. Can occur once every 1s.",
+      "values": [
+        0.12,
+        1,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114021,
+          "name": "Grain of Aerosiderite",
+          "icon": "UI_ItemIcon_114021",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114024,
+          "name": "Chunk of Aerosiderite",
+          "icon": "UI_ItemIcon_114024",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

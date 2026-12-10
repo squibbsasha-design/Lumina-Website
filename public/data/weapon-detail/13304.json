@@ -1,0 +1,131 @@
+{
+  "id": 13304,
+  "name": "The Flagstaff",
+  "rarity": 3,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Flagpole",
+  "description": "Reserve",
+  "baseAtk": {
+    "level1": 9.9,
+    "level90": 72.725
+  },
+  "subStat": {
+    "name": "FIGHT_PROP_NONE",
+    "level1": 0,
+    "level90": 0
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "TBD",
+      "description": "Defeating an opponent restores 8% HP.",
+      "values": [
+        0.08,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "TBD",
+      "description": "Defeating an opponent restores 10% HP.",
+      "values": [
+        0.1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "TBD",
+      "description": "Defeating an opponent restores 12% HP.",
+      "values": [
+        0.12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "TBD",
+      "description": "Defeating an opponent restores 14% HP.",
+      "values": [
+        0.14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "TBD",
+      "description": "Defeating an opponent restores 16% HP.",
+      "values": [
+        0.16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": []
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": []
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": []
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": []
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": []
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": []
+    }
+  ]
+}

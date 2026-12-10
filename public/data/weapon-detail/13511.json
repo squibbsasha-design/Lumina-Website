@@ -1,0 +1,263 @@
+{
+  "id": 13511,
+  "name": "Staff of the Scarlet Sands",
+  "rarity": 5,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Deshret",
+  "description": "One of a paired set of scepters fashioned from obsidian. Legend has it that these staves grant the right to lead the people of the desert, but no retainer now lives who can verify the proper appearance of these regalia.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.096,
+    "level90": 0.441
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Heat Haze at Horizon's End",
+      "description": "The equipping character gains 52% of their Elemental Mastery as bonus ATK. When an Elemental Skill hits opponents, the Dream of the Scarlet Sands effect will be gained for 10s: The equipping character will gain 28% of their Elemental Mastery as bonus ATK. Max 3 stacks.",
+      "values": [
+        0.52,
+        0.28,
+        10,
+        0.3,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Heat Haze at Horizon's End",
+      "description": "The equipping character gains 65% of their Elemental Mastery as bonus ATK. When an Elemental Skill hits opponents, the Dream of the Scarlet Sands effect will be gained for 10s: The equipping character will gain 35% of their Elemental Mastery as bonus ATK. Max 3 stacks.",
+      "values": [
+        0.65,
+        0.35,
+        10,
+        0.3,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Heat Haze at Horizon's End",
+      "description": "The equipping character gains 78% of their Elemental Mastery as bonus ATK. When an Elemental Skill hits opponents, the Dream of the Scarlet Sands effect will be gained for 10s: The equipping character will gain 42% of their Elemental Mastery as bonus ATK. Max 3 stacks.",
+      "values": [
+        0.78,
+        0.42,
+        10,
+        0.3,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Heat Haze at Horizon's End",
+      "description": "The equipping character gains 91% of their Elemental Mastery as bonus ATK. When an Elemental Skill hits opponents, the Dream of the Scarlet Sands effect will be gained for 10s: The equipping character will gain 49% of their Elemental Mastery as bonus ATK. Max 3 stacks.",
+      "values": [
+        0.91,
+        0.49,
+        10,
+        0.3,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Heat Haze at Horizon's End",
+      "description": "The equipping character gains 104% of their Elemental Mastery as bonus ATK. When an Elemental Skill hits opponents, the Dream of the Scarlet Sands effect will be gained for 10s: The equipping character will gain 56% of their Elemental Mastery as bonus ATK. Max 3 stacks.",
+      "values": [
+        1.04,
+        0.56,
+        10,
+        0.3,
+        3,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114041,
+          "name": "Oasis Garden's Reminiscence",
+          "icon": "UI_ItemIcon_114041",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112068,
+          "name": "Chaos Storage",
+          "icon": "UI_ItemIcon_112068",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114042,
+          "name": "Oasis Garden's Kindness",
+          "icon": "UI_ItemIcon_114042",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112068,
+          "name": "Chaos Storage",
+          "icon": "UI_ItemIcon_112068",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114042,
+          "name": "Oasis Garden's Kindness",
+          "icon": "UI_ItemIcon_114042",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112069,
+          "name": "Chaos Module",
+          "icon": "UI_ItemIcon_112069",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114043,
+          "name": "Oasis Garden's Mourning",
+          "icon": "UI_ItemIcon_114043",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112069,
+          "name": "Chaos Module",
+          "icon": "UI_ItemIcon_112069",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114043,
+          "name": "Oasis Garden's Mourning",
+          "icon": "UI_ItemIcon_114043",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112070,
+          "name": "Chaos Bolt",
+          "icon": "UI_ItemIcon_112070",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114044,
+          "name": "Oasis Garden's Truth",
+          "icon": "UI_ItemIcon_114044",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112070,
+          "name": "Chaos Bolt",
+          "icon": "UI_ItemIcon_112070",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 15032,
+  "name": "Golden Troupe",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15032_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Golden Night's Bustle",
+      "icon": "UI_RelicIcon_15032_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Golden Bird's Shedding",
+      "icon": "UI_RelicIcon_15032_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Golden Troupe's Reward",
+      "icon": "UI_RelicIcon_15032_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Golden Song's Variation",
+      "icon": "UI_RelicIcon_15032_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Golden Era's Prelude",
+      "icon": "UI_RelicIcon_15032_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Increases Elemental Skill DMG by 20%."
+    },
+    {
+      "pieces": 4,
+      "description": "Increases Elemental Skill DMG by 25%. Additionally, when not on the field, Elemental Skill DMG will be further increased by 25%. This effect will be cleared 2s after taking the field."
+    }
+  ]
+}

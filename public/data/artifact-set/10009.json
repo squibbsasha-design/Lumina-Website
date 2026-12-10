@@ -1,0 +1,48 @@
+{
+  "id": 10009,
+  "name": "The Exile",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10009_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Exile's Goblet",
+      "icon": "UI_RelicIcon_10009_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Exile's Feather",
+      "icon": "UI_RelicIcon_10009_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Exile's Circlet",
+      "icon": "UI_RelicIcon_10009_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Exile's Flower",
+      "icon": "UI_RelicIcon_10009_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Exile's Pocket Watch",
+      "icon": "UI_RelicIcon_10009_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Energy Recharge +20%"
+    },
+    {
+      "pieces": 4,
+      "description": "Using an Elemental Burst regenerates 2 Energy for all party members (excluding the wearer) every 2s for 6s. This effect cannot stack."
+    }
+  ]
+}

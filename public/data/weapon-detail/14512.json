@@ -1,0 +1,263 @@
+{
+  "id": 14512,
+  "name": "Tulaytullah's Remembrance",
+  "rarity": 5,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Alaya",
+  "description": "A bell crafted of deep sapphire and sterling silver. Its echoes are as crisp as they are distant.",
+  "baseAtk": {
+    "level1": 47.537,
+    "level90": 487.635
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.096,
+    "level90": 0.441
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Bygone Azure Teardrop",
+      "description": "Normal Attack SPD is increased by 10%. After the wielder unleashes an Elemental Skill, Normal Attack DMG will increase by 4.8% every second for 14s. After hitting an opponent with a Normal Attack during this duration, Normal Attack DMG will be increased by 9.6%. This increase can be triggered once every 0.3s. The maximum Normal Attack DMG increase per single duration of the overall effect is 48%. The effect will be removed when the wielder leaves the field, and using the Elemental Skill again will reset all DMG buffs.",
+      "values": [
+        0.1,
+        0.048,
+        14,
+        1,
+        2,
+        0.3,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Bygone Azure Teardrop",
+      "description": "Normal Attack SPD is increased by 12.5%. After the wielder unleashes an Elemental Skill, Normal Attack DMG will increase by 6% every second for 14s. After hitting an opponent with a Normal Attack during this duration, Normal Attack DMG will be increased by 12%. This increase can be triggered once every 0.3s. The maximum Normal Attack DMG increase per single duration of the overall effect is 60%. The effect will be removed when the wielder leaves the field, and using the Elemental Skill again will reset all DMG buffs.",
+      "values": [
+        0.125,
+        0.06,
+        14,
+        1,
+        2,
+        0.3,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Bygone Azure Teardrop",
+      "description": "Normal Attack SPD is increased by 15%. After the wielder unleashes an Elemental Skill, Normal Attack DMG will increase by 7.2% every second for 14s. After hitting an opponent with a Normal Attack during this duration, Normal Attack DMG will be increased by 14.4%. This increase can be triggered once every 0.3s. The maximum Normal Attack DMG increase per single duration of the overall effect is 72%. The effect will be removed when the wielder leaves the field, and using the Elemental Skill again will reset all DMG buffs.",
+      "values": [
+        0.15,
+        0.072,
+        14,
+        1,
+        2,
+        0.3,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Bygone Azure Teardrop",
+      "description": "Normal Attack SPD is increased by 17.5%. After the wielder unleashes an Elemental Skill, Normal Attack DMG will increase by 8.4% every second for 14s. After hitting an opponent with a Normal Attack during this duration, Normal Attack DMG will be increased by 16.8%. This increase can be triggered once every 0.3s. The maximum Normal Attack DMG increase per single duration of the overall effect is 84%. The effect will be removed when the wielder leaves the field, and using the Elemental Skill again will reset all DMG buffs.",
+      "values": [
+        0.175,
+        0.084,
+        14,
+        1,
+        2,
+        0.3,
+        10,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Bygone Azure Teardrop",
+      "description": "Normal Attack SPD is increased by 20%. After the wielder unleashes an Elemental Skill, Normal Attack DMG will increase by 9.6% every second for 14s. After hitting an opponent with a Normal Attack during this duration, Normal Attack DMG will be increased by 19.2%. This increase can be triggered once every 0.3s. The maximum Normal Attack DMG increase per single duration of the overall effect is 96%. The effect will be removed when the wielder leaves the field, and using the Elemental Skill again will reset all DMG buffs.",
+      "values": [
+        0.2,
+        0.096,
+        14,
+        1,
+        2,
+        0.3,
+        10,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114045,
+          "name": "Echo of Scorching Might",
+          "icon": "UI_ItemIcon_114045",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112062,
+          "name": "Inactivated Fungal Nucleus",
+          "icon": "UI_ItemIcon_112062",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112062,
+          "name": "Inactivated Fungal Nucleus",
+          "icon": "UI_ItemIcon_112062",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112063,
+          "name": "Dormant Fungal Nucleus",
+          "icon": "UI_ItemIcon_112063",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112063,
+          "name": "Dormant Fungal Nucleus",
+          "icon": "UI_ItemIcon_112063",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112064,
+          "name": "Robust Fungal Nucleus",
+          "icon": "UI_ItemIcon_112064",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114048,
+          "name": "Olden Days of Scorching Might",
+          "icon": "UI_ItemIcon_114048",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112064,
+          "name": "Robust Fungal Nucleus",
+          "icon": "UI_ItemIcon_112064",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

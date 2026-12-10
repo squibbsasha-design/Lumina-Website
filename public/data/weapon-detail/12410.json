@@ -1,0 +1,263 @@
+{
+  "id": 12410,
+  "name": "Lithic Blade",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Lapis",
+  "description": "A greatsword carved and chiseled from the very bedrock of Liyue.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.09,
+    "level90": 0.413
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Lithic Axiom: Unity",
+      "description": "For every character in the party who hails from Liyue, the character who equips this weapon gains a 7% ATK increase and a 3% CRIT Rate increase. This effect stacks up to 4 times.",
+      "values": [
+        0.07,
+        0.03,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Lithic Axiom: Unity",
+      "description": "For every character in the party who hails from Liyue, the character who equips this weapon gains a 8% ATK increase and a 4% CRIT Rate increase. This effect stacks up to 4 times.",
+      "values": [
+        0.08,
+        0.04,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Lithic Axiom: Unity",
+      "description": "For every character in the party who hails from Liyue, the character who equips this weapon gains a 9% ATK increase and a 5% CRIT Rate increase. This effect stacks up to 4 times.",
+      "values": [
+        0.09,
+        0.05,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Lithic Axiom: Unity",
+      "description": "For every character in the party who hails from Liyue, the character who equips this weapon gains a 10% ATK increase and a 6% CRIT Rate increase. This effect stacks up to 4 times.",
+      "values": [
+        0.1,
+        0.06,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Lithic Axiom: Unity",
+      "description": "For every character in the party who hails from Liyue, the character who equips this weapon gains a 11% ATK increase and a 7% CRIT Rate increase. This effect stacks up to 4 times.",
+      "values": [
+        0.11,
+        0.07,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114013,
+          "name": "Luminous Sands from Guyun",
+          "icon": "UI_ItemIcon_114013",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112029,
+          "name": "Hunter's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112029",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114014,
+          "name": "Lustrous Stone from Guyun",
+          "icon": "UI_ItemIcon_114014",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112030,
+          "name": "Agent's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112030",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114015,
+          "name": "Relic from Guyun",
+          "icon": "UI_ItemIcon_114015",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114016,
+          "name": "Divine Body from Guyun",
+          "icon": "UI_ItemIcon_114016",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112031,
+          "name": "Inspector's Sacrificial Knife",
+          "icon": "UI_ItemIcon_112031",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 10011,
+  "name": "Lucky Dog",
+  "rarity": 4,
+  "icon": "UI_RelicIcon_10011_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Lucky Dog's Goblet",
+      "icon": "UI_RelicIcon_10011_1",
+      "rarity": 4
+    },
+    {
+      "type": "Plume",
+      "name": "Lucky Dog's Eagle Feather",
+      "icon": "UI_RelicIcon_10011_2",
+      "rarity": 4
+    },
+    {
+      "type": "Circlet",
+      "name": "Lucky Dog's Silver Circlet",
+      "icon": "UI_RelicIcon_10011_3",
+      "rarity": 4
+    },
+    {
+      "type": "Flower",
+      "name": "Lucky Dog's Clover",
+      "icon": "UI_RelicIcon_10011_4",
+      "rarity": 4
+    },
+    {
+      "type": "Sands",
+      "name": "Lucky Dog's Hourglass",
+      "icon": "UI_RelicIcon_10011_5",
+      "rarity": 4
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "DEF increased by 100."
+    },
+    {
+      "pieces": 4,
+      "description": "Picking up Mora restores 300 HP."
+    }
+  ]
+}

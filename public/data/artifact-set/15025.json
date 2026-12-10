@@ -1,0 +1,48 @@
+{
+  "id": 15025,
+  "name": "Deepwood Memories",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15025_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Lamp of the Lost",
+      "icon": "UI_RelicIcon_15025_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Scholar of Vines",
+      "icon": "UI_RelicIcon_15025_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Laurel Coronet",
+      "icon": "UI_RelicIcon_15025_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Labyrinth Wayfarer",
+      "icon": "UI_RelicIcon_15025_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "A Time of Insight",
+      "icon": "UI_RelicIcon_15025_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Dendro DMG Bonus +15%."
+    },
+    {
+      "pieces": 4,
+      "description": "After Elemental Skills or Bursts hit opponents, the targets' Dendro RES will be decreased by 30% for 8s. This effect can be triggered even if the equipping character is not on the field."
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 12418,
+  "name": "Mailed Flower",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Fleurfair",
+  "description": "A graceful and elegant greatsword that is decorated with flowers and ribbons.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "Elemental Mastery",
+    "level1": 24,
+    "level90": 110.256
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Whispers of Wind and Flower",
+      "description": "Within 8s after the character's Elemental Skill hits an opponent or the character triggers an Elemental Reaction, their ATK and Elemental Mastery will be increased by 12% and 48 respectively.",
+      "values": [
+        8,
+        0.12,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Whispers of Wind and Flower",
+      "description": "Within 8s after the character's Elemental Skill hits an opponent or the character triggers an Elemental Reaction, their ATK and Elemental Mastery will be increased by 15% and 60 respectively.",
+      "values": [
+        8,
+        0.15,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Whispers of Wind and Flower",
+      "description": "Within 8s after the character's Elemental Skill hits an opponent or the character triggers an Elemental Reaction, their ATK and Elemental Mastery will be increased by 18% and 72 respectively.",
+      "values": [
+        8,
+        0.18,
+        72,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Whispers of Wind and Flower",
+      "description": "Within 8s after the character's Elemental Skill hits an opponent or the character triggers an Elemental Reaction, their ATK and Elemental Mastery will be increased by 21% and 84 respectively.",
+      "values": [
+        8,
+        0.21,
+        84,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Whispers of Wind and Flower",
+      "description": "Within 8s after the character's Elemental Skill hits an opponent or the character triggers an Elemental Reaction, their ATK and Elemental Mastery will be increased by 24% and 96 respectively.",
+      "values": [
+        8,
+        0.24,
+        96,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114009,
+          "name": "Fetters of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114009",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114010,
+          "name": "Chains of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114010",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114011,
+          "name": "Shackles of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114011",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114012,
+          "name": "Dream of the Dandelion Gladiator",
+          "icon": "UI_ItemIcon_114012",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

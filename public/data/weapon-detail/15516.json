@@ -1,0 +1,248 @@
+{
+  "id": 15516,
+  "name": "Golden Frostbound Oath",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Alkonost",
+  "description": "",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.192,
+    "level90": 0.882
+  },
+  "refinement": [
+    {
+      "level": 2,
+      "name": "",
+      "description": "",
+      "values": [
+        6,
+        0.5,
+        0.5,
+        0.5,
+        0.20000000298023224,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "",
+      "description": "",
+      "values": [
+        6,
+        0.6000000238418579,
+        0.6000000238418579,
+        0.5,
+        0.23999999463558197,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "",
+      "description": "",
+      "values": [
+        6,
+        0.699999988079071,
+        0.699999988079071,
+        0.5,
+        0.2800000011920929,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "",
+      "description": "",
+      "values": [
+        6,
+        0.800000011920929,
+        0.800000011920929,
+        0.5,
+        0.3199999928474426,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114077,
+          "name": "",
+          "icon": "UI_ItemIcon_114077",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112140,
+          "name": "",
+          "icon": "UI_ItemIcon_112140",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114078,
+          "name": "",
+          "icon": "UI_ItemIcon_114078",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112140,
+          "name": "",
+          "icon": "UI_ItemIcon_112140",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112125,
+          "name": "",
+          "icon": "UI_ItemIcon_112125",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114078,
+          "name": "",
+          "icon": "UI_ItemIcon_114078",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112141,
+          "name": "",
+          "icon": "UI_ItemIcon_112141",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114079,
+          "name": "",
+          "icon": "UI_ItemIcon_114079",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112141,
+          "name": "",
+          "icon": "UI_ItemIcon_112141",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112126,
+          "name": "",
+          "icon": "UI_ItemIcon_112126",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114079,
+          "name": "",
+          "icon": "UI_ItemIcon_114079",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112142,
+          "name": "",
+          "icon": "UI_ItemIcon_112142",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114080,
+          "name": "",
+          "icon": "UI_ItemIcon_114080",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112142,
+          "name": "",
+          "icon": "UI_ItemIcon_112142",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112127,
+          "name": "",
+          "icon": "UI_ItemIcon_112127",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

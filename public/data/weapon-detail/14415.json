@@ -1,0 +1,263 @@
+{
+  "id": 14415,
+  "name": "Oathsworn Eye",
+  "rarity": 4,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Jyanome",
+  "description": "A national treasure of Byakuyakoku stored in the Dainichi Mikoshi. With the coming of the Serpent God, this item was used to notarize great oaths and wishes.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "People of the Faltering Light",
+      "description": "Increases Energy Recharge by 24% for 10s after using an Elemental Skill.",
+      "values": [
+        0.24,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "People of the Faltering Light",
+      "description": "Increases Energy Recharge by 30% for 10s after using an Elemental Skill.",
+      "values": [
+        0.3,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "People of the Faltering Light",
+      "description": "Increases Energy Recharge by 36% for 10s after using an Elemental Skill.",
+      "values": [
+        0.36,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "People of the Faltering Light",
+      "description": "Increases Energy Recharge by 42% for 10s after using an Elemental Skill.",
+      "values": [
+        0.42,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "People of the Faltering Light",
+      "description": "Increases Energy Recharge by 48% for 10s after using an Elemental Skill.",
+      "values": [
+        0.48,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114025,
+          "name": "Coral Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114025",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112056,
+          "name": "Concealed Claw",
+          "icon": "UI_ItemIcon_112056",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114026,
+          "name": "Jeweled Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114026",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112056,
+          "name": "Concealed Claw",
+          "icon": "UI_ItemIcon_112056",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114026,
+          "name": "Jeweled Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114026",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112057,
+          "name": "Concealed Unguis",
+          "icon": "UI_ItemIcon_112057",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114027,
+          "name": "Jade Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114027",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112057,
+          "name": "Concealed Unguis",
+          "icon": "UI_ItemIcon_112057",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114027,
+          "name": "Jade Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114027",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112058,
+          "name": "Concealed Talon",
+          "icon": "UI_ItemIcon_112058",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114028,
+          "name": "Golden Branch of a Distant Sea",
+          "icon": "UI_ItemIcon_114028",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112058,
+          "name": "Concealed Talon",
+          "icon": "UI_ItemIcon_112058",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

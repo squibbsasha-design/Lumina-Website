@@ -1,0 +1,263 @@
+{
+  "id": 12424,
+  "name": "Talking Stick",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_BeastTamer",
+  "description": "Most people will find this obsidian-inlaid club quite convincing indeed.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.04,
+    "level90": 0.184
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "\"The Silver Tongue\"",
+      "description": "ATK will be increased by 16% for 15s after being affected by Pyro. This effect can be triggered once every 12s. All Elemental DMG Bonus will be increased by 12% for 15s after being affected by Hydro, Cryo, Electro, or Dendro. This effect can be triggered once every 12s.",
+      "values": [
+        12,
+        12,
+        15,
+        15,
+        0.16,
+        0.12,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "\"The Silver Tongue\"",
+      "description": "ATK will be increased by 20% for 15s after being affected by Pyro. This effect can be triggered once every 12s. All Elemental DMG Bonus will be increased by 15% for 15s after being affected by Hydro, Cryo, Electro, or Dendro. This effect can be triggered once every 12s.",
+      "values": [
+        12,
+        12,
+        15,
+        15,
+        0.2,
+        0.15,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "\"The Silver Tongue\"",
+      "description": "ATK will be increased by 24% for 15s after being affected by Pyro. This effect can be triggered once every 12s. All Elemental DMG Bonus will be increased by 18% for 15s after being affected by Hydro, Cryo, Electro, or Dendro. This effect can be triggered once every 12s.",
+      "values": [
+        12,
+        12,
+        15,
+        15,
+        0.24,
+        0.18,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "\"The Silver Tongue\"",
+      "description": "ATK will be increased by 28% for 15s after being affected by Pyro. This effect can be triggered once every 12s. All Elemental DMG Bonus will be increased by 21% for 15s after being affected by Hydro, Cryo, Electro, or Dendro. This effect can be triggered once every 12s.",
+      "values": [
+        12,
+        12,
+        15,
+        15,
+        0.28,
+        0.21,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "\"The Silver Tongue\"",
+      "description": "ATK will be increased by 32% for 15s after being affected by Pyro. This effect can be triggered once every 12s. All Elemental DMG Bonus will be increased by 24% for 15s after being affected by Hydro, Cryo, Electro, or Dendro. This effect can be triggered once every 12s.",
+      "values": [
+        12,
+        12,
+        15,
+        15,
+        0.32,
+        0.24,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114041,
+          "name": "Oasis Garden's Reminiscence",
+          "icon": "UI_ItemIcon_114041",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114042,
+          "name": "Oasis Garden's Kindness",
+          "icon": "UI_ItemIcon_114042",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112002,
+          "name": "Slime Condensate",
+          "icon": "UI_ItemIcon_112002",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114042,
+          "name": "Oasis Garden's Kindness",
+          "icon": "UI_ItemIcon_114042",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114043,
+          "name": "Oasis Garden's Mourning",
+          "icon": "UI_ItemIcon_114043",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112003,
+          "name": "Slime Secretions",
+          "icon": "UI_ItemIcon_112003",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114043,
+          "name": "Oasis Garden's Mourning",
+          "icon": "UI_ItemIcon_114043",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114044,
+          "name": "Oasis Garden's Truth",
+          "icon": "UI_ItemIcon_114044",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112004,
+          "name": "Slime Concentrate",
+          "icon": "UI_ItemIcon_112004",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

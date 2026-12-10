@@ -1,0 +1,263 @@
+{
+  "id": 12511,
+  "name": "Beacon of the Reed Sea",
+  "rarity": 5,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Deshret",
+  "description": "A large, flat-tipped sword designed in to fit as the weapon of an ancient king or some ceremonial instrument.",
+  "baseAtk": {
+    "level1": 45.936,
+    "level90": 421.375
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.072,
+    "level90": 0.331
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Desert Watch",
+      "description": "After the character's Elemental Skill hits an opponent, their ATK will be increased by 20% for 8s. After the character takes DMG, their ATK will be increased by 20% for 8s. The 2 aforementioned effects can be triggered even when the character is not on the field. Additionally, when not protected by a shield, the character's Max HP will be increased by 32%.",
+      "values": [
+        0.2,
+        8,
+        0.2,
+        8,
+        0.32,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Desert Watch",
+      "description": "After the character's Elemental Skill hits an opponent, their ATK will be increased by 25% for 8s. After the character takes DMG, their ATK will be increased by 25% for 8s. The 2 aforementioned effects can be triggered even when the character is not on the field. Additionally, when not protected by a shield, the character's Max HP will be increased by 40%.",
+      "values": [
+        0.25,
+        8,
+        0.25,
+        8,
+        0.4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Desert Watch",
+      "description": "After the character's Elemental Skill hits an opponent, their ATK will be increased by 30% for 8s. After the character takes DMG, their ATK will be increased by 30% for 8s. The 2 aforementioned effects can be triggered even when the character is not on the field. Additionally, when not protected by a shield, the character's Max HP will be increased by 48%.",
+      "values": [
+        0.3,
+        8,
+        0.3,
+        8,
+        0.48,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Desert Watch",
+      "description": "After the character's Elemental Skill hits an opponent, their ATK will be increased by 35% for 8s. After the character takes DMG, their ATK will be increased by 35% for 8s. The 2 aforementioned effects can be triggered even when the character is not on the field. Additionally, when not protected by a shield, the character's Max HP will be increased by 56%.",
+      "values": [
+        0.35,
+        8,
+        0.35,
+        8,
+        0.56,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Desert Watch",
+      "description": "After the character's Elemental Skill hits an opponent, their ATK will be increased by 40% for 8s. After the character takes DMG, their ATK will be increased by 40% for 8s. The 2 aforementioned effects can be triggered even when the character is not on the field. Additionally, when not protected by a shield, the character's Max HP will be increased by 64%.",
+      "values": [
+        0.4,
+        8,
+        0.4,
+        8,
+        0.64,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114045,
+          "name": "Echo of Scorching Might",
+          "icon": "UI_ItemIcon_114045",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112074,
+          "name": "Desiccated Shell",
+          "icon": "UI_ItemIcon_112074",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112075,
+          "name": "Sturdy Shell",
+          "icon": "UI_ItemIcon_112075",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114048,
+          "name": "Olden Days of Scorching Might",
+          "icon": "UI_ItemIcon_114048",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112076,
+          "name": "Marked Shell",
+          "icon": "UI_ItemIcon_112076",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

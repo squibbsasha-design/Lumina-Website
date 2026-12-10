@@ -1,0 +1,263 @@
+{
+  "id": 12512,
+  "name": "Verdict",
+  "rarity": 5,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_GoldenVerdict",
+  "description": "A weapon once used by a young maiden who forsook her family name, stained with the blood of enemies and loved ones both.",
+  "baseAtk": {
+    "level1": 47.537,
+    "level90": 487.635
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.048,
+    "level90": 0.221
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Many Oaths of Dawn and Dusk",
+      "description": "Increases ATK by 20%. When party members obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by 18%. The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG.",
+      "values": [
+        0.18,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Many Oaths of Dawn and Dusk",
+      "description": "Increases ATK by 25%. When party members obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by 22.5%. The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG.",
+      "values": [
+        0.225,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Many Oaths of Dawn and Dusk",
+      "description": "Increases ATK by 30%. When party members obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by 27%. The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG.",
+      "values": [
+        0.27,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Many Oaths of Dawn and Dusk",
+      "description": "Increases ATK by 35%. When party members obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by 31.5%. The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG.",
+      "values": [
+        0.315,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Many Oaths of Dawn and Dusk",
+      "description": "Increases ATK by 40%. When party members obtain Elemental Shards from Crystallize reactions, the equipping character will gain 1 Seal, increasing Elemental Skill DMG by 36%. The Seal lasts for 15s, and the equipper may have up to 2 Seals at once. All of the equipper's Seals will disappear 0.2s after their Elemental Skill deals DMG.",
+      "values": [
+        0.36,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114049,
+          "name": "Fragment of an Ancient Chord",
+          "icon": "UI_ItemIcon_114049",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112089,
+          "name": "Rift Core",
+          "icon": "UI_ItemIcon_112089",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112089,
+          "name": "Rift Core",
+          "icon": "UI_ItemIcon_112089",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112090,
+          "name": "Foreign Synapse",
+          "icon": "UI_ItemIcon_112090",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112090,
+          "name": "Foreign Synapse",
+          "icon": "UI_ItemIcon_112090",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112091,
+          "name": "Alien Life Core",
+          "icon": "UI_ItemIcon_112091",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114052,
+          "name": "Echo of an Ancient Chord",
+          "icon": "UI_ItemIcon_114052",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112091,
+          "name": "Alien Life Core",
+          "icon": "UI_ItemIcon_112091",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

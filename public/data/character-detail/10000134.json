@@ -1,0 +1,81 @@
+{
+  "id": 10000134,
+  "name": "Traveler",
+  "rarity": 5,
+  "element": "",
+  "weaponType": "WEAPON_CROSSBOW",
+  "icon": "UI_AvatarIcon_PlayerBoy",
+  "splash": "UI_Gacha_AvatarImg_PlayerBoy",
+  "description": "",
+  "welcome": "",
+  "welcomeVoice": 0,
+  "specialDish": null,
+  "baseStats": {
+    "hp": 1167.8,
+    "atk": 389.3,
+    "def": 233.6,
+    "critRate": 0,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": null,
+    "skill": null,
+    "burst": null
+  },
+  "materials": {
+    "ascension": [],
+    "talents": {
+      "normal": [],
+      "skill": [],
+      "burst": []
+    }
+  },
+  "passives": [],
+  "constellations": [],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [],
+      "materials": []
+    }
+  ]
+}

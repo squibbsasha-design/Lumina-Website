@@ -1,0 +1,263 @@
+{
+  "id": 14513,
+  "name": "Cashflow Supervision",
+  "rarity": 5,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_Wheatley",
+  "description": "A floating device that can monitor certain phenomena. It was picked up and modified to serve other purposes following its abandonment.",
+  "baseAtk": {
+    "level1": 47.537,
+    "level90": 487.635
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.048,
+    "level90": 0.221
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Golden Blood-Tide",
+      "description": "ATK is increased by 16%. When current HP increases or decreases, Normal Attack DMG will be increased by 16% and Charged Attack DMG will be increased by 14% for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the wielder has 3 stacks, ATK SPD will be increased by 8%.",
+      "values": [
+        4,
+        0.3,
+        0.16,
+        0.14,
+        0.08,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Golden Blood-Tide",
+      "description": "ATK is increased by 20%. When current HP increases or decreases, Normal Attack DMG will be increased by 20% and Charged Attack DMG will be increased by 17.5% for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the wielder has 3 stacks, ATK SPD will be increased by 10%.",
+      "values": [
+        4,
+        0.3,
+        0.2,
+        0.175,
+        0.1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Golden Blood-Tide",
+      "description": "ATK is increased by 24%. When current HP increases or decreases, Normal Attack DMG will be increased by 24% and Charged Attack DMG will be increased by 21% for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the wielder has 3 stacks, ATK SPD will be increased by 12%.",
+      "values": [
+        4,
+        0.3,
+        0.24,
+        0.21,
+        0.12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Golden Blood-Tide",
+      "description": "ATK is increased by 28%. When current HP increases or decreases, Normal Attack DMG will be increased by 28% and Charged Attack DMG will be increased by 24.5% for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the wielder has 3 stacks, ATK SPD will be increased by 14%.",
+      "values": [
+        4,
+        0.3,
+        0.28,
+        0.245,
+        0.14,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Golden Blood-Tide",
+      "description": "ATK is increased by 32%. When current HP increases or decreases, Normal Attack DMG will be increased by 32% and Charged Attack DMG will be increased by 28% for 4s. Max 3 stacks. This effect can be triggered once every 0.3s. When the wielder has 3 stacks, ATK SPD will be increased by 16%.",
+      "values": [
+        4,
+        0.3,
+        0.32,
+        0.28,
+        0.16,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114057,
+          "name": "Broken Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114057",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112092,
+          "name": "Old Operative's Pocket Watch",
+          "icon": "UI_ItemIcon_112092",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114058,
+          "name": "Wine Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114058",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112092,
+          "name": "Old Operative's Pocket Watch",
+          "icon": "UI_ItemIcon_112092",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112080,
+          "name": "Transoceanic Pearl",
+          "icon": "UI_ItemIcon_112080",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114058,
+          "name": "Wine Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114058",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112093,
+          "name": "Operative's Standard Pocket Watch",
+          "icon": "UI_ItemIcon_112093",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114059,
+          "name": "Silver Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114059",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112093,
+          "name": "Operative's Standard Pocket Watch",
+          "icon": "UI_ItemIcon_112093",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112081,
+          "name": "Transoceanic Chunk",
+          "icon": "UI_ItemIcon_112081",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114059,
+          "name": "Silver Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114059",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112094,
+          "name": "Operative's Constancy",
+          "icon": "UI_ItemIcon_112094",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114060,
+          "name": "Golden Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114060",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112094,
+          "name": "Operative's Constancy",
+          "icon": "UI_ItemIcon_112094",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112082,
+          "name": "Xenochromatic Crystal",
+          "icon": "UI_ItemIcon_112082",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

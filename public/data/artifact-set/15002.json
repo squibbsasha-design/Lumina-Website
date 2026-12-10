@@ -1,0 +1,48 @@
+{
+  "id": 15002,
+  "name": "Viridescent Venerer",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15002_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Viridescent Venerer's Vessel",
+      "icon": "UI_RelicIcon_15002_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Viridescent Arrow Feather",
+      "icon": "UI_RelicIcon_15002_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Viridescent Venerer's Diadem",
+      "icon": "UI_RelicIcon_15002_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "In Remembrance of Viridescent Fields",
+      "icon": "UI_RelicIcon_15002_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Viridescent Venerer's Determination",
+      "icon": "UI_RelicIcon_15002_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Anemo DMG Bonus +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "Increases Swirl DMG by 60%. Decreases opponent's Elemental RES to the element infused in the Swirl by 40% for 10s."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": 15435,
+  "name": "Jade Vista",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_ShatteredMirror",
+  "description": "",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 2,
+      "name": "",
+      "description": "",
+      "values": [
+        0.15000000596046448,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "",
+      "description": "",
+      "values": [
+        0.18000000715255737,
+        96,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "",
+      "description": "",
+      "values": [
+        0.20999999344348907,
+        112,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "",
+      "description": "",
+      "values": [
+        0.23999999463558197,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114021,
+          "name": "Grain of Aerosiderite",
+          "icon": "UI_ItemIcon_114021",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112032,
+          "name": "Recruit's Insignia",
+          "icon": "UI_ItemIcon_112032",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112033,
+          "name": "Sergeant's Insignia",
+          "icon": "UI_ItemIcon_112033",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114024,
+          "name": "Chunk of Aerosiderite",
+          "icon": "UI_ItemIcon_114024",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112034,
+          "name": "Lieutenant's Insignia",
+          "icon": "UI_ItemIcon_112034",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

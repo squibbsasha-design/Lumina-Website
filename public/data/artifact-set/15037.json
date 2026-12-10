@@ -1,0 +1,48 @@
+{
+  "id": 15037,
+  "name": "Scroll of the Hero of Cinder City",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15037_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Wandering Scholar's Claw Cup",
+      "icon": "UI_RelicIcon_15037_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Mountain Ranger's Marker",
+      "icon": "UI_RelicIcon_15037_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Demon-Warrior's Feather Mask",
+      "icon": "UI_RelicIcon_15037_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Beast Tamer's Talisman",
+      "icon": "UI_RelicIcon_15037_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Mystic's Gold Dial",
+      "icon": "UI_RelicIcon_15037_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "When a nearby party member triggers a Nightsoul Burst, the equipping character regenerates 6 Elemental Energy."
+    },
+    {
+      "pieces": 4,
+      "description": "After the equipping character triggers a reaction related to their Elemental Type, all nearby party members gain a 12% Elemental DMG Bonus for the Elemental Types involved in the elemental reaction for 15s. If the equipping character is in the Nightsoul's Blessing state when triggering this effect, all nearby party members gain an additional 28% Elemental DMG Bonus for the Elemental Types involved in the elemental reaction for 20s. The equipping character can trigger this effect while off-field, and the DMG bonus from Artifact Sets with the same name do not stack."
+    }
+  ]
+}

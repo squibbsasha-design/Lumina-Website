@@ -1,0 +1,48 @@
+{
+  "id": 15023,
+  "name": "Vermillion Hereafter",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15023_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Moment of the Pact",
+      "icon": "UI_RelicIcon_15023_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Feather of Nascent Light",
+      "icon": "UI_RelicIcon_15023_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Thundering Poise",
+      "icon": "UI_RelicIcon_15023_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Flowering Life",
+      "icon": "UI_RelicIcon_15023_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Solar Relic",
+      "icon": "UI_RelicIcon_15023_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "After using an Elemental Burst, this character will gain the Nascent Light effect, increasing their ATK by 8% for 16s. When the character's HP decreases, their ATK will further increase by 10%. This further increase can occur this way a maximum of 4 times. This effect can be triggered once every 0.8s. Nascent Light will be dispelled when the character leaves the field. If an Elemental Burst is used again during the duration of Nascent Light, the original Nascent Light will be dispelled."
+    }
+  ]
+}

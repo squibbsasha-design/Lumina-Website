@@ -1,0 +1,263 @@
+{
+  "id": 13513,
+  "name": "Lumidouce Elegy",
+  "rarity": 5,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Muguet",
+  "description": "A magnificent polearm adorned with azure crystal. It is said to have been a certain legendary Champion Duelist's treasure — and yet, not once was it ever used.",
+  "baseAtk": {
+    "level1": 45.936,
+    "level90": 421.375
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.072,
+    "level90": 0.331
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Bright Dawn Overture",
+      "description": "ATK increased by 15%. After the equipping character triggers Burning on an opponent or deals Dendro DMG to Burning opponents, the DMG dealt is increased by 18%. This effect lasts for 8s, max 2 stacks. When 2 stacks are reached or when the duration is refreshed at 2 stacks, restore 12 Energy. Energy can be restored this way once every 12s. The 2 aforementioned effects can be triggered even when the character is off-field.",
+      "values": [
+        0.15,
+        0.18,
+        8,
+        12,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Bright Dawn Overture",
+      "description": "ATK increased by 19%. After the equipping character triggers Burning on an opponent or deals Dendro DMG to Burning opponents, the DMG dealt is increased by 23%. This effect lasts for 8s, max 2 stacks. When 2 stacks are reached or when the duration is refreshed at 2 stacks, restore 13 Energy. Energy can be restored this way once every 12s. The 2 aforementioned effects can be triggered even when the character is off-field.",
+      "values": [
+        0.19,
+        0.23,
+        8,
+        13,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Bright Dawn Overture",
+      "description": "ATK increased by 23%. After the equipping character triggers Burning on an opponent or deals Dendro DMG to Burning opponents, the DMG dealt is increased by 28%. This effect lasts for 8s, max 2 stacks. When 2 stacks are reached or when the duration is refreshed at 2 stacks, restore 14 Energy. Energy can be restored this way once every 12s. The 2 aforementioned effects can be triggered even when the character is off-field.",
+      "values": [
+        0.23,
+        0.28,
+        8,
+        14,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Bright Dawn Overture",
+      "description": "ATK increased by 27%. After the equipping character triggers Burning on an opponent or deals Dendro DMG to Burning opponents, the DMG dealt is increased by 33%. This effect lasts for 8s, max 2 stacks. When 2 stacks are reached or when the duration is refreshed at 2 stacks, restore 15 Energy. Energy can be restored this way once every 12s. The 2 aforementioned effects can be triggered even when the character is off-field.",
+      "values": [
+        0.27,
+        0.33,
+        8,
+        15,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Bright Dawn Overture",
+      "description": "ATK increased by 31%. After the equipping character triggers Burning on an opponent or deals Dendro DMG to Burning opponents, the DMG dealt is increased by 38%. This effect lasts for 8s, max 2 stacks. When 2 stacks are reached or when the duration is refreshed at 2 stacks, restore 16 Energy. Energy can be restored this way once every 12s. The 2 aforementioned effects can be triggered even when the character is off-field.",
+      "values": [
+        0.31,
+        0.38,
+        8,
+        16,
+        12,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114057,
+          "name": "Broken Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114057",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112098,
+          "name": "Ruined Hilt",
+          "icon": "UI_ItemIcon_112098",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114058,
+          "name": "Wine Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114058",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112098,
+          "name": "Ruined Hilt",
+          "icon": "UI_ItemIcon_112098",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112038,
+          "name": "Whopperflower Nectar",
+          "icon": "UI_ItemIcon_112038",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114058,
+          "name": "Wine Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114058",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112099,
+          "name": "Splintered Hilt",
+          "icon": "UI_ItemIcon_112099",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114059,
+          "name": "Silver Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114059",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112099,
+          "name": "Splintered Hilt",
+          "icon": "UI_ItemIcon_112099",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112039,
+          "name": "Shimmering Nectar",
+          "icon": "UI_ItemIcon_112039",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114059,
+          "name": "Silver Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114059",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112100,
+          "name": "Still-Smoldering Hilt",
+          "icon": "UI_ItemIcon_112100",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114060,
+          "name": "Golden Goblet of the Pristine Sea",
+          "icon": "UI_ItemIcon_114060",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112100,
+          "name": "Still-Smoldering Hilt",
+          "icon": "UI_ItemIcon_112100",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112040,
+          "name": "Energy Nectar",
+          "icon": "UI_ItemIcon_112040",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

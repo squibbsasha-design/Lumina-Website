@@ -1,0 +1,263 @@
+{
+  "id": 14516,
+  "name": "Surf's Up",
+  "rarity": 5,
+  "weaponType": "Catalyst",
+  "icon": "UI_EquipIcon_Catalyst_MechaPufferfish",
+  "description": "A commemorative item originally reserved for the champion of the \"First All-Tribe Surfing Championship.\" Since said tournament is currently in the preparatory stage, the prize is in temporary storage at the Leisurely Puffer, with the shop owner as its custodian.",
+  "baseAtk": {
+    "level1": 44.336,
+    "level90": 355.13
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.192,
+    "level90": 0.882
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Aqua Remembrance",
+      "description": "Max HP increased by 20%. Once every 15s, for the 14s after using an Elemental Skill: Gain 4 Scorching Summer stacks. Each stack increases Normal Attack DMG by 12%. For the duration of the effect, once every 1.5s, lose 1 stack after a Normal Attack hits an opponent; once every 1.5s, gain 1 stack after triggering a Vaporize reaction on an opponent. Max 4 Scorching Summer stacks.",
+      "values": [
+        0.2,
+        15,
+        14,
+        4,
+        0.12,
+        1.5,
+        1,
+        1.5
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Aqua Remembrance",
+      "description": "Max HP increased by 25%. Once every 15s, for the 14s after using an Elemental Skill: Gain 4 Scorching Summer stacks. Each stack increases Normal Attack DMG by 15%. For the duration of the effect, once every 1.5s, lose 1 stack after a Normal Attack hits an opponent; once every 1.5s, gain 1 stack after triggering a Vaporize reaction on an opponent. Max 4 Scorching Summer stacks.",
+      "values": [
+        0.25,
+        15,
+        14,
+        4,
+        0.15,
+        1.5,
+        1,
+        1.5
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Aqua Remembrance",
+      "description": "Max HP increased by 30%. Once every 15s, for the 14s after using an Elemental Skill: Gain 4 Scorching Summer stacks. Each stack increases Normal Attack DMG by 18%. For the duration of the effect, once every 1.5s, lose 1 stack after a Normal Attack hits an opponent; once every 1.5s, gain 1 stack after triggering a Vaporize reaction on an opponent. Max 4 Scorching Summer stacks.",
+      "values": [
+        0.3,
+        15,
+        14,
+        4,
+        0.18,
+        1.5,
+        1,
+        1.5
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Aqua Remembrance",
+      "description": "Max HP increased by 35%. Once every 15s, for the 14s after using an Elemental Skill: Gain 4 Scorching Summer stacks. Each stack increases Normal Attack DMG by 21%. For the duration of the effect, once every 1.5s, lose 1 stack after a Normal Attack hits an opponent; once every 1.5s, gain 1 stack after triggering a Vaporize reaction on an opponent. Max 4 Scorching Summer stacks.",
+      "values": [
+        0.35,
+        15,
+        14,
+        4,
+        0.21,
+        1.5,
+        1,
+        1.5
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Aqua Remembrance",
+      "description": "Max HP increased by 40%. Once every 15s, for the 14s after using an Elemental Skill: Gain 4 Scorching Summer stacks. Each stack increases Normal Attack DMG by 24%. For the duration of the effect, once every 1.5s, lose 1 stack after a Normal Attack hits an opponent; once every 1.5s, gain 1 stack after triggering a Vaporize reaction on an opponent. Max 4 Scorching Summer stacks.",
+      "values": [
+        0.4,
+        15,
+        14,
+        4,
+        0.24,
+        1.5,
+        1,
+        1.5
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114061,
+          "name": "Blazing Sacrificial Heart's Terror",
+          "icon": "UI_ItemIcon_114061",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112107,
+          "name": "Shard of a Shattered Will",
+          "icon": "UI_ItemIcon_112107",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112107,
+          "name": "Shard of a Shattered Will",
+          "icon": "UI_ItemIcon_112107",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112108,
+          "name": "Locus of a Clear Will",
+          "icon": "UI_ItemIcon_112108",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112108,
+          "name": "Locus of a Clear Will",
+          "icon": "UI_ItemIcon_112108",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112109,
+          "name": "Sigil of a Striding Will",
+          "icon": "UI_ItemIcon_112109",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114064,
+          "name": "Blazing Sacrificial Heart's Splendor",
+          "icon": "UI_ItemIcon_114064",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112109,
+          "name": "Sigil of a Striding Will",
+          "icon": "UI_ItemIcon_112109",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

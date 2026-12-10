@@ -1,0 +1,288 @@
+{
+  "week": {
+    "monday": [
+      {
+        "name": "Freedom",
+        "city": "Mondstadt",
+        "materialId": 104301
+      },
+      {
+        "name": "Prosperity",
+        "city": "Liyue",
+        "materialId": 104310
+      },
+      {
+        "name": "Transience",
+        "city": "Inazuma",
+        "materialId": 104320
+      },
+      {
+        "name": "Admonition",
+        "city": "Sumeru",
+        "materialId": 104329
+      },
+      {
+        "name": "Equity",
+        "city": "Fontaine",
+        "materialId": 104338
+      },
+      {
+        "name": "Contention",
+        "city": "Natlan",
+        "materialId": 104347
+      }
+    ],
+    "tuesday": [
+      {
+        "name": "Resistance",
+        "city": "Mondstadt",
+        "materialId": 104304
+      },
+      {
+        "name": "Diligence",
+        "city": "Liyue",
+        "materialId": 104313
+      },
+      {
+        "name": "Elegance",
+        "city": "Inazuma",
+        "materialId": 104323
+      },
+      {
+        "name": "Ingenuity",
+        "city": "Sumeru",
+        "materialId": 104332
+      },
+      {
+        "name": "Justice",
+        "city": "Fontaine",
+        "materialId": 104341
+      },
+      {
+        "name": "Kindling",
+        "city": "Natlan",
+        "materialId": 104350
+      }
+    ],
+    "wednesday": [
+      {
+        "name": "Ballad",
+        "city": "Mondstadt",
+        "materialId": 104307
+      },
+      {
+        "name": "Gold",
+        "city": "Liyue",
+        "materialId": 104316
+      },
+      {
+        "name": "Light",
+        "city": "Inazuma",
+        "materialId": 104326
+      },
+      {
+        "name": "Praxis",
+        "city": "Sumeru",
+        "materialId": 104335
+      },
+      {
+        "name": "Order",
+        "city": "Fontaine",
+        "materialId": 104344
+      },
+      {
+        "name": "Conflict",
+        "city": "Natlan",
+        "materialId": 104353
+      }
+    ],
+    "thursday": [
+      {
+        "name": "Freedom",
+        "city": "Mondstadt",
+        "materialId": 104301
+      },
+      {
+        "name": "Prosperity",
+        "city": "Liyue",
+        "materialId": 104310
+      },
+      {
+        "name": "Transience",
+        "city": "Inazuma",
+        "materialId": 104320
+      },
+      {
+        "name": "Admonition",
+        "city": "Sumeru",
+        "materialId": 104329
+      },
+      {
+        "name": "Equity",
+        "city": "Fontaine",
+        "materialId": 104338
+      },
+      {
+        "name": "Contention",
+        "city": "Natlan",
+        "materialId": 104347
+      }
+    ],
+    "friday": [
+      {
+        "name": "Resistance",
+        "city": "Mondstadt",
+        "materialId": 104304
+      },
+      {
+        "name": "Diligence",
+        "city": "Liyue",
+        "materialId": 104313
+      },
+      {
+        "name": "Elegance",
+        "city": "Inazuma",
+        "materialId": 104323
+      },
+      {
+        "name": "Ingenuity",
+        "city": "Sumeru",
+        "materialId": 104332
+      },
+      {
+        "name": "Justice",
+        "city": "Fontaine",
+        "materialId": 104341
+      },
+      {
+        "name": "Kindling",
+        "city": "Natlan",
+        "materialId": 104350
+      }
+    ],
+    "saturday": [
+      {
+        "name": "Ballad",
+        "city": "Mondstadt",
+        "materialId": 104307
+      },
+      {
+        "name": "Gold",
+        "city": "Liyue",
+        "materialId": 104316
+      },
+      {
+        "name": "Light",
+        "city": "Inazuma",
+        "materialId": 104326
+      },
+      {
+        "name": "Praxis",
+        "city": "Sumeru",
+        "materialId": 104335
+      },
+      {
+        "name": "Order",
+        "city": "Fontaine",
+        "materialId": 104344
+      },
+      {
+        "name": "Conflict",
+        "city": "Natlan",
+        "materialId": 104353
+      }
+    ],
+    "sunday": [
+      {
+        "name": "Freedom",
+        "city": "Mondstadt",
+        "materialId": 104301
+      },
+      {
+        "name": "Resistance",
+        "city": "Mondstadt",
+        "materialId": 104304
+      },
+      {
+        "name": "Ballad",
+        "city": "Mondstadt",
+        "materialId": 104307
+      },
+      {
+        "name": "Prosperity",
+        "city": "Liyue",
+        "materialId": 104310
+      },
+      {
+        "name": "Diligence",
+        "city": "Liyue",
+        "materialId": 104313
+      },
+      {
+        "name": "Gold",
+        "city": "Liyue",
+        "materialId": 104316
+      },
+      {
+        "name": "Transience",
+        "city": "Inazuma",
+        "materialId": 104320
+      },
+      {
+        "name": "Elegance",
+        "city": "Inazuma",
+        "materialId": 104323
+      },
+      {
+        "name": "Light",
+        "city": "Inazuma",
+        "materialId": 104326
+      },
+      {
+        "name": "Admonition",
+        "city": "Sumeru",
+        "materialId": 104329
+      },
+      {
+        "name": "Ingenuity",
+        "city": "Sumeru",
+        "materialId": 104332
+      },
+      {
+        "name": "Praxis",
+        "city": "Sumeru",
+        "materialId": 104335
+      },
+      {
+        "name": "Equity",
+        "city": "Fontaine",
+        "materialId": 104338
+      },
+      {
+        "name": "Justice",
+        "city": "Fontaine",
+        "materialId": 104341
+      },
+      {
+        "name": "Order",
+        "city": "Fontaine",
+        "materialId": 104344
+      },
+      {
+        "name": "Contention",
+        "city": "Natlan",
+        "materialId": 104347
+      },
+      {
+        "name": "Kindling",
+        "city": "Natlan",
+        "materialId": 104350
+      },
+      {
+        "name": "Conflict",
+        "city": "Natlan",
+        "materialId": 104353
+      }
+    ]
+  }
+}

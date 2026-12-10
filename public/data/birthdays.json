@@ -1,0 +1,1182 @@
+[
+  {
+    "id": 10000075,
+    "name": "Wanderer",
+    "icon": "UI_AvatarIcon_Wanderer",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 1,
+    "day": 3,
+    "line": "Give me your hand. Heh, there's no need to be nervous. I'm just taking you to a vantage point.\\nHow is it? The scenery here should be quite breathtaking. There's no need to thank me — I see little point in it."
+  },
+  {
+    "id": 10000124,
+    "name": "Jahoda",
+    "icon": "UI_AvatarIcon_Jahoda",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 1,
+    "day": 5,
+    "line": ""
+  },
+  {
+    "id": 10000108,
+    "name": "Lan Yan",
+    "icon": "UI_AvatarIcon_Lanyan",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 1,
+    "day": 6,
+    "line": "#In my family, we always give silver accessories as birthday gifts. So, here, these two figures are for you. The one with the silver swallow on the head is me, and {M#the one with the small silver sword is you}{F#the one with the silver flower is you}. Hehe, looks just like us, right?\\nI infused the rattan strands with incense, so hanging them on your knapsack should repel insects. Oh, and I designed the silver accessories, too. The silversmith polished them once, and I made sure to smooth out the edges a second time, so you don't have to worry about cutting yourself.\\nWell, happy birthday, {NICKNAME}! May luck always be on your side!"
+  },
+  {
+    "id": 10000050,
+    "name": "Thoma",
+    "icon": "UI_AvatarIcon_Tohma",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 1,
+    "day": 9,
+    "line": "Quick, come with me! I remembered it's your birthday, obviously, so I thought I'd throw you a proper party. There's food, there's drinks, and I invited a whole bunch of your friends, too. Hey, this is your birthday we're talking about! I wasn't about to let you spend it all alone!"
+  },
+  {
+    "id": 10000090,
+    "name": "Chevreuse",
+    "icon": "UI_AvatarIcon_Chevreuse",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 1,
+    "day": 10,
+    "line": "Happy Birthday! Ahem... At attention! Chin up, shoulders back! Let's take your measurements... I want to commission a smaller, more portable musket and holster for you...\\nOkay, at ease. While the musket is being commissioned, you need to log some hours at the shooting range first. No time like the present! Follow me!"
+  },
+  {
+    "id": 10000133,
+    "name": "Marionette New",
+    "icon": "UI_AvatarIcon_MarionetteNew",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 1,
+    "day": 13,
+    "line": ""
+  },
+  {
+    "id": 10000125,
+    "name": "Columbina",
+    "icon": "UI_AvatarIcon_Columbina",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 1,
+    "day": 14,
+    "line": ""
+  },
+  {
+    "id": 10000039,
+    "name": "Diona",
+    "icon": "UI_AvatarIcon_Diona",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 1,
+    "day": 18,
+    "line": "Here you go — fried fish with my special sauce! ...Relax, I didn't add anything strange! My cooking is actually really good when I want it to be — stop talking and try it already! Hmph... that's better... Oh, and uh, happy birthday."
+  },
+  {
+    "id": 10000107,
+    "name": "Citlali",
+    "icon": "UI_AvatarIcon_Citlali",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 1,
+    "day": 20,
+    "line": "Happy birthday! Honestly, I don't know what to get you. There are no inauspicious stars in your path. Whether in regard to love, battle, or your future endeavors, your prospects seem great. A Mictlan-style blessing won't do much for you. I thought about getting you a copy of \"Flowers for Princess Fischl\" to get you hooked on light novels, but it seems like someone owns more books from Yae Publishing House than me... Ahh, what to do... what to do?"
+  },
+  {
+    "id": 10000061,
+    "name": "Kirara",
+    "icon": "UI_AvatarIcon_Momoka",
+    "rarity": 4,
+    "element": "Dendro",
+    "month": 1,
+    "day": 22,
+    "line": "Happy birthday! It doesn't matter if you're a human or a youkai, coming into this world is always worth celebrating! If you want, I can take you to the place I grew up in. It's not bustling with people, and it's not all that interesting, but it always makes me feel relaxed. Oh, and I'll let you sleep inside my favorite box, too! Having a nap inside it always feels great!"
+  },
+  {
+    "id": 10000045,
+    "name": "Rosaria",
+    "icon": "UI_AvatarIcon_Rosaria",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 1,
+    "day": 24,
+    "line": "Today's your birthday, so if you have any dirty work that needs taking care of, I can give you a hand... Just don't tell anybody, got it?"
+  },
+  {
+    "id": 10000084,
+    "name": "Lyney",
+    "icon": "UI_AvatarIcon_Liney",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 2,
+    "day": 2,
+    "line": "I have a feather here, just an ordinary feather... Go ahead, you can hold it and see for yourself. Ready? And... boom! It was a party popper all along. Happy Birthday! See this? I caught one of the paper streamers floating down. Now, make a wish and picture a birthday gift in your mind's eye as I light it. Three... two... one... Great! Verrry good, I know exactly what you were thinking now. The last step, put your hand inside my hat... Well? Is it the gift you wanted?"
+  },
+  {
+    "id": 10000083,
+    "name": "Lynette",
+    "icon": "UI_AvatarIcon_Linette",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 2,
+    "day": 2,
+    "line": "Happy Birthday! Let me give you this card... it's not a greeting card, so of course nothing's written on it. Write down what kind of present you want, place it in my hat, and no matter what it might be, you'll get it."
+  },
+  {
+    "id": 10000148,
+    "name": "Alyosha",
+    "icon": "UI_AvatarIcon_Alyosha",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 2,
+    "day": 9,
+    "line": ""
+  },
+  {
+    "id": 10000078,
+    "name": "Alhaitham",
+    "icon": "UI_AvatarIcon_Alhatham",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 2,
+    "day": 11,
+    "line": "Happy birthday. I've always thought people are a little too enthusiastic about celebrating the day they were born. Wouldn't it be better to apply all that enthusiasm towards their daily lives and improve their standards of living? But you seem to have done well for yourself. I didn't know what kind of gift to get, so I'll just set up a special application channel, reserved for your submissions alone."
+  },
+  {
+    "id": 10000024,
+    "name": "Beidou",
+    "icon": "UI_AvatarIcon_Beidou",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 2,
+    "day": 14,
+    "line": "Come, board my ship. I've gathered the crew. The food and drink are all prepared. Today is your birthday, so you are the captain. Haha, so: where should we set sail?"
+  },
+  {
+    "id": 10000128,
+    "name": "Varka",
+    "icon": "UI_AvatarIcon_Varka",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 2,
+    "day": 17,
+    "line": ""
+  },
+  {
+    "id": 10000150,
+    "name": "Odette",
+    "icon": "UI_AvatarIcon_Odette",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 2,
+    "day": 20,
+    "line": ""
+  },
+  {
+    "id": 10000054,
+    "name": "Sangonomiya Kokomi",
+    "icon": "UI_AvatarIcon_Kokomi",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 2,
+    "day": 22,
+    "line": "Happy birthday! So, what are your plans for the day? Oh, why don't we celebrate on Watatsumi Island? First, I'll take you out at daybreak to see the sunrise, then we can go diving during the heat of the day. In the evening, we can go for a stroll around Sangonomiya Shrine. If it rains, we'll find somewhere cozy to hide out with a few strategy books, and try to bake a cake together! In any case, no need to plan anything, the grand strategist has everything thought out for you!"
+  },
+  {
+    "id": 10000032,
+    "name": "Bennett",
+    "icon": "UI_AvatarIcon_Bennett",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 2,
+    "day": 29,
+    "line": "Happy birthday! Best of luck in the year ahead. Don't worry, bad luck isn't contagious! As long as I'm around, it'll be drawn to me and not you, so you're safe."
+  },
+  {
+    "id": 10000119,
+    "name": "Lauma",
+    "icon": "UI_AvatarIcon_Lauma",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 3,
+    "day": 1,
+    "line": ""
+  },
+  {
+    "id": 10000035,
+    "name": "Qiqi",
+    "icon": "UI_AvatarIcon_Qiqi",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 3,
+    "day": 3,
+    "line": "Many happy returns. Here is a bag of herbal medicine for you. You must be very surprised that I remembered? Let me explain. Last time you told me, I wrote your birthday down on a piece of paper. If I look at something once a day, it eventually goes into my long-term memory, and it will stay there forever."
+  },
+  {
+    "id": 10000077,
+    "name": "Yaoyao",
+    "icon": "UI_AvatarIcon_Yaoyao",
+    "rarity": 4,
+    "element": "Dendro",
+    "month": 3,
+    "day": 6,
+    "line": "This is the day of your birth, and as is tradition, this calls for a bowl of longevity noodles. I got Xiangling to teach me how to make it, and I managed to put all the noodles in the water without breaking a single one! I also put a big plump egg in there, hee-hee! Come on, let's go, you've got to eat it before it goes cold. Wishing you a happy, healthy birthday and a long and prosperous life."
+  },
+  {
+    "id": 10000063,
+    "name": "Shenhe",
+    "icon": "UI_AvatarIcon_Shenhe",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 3,
+    "day": 10,
+    "line": "I've been told that birthdays are important occasions for most people. They give presents to celebrate the anniversary of the other person's birth. Material possessions aren't really my thing, but... The view of the starry night sky in the mountains is the most beautiful thing I've ever seen in my life. I've frozen this lake and turned it into a mirror, so you can appreciate the reflection of the fleeting clouds and distant stars right up close. This is my way of celebrating your birthday... Hope you like it."
+  },
+  {
+    "id": 10000103,
+    "name": "Xilonen",
+    "icon": "UI_AvatarIcon_Xilonen",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 3,
+    "day": 13,
+    "line": "Happy Birthday. Here, this universal multi-tool set is yours to keep. It has a variety of drills and hammers, as well as three hand saws and five special-shaped prybars, which should come in handy for you in the wild. Oh, and there is also a set of ropes made from woven leather and metal wire. They should be strong enough to lift even a fully-grown Tepetlisaur. Do you know how to tie knots? If not, I can teach now. Here, watch... First, hold the rope like this, then loop it around..."
+  },
+  {
+    "id": 10000003,
+    "name": "Jean",
+    "icon": "UI_AvatarIcon_Qin",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 3,
+    "day": 14,
+    "line": "Today is a day worth celebrating. If you must ask why, well, let me remind you that today is when you, the one who is blessed by the wind, came into the world. Since this is your birthday, I'll allow you to take it easy.\\nAhem... ♪Happy birthday to you...♪\\nUh... Please forgive my presumptuousness. I hope this gift is to your liking."
+  },
+  {
+    "id": 10000123,
+    "name": "Durin",
+    "icon": "UI_AvatarIcon_Durin",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 3,
+    "day": 14,
+    "line": ""
+  },
+  {
+    "id": 10000109,
+    "name": "Yumemizuki Mizuki",
+    "icon": "UI_AvatarIcon_Mizuki",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 3,
+    "day": 16,
+    "line": "Today is a very special day for the both of us. Meeting you has given me the chance to witness a wondrous world of endless dreams... So, why don't we celebrate this occasion with a dreamscape for just the two of us? Of course, we'll need to build it from the ground up. So, tell me what you'd like to see..."
+  },
+  {
+    "id": 10000034,
+    "name": "Noelle",
+    "icon": "UI_AvatarIcon_Noel",
+    "rarity": 4,
+    "element": "Geo",
+    "month": 3,
+    "day": 21,
+    "line": "Since you're always so busy adventuring, there must be so many little things you never get round to, surely? Well, you need not worry about them adding up, because today, I am all yours — your exclusive maid for the entire day! Just leave it all to me! ...Also, I'd like to take this opportunity to wish you a very happy birthday!"
+  },
+  {
+    "id": 10000113,
+    "name": "Ifa",
+    "icon": "UI_AvatarIcon_Ifa",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 3,
+    "day": 23,
+    "line": ""
+  },
+  {
+    "id": 10000066,
+    "name": "Kamisato Ayato",
+    "icon": "UI_AvatarIcon_Ayato",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 3,
+    "day": 26,
+    "line": "Happy Birthday! Now, how would you like to be Yashiro Commissioner for a day, hmm? All the work has been handled already, so you can focus on simply enjoying the feeling of having an enormous amount of executive power at your fingertips. Don't worry, the retainers won't dare question it, I'll be with you the entire time, hehe."
+  },
+  {
+    "id": 10000095,
+    "name": "Sigewinne",
+    "icon": "UI_AvatarIcon_Sigewinne",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 3,
+    "day": 30,
+    "line": "Happy Birthday! From what I've observed, you're always going from one place to the next. So, I made a special skincare set just for you that's portable and practical. Come on, lay down and close your eyes, I'll show you how to use it. First, I'm gonna apply a wet compress to your face — but you can just splash some water on there if you're ever in a hurry... Next, we squeeze out a small amount of foam cleanser, gently massaging it in with a circular motion, following the muscle, before rinsing and drying... And lastly, we apply some moisturizer with Tidalga extract... And, we're done! You look radiant, and now it's time for lovely little you to go and enjoy your special day to the fullest!"
+  },
+  {
+    "id": 10000116,
+    "name": "Ineffa",
+    "icon": "UI_AvatarIcon_Ineffa",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 4,
+    "day": 2,
+    "line": ""
+  },
+  {
+    "id": 10000129,
+    "name": "Lohen",
+    "icon": "UI_AvatarIcon_Lohen",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 4,
+    "day": 3,
+    "line": ""
+  },
+  {
+    "id": 10000062,
+    "name": "Aloy",
+    "icon": "UI_AvatarIcon_Aloy",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 4,
+    "day": 4,
+    "line": "Never put much stock in birthdays. Where I come from, it's a time to celebrate your mother, not yourself. Even so, I wish you a, uh... happy day."
+  },
+  {
+    "id": 10000079,
+    "name": "Dehya",
+    "icon": "UI_AvatarIcon_Dehya",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 4,
+    "day": 7,
+    "line": "Happy Birthday! Reach into your pocket, your present's already in there. How'd I do it? Hehe, just a little trick of the trade. Anyway, more importantly, I've booked us a real feast at Lambad's Tavern, so let's get ourselves over there! ...Huh? Oh, don't worry, I didn't invite any of the other mercs. Nah, that rowdy bunch is always getting into arguments — not the kind of people you'd want at a birthday celebration. It'll just be me and you, like it should be... Ahem, c'mon, c'mon, let's go."
+  },
+  {
+    "id": 10000088,
+    "name": "Charlotte",
+    "icon": "UI_AvatarIcon_Charlotte",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 4,
+    "day": 10,
+    "line": "Happy Birthday! Did you read today's Steambird yet? I put a birthday greeting in there for you, hehe... Wait, you still haven't bought a copy? No problem, I picked one up before leaving the office. Look — here it is! I fought pretty hard to get it on this page."
+  },
+  {
+    "id": 10000093,
+    "name": "Xianyun",
+    "icon": "UI_AvatarIcon_Liuyun",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 4,
+    "day": 11,
+    "line": "Here, open this wooden box. It's a miniature mechanical person for your recreational enjoyment. Try playing with it. Observe — if you clap the hands like this, the lotus petals open, the colored lights turn on one set at a time, and then a melody plays. It is that birthday tune that the young and hip of this generation enjoy so much. Certain to add a touch of merriment and levity to your birthday feast... Have a wonderful day."
+  },
+  {
+    "id": 10000026,
+    "name": "Xiao",
+    "icon": "UI_AvatarIcon_Xiao",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 4,
+    "day": 17,
+    "line": "This mortal concept of commemorating the day of your birth really is redundant. Ahem. Wait. Uhh, have this. It's a butterfly I made from leaves.\\nOkay. Take it. It's an adepti amulet — it staves off evil."
+  },
+  {
+    "id": 10000060,
+    "name": "Yelan",
+    "icon": "UI_AvatarIcon_Yelan",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 4,
+    "day": 20,
+    "line": "If I was to tell you that maybe you shouldn't celebrate too hard today, because you'll let your guard down, and someone out there might just be waiting for that moment to make their move on you... it probably wouldn't go down very well. So, relax and take it easy today. Oh, and you should stop by the Yanshang Teahouse — I whipped up some treats especially for you. Not sweet ones, of course. Just the tiniest little hint of chili."
+  },
+  {
+    "id": 10000100,
+    "name": "Kachina",
+    "icon": "UI_AvatarIcon_Kachina",
+    "rarity": 4,
+    "element": "Geo",
+    "month": 4,
+    "day": 22,
+    "line": "Happy birthday! This is for you. It's a pika carved from Iridescent Opal. Iridescent Opal's quite warm to the touch, but it doesn't really stand out, so it's easy to miss it underground. The more you carry it with you, though, the shinier it gets! It's one of my favorite gems, so I hope you'll like it too."
+  },
+  {
+    "id": 10000082,
+    "name": "Baizhu",
+    "icon": "UI_AvatarIcon_Baizhuer",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 4,
+    "day": 25,
+    "line": "Changsheng: Sss. Refresh my memory, Baizhu. How do we say that again...?\\nBaizhu: Hehe. You mean how to wish someone a happy birthday?\\nChangsheng: Yes, precisely!\\nBaizhu: I hope that this day will be one filled with joy every year, and that you would always keep these times near. Happy Birthday, Traveler!\\nChangsheng: Hey, so what should I say now? Let me think... Um, uh... *sigh* I can't think of anything. I sincerely wish you a happy birthday, too.\\nChangsheng: What are you laughing at? People are so bothersome, with more traditions and twists than even a snake."
+  },
+  {
+    "id": 10000016,
+    "name": "Diluc",
+    "icon": "UI_AvatarIcon_Diluc",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 4,
+    "day": 30,
+    "line": "Happy birthday. This is an important day for you. So tell me, what is it you wish for? If it is within my power to bestow it upon you, I will give it my consideration."
+  },
+  {
+    "id": 10000072,
+    "name": "Candace",
+    "icon": "UI_AvatarIcon_Candace",
+    "rarity": 4,
+    "element": "Hydro",
+    "month": 5,
+    "day": 3,
+    "line": "Happy birthday! It's amazing to think that you were born on this day, years ago in the past. Do you have a birthday wish? If it involves going somewhere dangerous, let me join you — I'll be your guard. Or if you're looking to rest and revitalize, come to Aaru Village, and I'll serve you the finest meats and drinks we have."
+  },
+  {
+    "id": 10000067,
+    "name": "Collei",
+    "icon": "UI_AvatarIcon_Collei",
+    "rarity": 4,
+    "element": "Dendro",
+    "month": 5,
+    "day": 8,
+    "line": "Uh, H—Happy Birthday! Here's the cake I made for you, and here are the candles, so yeah... Amber said in her letter that this would do the job... Oh! And, and here's the gift I got for you!\\n...I'm sorry, I don't have much experience arranging birthday parties. I have no idea if you'll like it... Aah, I'm getting all flustered now. If anything's not how you like it, please say, and I'll make absolutely sure to plan a nicer birthday celebration for you next year!"
+  },
+  {
+    "id": 10000122,
+    "name": "Nefer",
+    "icon": "UI_AvatarIcon_Nefer",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 5,
+    "day": 9,
+    "line": ""
+  },
+  {
+    "id": 10000126,
+    "name": "Zibai",
+    "icon": "UI_AvatarIcon_Zibai",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 5,
+    "day": 15,
+    "line": ""
+  },
+  {
+    "id": 10000055,
+    "name": "Gorou",
+    "icon": "UI_AvatarIcon_Gorou",
+    "rarity": 4,
+    "element": "Geo",
+    "month": 5,
+    "day": 18,
+    "line": "Today's a momentous occasion, your birthday! Allow me to arrange all the celebrations for you! We can make a bonfire on the beach and catch some fresh fish and crabs. I'll personally prepare a morale-boosting meal that would make even the highest-ranking generals jealous."
+  },
+  {
+    "id": 10000064,
+    "name": "Yun Jin",
+    "icon": "UI_AvatarIcon_Yunjin",
+    "rarity": 4,
+    "element": "Geo",
+    "month": 5,
+    "day": 21,
+    "line": "Oh, so today's your birthday? Well, I wouldn't know how to throw you a feast if I tried... so how about I sing you a song? For you alone, an audience of one. So... what song would you like to hear me sing? The choice is yours."
+  },
+  {
+    "id": 10000130,
+    "name": "Linnea",
+    "icon": "UI_AvatarIcon_Linnea",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 5,
+    "day": 23,
+    "line": ""
+  },
+  {
+    "id": 10000115,
+    "name": "Dahlia",
+    "icon": "UI_AvatarIcon_Dahlia",
+    "rarity": 4,
+    "element": "Hydro",
+    "month": 5,
+    "day": 25,
+    "line": ""
+  },
+  {
+    "id": 10000031,
+    "name": "Fischl",
+    "icon": "UI_AvatarIcon_Fischl",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 5,
+    "day": 27,
+    "line": "Fischl: Well! If today is truly the anniversary of your birth, it shan't do for me not to mark the occasion. You have my full attention. Speak! Speak to me of your wishes, that which you most desire to fulfill during your fleeting and harsh existence in this wretched world. Whatever that wish may be. Even if, perchance—\\nOz: She means, \"Happy Birthday, and if you want, she can—\"\\nFischl: Silence, Oz."
+  },
+  {
+    "id": 10000097,
+    "name": "Sethos",
+    "icon": "UI_AvatarIcon_Sethos",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 5,
+    "day": 31,
+    "line": "You know, your hair would look amazing if it was done up in a desert-dweller style... How about kicking off the next year of your life with a new hairdo, huh? If you're up for it, just leave it to me. You'll look glamorous, I promise you."
+  },
+  {
+    "id": 10000057,
+    "name": "Arataki Itto",
+    "icon": "UI_AvatarIcon_Itto",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 6,
+    "day": 1,
+    "line": "Today's an important day. I had to send the gang away, otherwise they'd be accusing me of favoritism. Here, take a look at this. I got you the greatest birthday gift combo ever! One top-grade Onikabuto — I'll have you know it took me three whole days and nights to catch this bad boy — one out-of-print collectible trading card that took me 300 rounds to get my hands on, and finally, a birthday song performance performed personally by yours truly! Happy Birthday to you, Happy Birthday to you, Happy Biiiirthday dear Traveler, Happy Birthday to youuuu!"
+  },
+  {
+    "id": 10000112,
+    "name": "Escoffier",
+    "icon": "UI_AvatarIcon_Escoffier",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 6,
+    "day": 8,
+    "line": ""
+  },
+  {
+    "id": 10000006,
+    "name": "Lisa",
+    "icon": "UI_AvatarIcon_Lisa",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 6,
+    "day": 9,
+    "line": "Here, take this amulet, it will bring you good luck. It's my birthday gift to you. I spent a long time making it, so don't lose it now!"
+  },
+  {
+    "id": 10000022,
+    "name": "Venti",
+    "icon": "UI_AvatarIcon_Venti",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 6,
+    "day": 16,
+    "line": "Someone once told me you're supposed to eat a cake on your birthday... Tada! Here's your birthday cake — it's apple-flavored! And here's a spoon. The cake didn't rise properly in the oven... That's why it looks more akin to an apple pie... Ugh, baking is really quite complicated!"
+  },
+  {
+    "id": 10000049,
+    "name": "Yoimiya",
+    "icon": "UI_AvatarIcon_Yoimiya",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 6,
+    "day": 21,
+    "line": "Birthdays are never occasions for yourself alone. Those who send you cakes, light candles, applaud, and cheer... They are all truly thankful that you were born into this world. That's why it must be a lively occasion, so that everyone can get their chance to thank you! Well then — happy birthday! Are you ready? I'm about to ignite the fireworks!"
+  },
+  {
+    "id": 10000071,
+    "name": "Cyno",
+    "icon": "UI_AvatarIcon_Cyno",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 6,
+    "day": 23,
+    "line": "Ahem... I'd like to wish you a happy birthday. Though I don't have much experience with celebrations, once I realized your birthday was coming, I decided to make some preparations. First, I have this deck for you that I worked on for a few days, I think it'll really suit your style. Also, I adjusted my schedule to open up some time, so is there anywhere you'd like to go? I'd be happy to accompany you. A birthday only lasts a day, but you should take the chance to really enjoy it. Just make sure we can be back within three days."
+  },
+  {
+    "id": 10000052,
+    "name": "Raiden Shogun",
+    "icon": "UI_AvatarIcon_Shougun",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 6,
+    "day": 26,
+    "line": "Happy birthday! Let's celebrate together and make it a moment to remember for the whole year until your next birthday celebration, and so on and so forth. Then, you shall have an eternity of happiness."
+  },
+  {
+    "id": 10000058,
+    "name": "Yae Miko",
+    "icon": "UI_AvatarIcon_Yae",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 6,
+    "day": 27,
+    "line": ""
+  },
+  {
+    "id": 10000014,
+    "name": "Barbara",
+    "icon": "UI_AvatarIcon_Barbara",
+    "rarity": 4,
+    "element": "Hydro",
+    "month": 7,
+    "day": 5,
+    "line": "Here you go! This is the gift I got for your birthday, along with my exclusive autograph! Hehe, when my next song comes out, I'll make sure you're the first one to hear it! Happy birthday!"
+  },
+  {
+    "id": 10000081,
+    "name": "Kaveh",
+    "icon": "UI_AvatarIcon_Kaveh",
+    "rarity": 4,
+    "element": "Dendro",
+    "month": 7,
+    "day": 9,
+    "line": "Is it your birthday today? Well, congratulations! Birthdays are important days, and it's also one of those days in the year that gets you thinking about your family. However you spend today, I hope it makes you happy."
+  },
+  {
+    "id": 10000056,
+    "name": "Kujou Sara",
+    "icon": "UI_AvatarIcon_Sara",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 7,
+    "day": 14,
+    "line": "Excellent timing. I will dispense with the formalities and get straight to the point — do you have a birthday wish? Providing that it does not conflict with the Almighty Shogun's grand cause, I will make every effort to see it come to fruition. To show that I am being completely serious, I will allow you to make not one, but five birthday wishes."
+  },
+  {
+    "id": 10000046,
+    "name": "Hu Tao",
+    "icon": "UI_AvatarIcon_Hutao",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 7,
+    "day": 15,
+    "line": "Tonight the stars are dazzling and the moon majestic, it must be a special day... But just what day could it be... Haha, I know, I know! It's your birthday! It really is a great day."
+  },
+  {
+    "id": 10000033,
+    "name": "Tartaglia",
+    "icon": "UI_AvatarIcon_Tartaglia",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 7,
+    "day": 20,
+    "line": "Happy birthday, comrade! Anyone you need knocked off their perch today? Let me know. I'll happily oblige..."
+  },
+  {
+    "id": 10000059,
+    "name": "Shikanoin Heizou",
+    "icon": "UI_AvatarIcon_Heizo",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 7,
+    "day": 24,
+    "line": "After I learned that today was your birthday, there was a brief moment when I really wanted to take you to a locked room chock-full of mechanisms and gifts, where you could only get out by solving all the puzzles... Hehe, it's actually really fun! You know, of course I wouldn't do anything like that unless I was sure you'd actually enjoy it. Here, come with me. There's this beautiful scenic spot I've gotta show you before the sun goes down."
+  },
+  {
+    "id": 10000029,
+    "name": "Klee",
+    "icon": "UI_AvatarIcon_Klee",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 7,
+    "day": 27,
+    "line": "♪Happy birthday to you, happy birthday to you, happy birthday dear Traveler, happy birthday to you!♪ You're older than me right? That means you've had way more birthdays than me... I'm sooo jealous!"
+  },
+  {
+    "id": 10000065,
+    "name": "Kuki Shinobu",
+    "icon": "UI_AvatarIcon_Shinobu",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 7,
+    "day": 27,
+    "line": "Happy birthday! Here, take this special dart made from Naku Weed. Be careful, yep, that's the way to hold it... Make sure you predict the trajectory before you throw it... Hehe, I'm happy that you like it. Oh, don't treat it like a toy, it's still quite dangerous. If you want to practice a little more, I can teach you."
+  },
+  {
+    "id": 10000048,
+    "name": "Yanfei",
+    "icon": "UI_AvatarIcon_Feiyan",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 7,
+    "day": 28,
+    "line": "Happy birthday! Here, this is for you. I've collated legislation from all the nations — you're planning to go traveling, right? It will serve you well to familiarize yourself with the law of the different lands.\\nDon't study too hard mind you, or else... I won't be of any use to you."
+  },
+  {
+    "id": 10000102,
+    "name": "Mualani",
+    "icon": "UI_AvatarIcon_Mualani",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 8,
+    "day": 3,
+    "line": "#Happy birthday! Don't open your gifts just yet. I picked this restaurant just for you, it's the most popular one around... I bet you've already gotten loads of well-wishes from your friends, but what if I told you even more people from your journey wanted to help you celebrate? What do you think?\\nHehe! C'mon, have a seat and let's bring on the birthday wishes! Ahem... Excuse me, everyone! Your attention, please! Today is my friend's birthday! A noble and formidable hero who's defeated ferocious beasts and healed countless souls! C'mon, let's give {M#him}{F#her} our warmest birthday wishes! Alright, you guys over there, say it with me, \"Here's to good fortune on your adventures!\" Great! And you guys over there... \"Here's to success in battle!\" Perfect! Finally, all together, now... Happy birthday, {NICKNAME}! Here's to good luck, good health, and much happiness!"
+  },
+  {
+    "id": 10000110,
+    "name": "Iansan",
+    "icon": "UI_AvatarIcon_Iansan",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 8,
+    "day": 8,
+    "line": ""
+  },
+  {
+    "id": 10000021,
+    "name": "Amber",
+    "icon": "UI_AvatarIcon_Ambor",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 8,
+    "day": 10,
+    "line": "Hey, happy birthday! Here, I have a gift for you: an exclusive, custom-made version of Baron Bunny that I sewed for you myself. Uh... don't worry, \"custom-made\" means that it won't explode!"
+  },
+  {
+    "id": 10000080,
+    "name": "Mika",
+    "icon": "UI_AvatarIcon_Mika",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 8,
+    "day": 11,
+    "line": "Oh, what should we do for an occasion like this? Hmm... Today is your most special day, so we should really live it up! I've prepared \"A Tour of Mondstadt's Most Stunning Spots.\" It contains information on lots of beautiful locations that are hardly known to anyone else. I wish you happiness every day until this day arrives again next year."
+  },
+  {
+    "id": 10000091,
+    "name": "Navia",
+    "icon": "UI_AvatarIcon_Navia",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 8,
+    "day": 16,
+    "line": "Do you believe that wishes can come true? You know, like when you toss a coin into a fountain for good luck? As long as you throw enough coins in, one of your wishes is sure to come true, right?\\nWell anyway, today's your birthday, so I'm not leaving anything to chance — I've got a whole bag of Mora here dedicated to making your birthday wish come true. Whatever you want, I'll do everything in my power to make it happen!"
+  },
+  {
+    "id": 10000094,
+    "name": "Chiori",
+    "icon": "UI_AvatarIcon_Chiori",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 8,
+    "day": 17,
+    "line": "Yeah, yeah... Happy birthday, or whatever. Just tell me if there's a gift you like — I can't be bothered to try and guess what you want. Hm? Too direct? Alright then, why don't you grab Navia, Kirara, and the others, and maybe a few of your friends as well. We can have a party tonight at my place. I'll take some notes on the gifts that the others have prepared for you, and make you an accessory right then and there. Ten thousand mora that you'd like it. Haha, call it the confidence of the owner of Chioriya Boutique."
+  },
+  {
+    "id": 10000076,
+    "name": "Faruzan",
+    "icon": "UI_AvatarIcon_Faruzan",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 8,
+    "day": 20,
+    "line": "Happy birthday! Here's a small toy for you. It's an assembly of a number of miniature puzzle mechanisms — you can find a button and lever here, as well as a roller to the side. Just play with it however you want, and I'll take care of it if it breaks. Hmph, and don't think I'm treating you like a child. Everyone, regardless of age, could use a moment of happiness and relaxation."
+  },
+  {
+    "id": 10000096,
+    "name": "Arlecchino",
+    "icon": "UI_AvatarIcon_Arlecchino",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 8,
+    "day": 22,
+    "line": "This memo states that today is your birthday. Is that true? Birthdays should be lively occasions. It's always nice to have an excuse to set formal matters aside every now and then, whether it's for the purpose of celebrating yourself or others. Come. I've prepared a feast for you at the House of the Hearth. Let's not keep the children waiting."
+  },
+  {
+    "id": 10000027,
+    "name": "Ningguang",
+    "icon": "UI_AvatarIcon_Ningguang",
+    "rarity": 4,
+    "element": "Geo",
+    "month": 8,
+    "day": 26,
+    "line": "#{M#These are some of Liyue's finest brocades, woven from Silk Flowers. This one is for you, and this one... I hope that someday soon, you will be able to give it to your sister, and I hope that she'll like it. I wish you both a happy birthday.}{F#This is one of Liyue's finest brocades, woven from Silk Flowers. You can use it to have some clothing made, and have a happy birthday.}"
+  },
+  {
+    "id": 10000106,
+    "name": "Mavuika",
+    "icon": "UI_AvatarIcon_Mavuika",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 8,
+    "day": 28,
+    "line": "#Starting from today, you should write down all your accomplishments on a piece of paper. Then, when you take it out on your next birthday, you'll have a gift from yourself! That way, you'll never forget how amazing you are. Happy Birthday, {NICKNAME}."
+  },
+  {
+    "id": 10000041,
+    "name": "Mona",
+    "icon": "UI_AvatarIcon_Mona",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 8,
+    "day": 31,
+    "line": "Happy Birthday. Here's my gift to you — it's a bag containing some words of advice that may help you through tough patches. ...No, don't open it yet. During the year ahead, this bag will open itself when the right time comes."
+  },
+  {
+    "id": 10000036,
+    "name": "Chongyun",
+    "icon": "UI_AvatarIcon_Chongyun",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 9,
+    "day": 7,
+    "line": "On the anniversary of your birth, please accept this gift of a flower, made of ice crystals. I carved it myself. If you ever encounter an evil spirit, cast this toward it — the spell I have cast upon it will immediately come into effect and hopefully get you out alive. Also... Happy birthday."
+  },
+  {
+    "id": 10000020,
+    "name": "Razor",
+    "icon": "UI_AvatarIcon_Razor",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 9,
+    "day": 9,
+    "line": "Today is your day. You were born on this day, many moons ago. I want to make you happy today. Can we eat meat together?"
+  },
+  {
+    "id": 10000038,
+    "name": "Albedo",
+    "icon": "UI_AvatarIcon_Albedo",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 9,
+    "day": 13,
+    "line": "Happy birthday. You look especially happy, would you mind if I sketched you? The capacity of our brains is limited, so we are bound to forget things. But when an image is transferred onto paper or canvas, the sketch becomes an extension of our memory. We can remember that past feeling when we later look at the sketch."
+  },
+  {
+    "id": 10000098,
+    "name": "Clorinde",
+    "icon": "UI_AvatarIcon_Clorinde",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 9,
+    "day": 20,
+    "line": "#Happy Birthday. I have a gift for you — it's a short-sword necklace that I made myself.\\nIn the Marechaussee Hunters' tradition, on a new member's first birthday as a hunter, {M#his}{F#her} mentor will make {M#him}{F#her} a short-sword necklace with {M#his}{F#her} name engraved, to be worn with the sword hanging over the chest. This is to symbolize interrogating {M#his}{F#her} own heart at swordpoint: Will I tread the path of treachery, is there doubt in my heart, or am I resolved to eradicate all evil?\\nThough you're not a Marechaussee Hunter, I believe that you're committed, like I am, to fighting the good fight.\\nWhy a sword, and not a musket? Because guns can misfire. Also, there's something a little inelegant about interrogating your heart at gunpoint."
+  },
+  {
+    "id": 10000121,
+    "name": "Aino",
+    "icon": "UI_AvatarIcon_Aino",
+    "rarity": 4,
+    "element": "Hydro",
+    "month": 9,
+    "day": 21,
+    "line": ""
+  },
+  {
+    "id": 10000099,
+    "name": "Emilie",
+    "icon": "UI_AvatarIcon_Emilie",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 9,
+    "day": 22,
+    "line": "Happy birthday! I know perfume preferences are extremely personal, but I took the liberty of choosing one I think you'll like. It's one of my own creations, actually, but it's not available to purchase yet.\\nI tried to combine the floral and fruity notes found in nature around this time of year. I was going for more of a subtle scent. Anyway, I hope it brings you a little peace and comfort whenever you wear it."
+  },
+  {
+    "id": 10000085,
+    "name": "Freminet",
+    "icon": "UI_AvatarIcon_Freminet",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 9,
+    "day": 24,
+    "line": "Would you be willing to come with me somewhere? There's this place I know where the scenery is spectacular. I think it's even more magical than a fantasy novel. I have a secret hideout there, and I keep some glowing sea creatures as pets... I just want to give you a birthday experience like you've never had before, and then give you my birthday wishes... Will you give me the chance to do that?"
+  },
+  {
+    "id": 10000002,
+    "name": "Kamisato Ayaka",
+    "icon": "UI_AvatarIcon_Ayaka",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 9,
+    "day": 28,
+    "line": "Come with me! We're not going far away — I promise it won't delay you too much.\\nI managed to find out when your birthday was well in advance, so I could prepare in good time. Hopefully this wasn't assuming too much, but I guessed you might prefer this to an expensive gift.\\nIn honor of your birthday, please allow me to perform a fan dance for you."
+  },
+  {
+    "id": 10000131,
+    "name": "Nicole",
+    "icon": "UI_AvatarIcon_Nicole",
+    "rarity": 5,
+    "element": "Pyro",
+    "month": 9,
+    "day": 29,
+    "line": ""
+  },
+  {
+    "id": 10000025,
+    "name": "Xingqiu",
+    "icon": "UI_AvatarIcon_Xingqiu",
+    "rarity": 4,
+    "element": "Hydro",
+    "month": 10,
+    "day": 9,
+    "line": ""
+  },
+  {
+    "id": 10000089,
+    "name": "Furina",
+    "icon": "UI_AvatarIcon_Furina",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 10,
+    "day": 13,
+    "line": "Happy Birthday! Here, please take this ticket as your gift. It's a VIP seat to see Happy Day, just don't forget to show up to the performance! Hmm? What's \"Happy Day\"? *sigh* Well, I wanted to keep it a surprise... But it's an opera that I've rehearsed personally. It's about a big group of people that gather together to celebrate a certain very important person. You understand now, right? Just don't forget to come!"
+  },
+  {
+    "id": 10000105,
+    "name": "Ororon",
+    "icon": "UI_AvatarIcon_Olorun",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 10,
+    "day": 14,
+    "line": "In Natlan, we believe a person's birthday decides their fate. Sharing a birthday with a great hero means being blessed with their protection and inheriting their character.\\nI'm not sure the people out there who share your birthday know how lucky they are... Happy Birthday."
+  },
+  {
+    "id": 10000044,
+    "name": "Xinyan",
+    "icon": "UI_AvatarIcon_Xinyan",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 10,
+    "day": 16,
+    "line": "Happy birthday! I made some embroidery especially for you. Check it out — I sewed both our images on in the style of Fontaine's dolls. Pretty cute, eh? ...Why are you looking at me like that? Wh—What, it's not that weird that I can do embroidery!"
+  },
+  {
+    "id": 10000053,
+    "name": "Sayu",
+    "icon": "UI_AvatarIcon_Sayu",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 10,
+    "day": 19,
+    "line": "Wanna learn some ninja skills? I can teach you! Well, only the skills I know, of course. Hmm? Why aren't I asleep? ...Uhh, because I'm not sleepy... and also because today is a special day! I had to stay awake today so I'd have the chance to say it to you in person: Happy Birthday."
+  },
+  {
+    "id": 10000051,
+    "name": "Eula",
+    "icon": "UI_AvatarIcon_Eula",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 10,
+    "day": 25,
+    "line": "Today is a day worth observing, though you shouldn't mark your development in age alone. Accept my gift of a bone whistle, and allow me to teach you its secrets. When your day of reckoning comes, see how long you can fend me off with it... It'll make the whole thing much more exciting."
+  },
+  {
+    "id": 10000073,
+    "name": "Nahida",
+    "icon": "UI_AvatarIcon_Nahida",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 10,
+    "day": 27,
+    "line": "I was thinking, your birthday celebration needs to be at least as grand as the Sabzeruz Festival, so... Hmm? Too much? But everyone's already done preparing for it. C'mon, c'mon, let's go! Just this once — I'll make sure you love it!"
+  },
+  {
+    "id": 10000047,
+    "name": "Kaedehara Kazuha",
+    "icon": "UI_AvatarIcon_Kazuha",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 10,
+    "day": 29,
+    "line": "I heard it was your birthday, so I wrote a haiku for you. Unfortunately, I'm not the most talented in this area, and after trying for several evenings, I was still only able to come up with the first two lines... I guess I'll just share what I've got so far, then. \"Sun and moon rejoice / Birds of dawn sing songs anew\"... Wait, don't say a word, I think the final line is coming to me... Yes, how about... \"Far from home, with you.\" Anyway, Happy Birthday. Let's go and get you some cake, shall we?"
+  },
+  {
+    "id": 10000120,
+    "name": "Flins",
+    "icon": "UI_AvatarIcon_Flins",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 10,
+    "day": 31,
+    "line": ""
+  },
+  {
+    "id": 10000023,
+    "name": "Xiangling",
+    "icon": "UI_AvatarIcon_Xiangling",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 11,
+    "day": 2,
+    "line": "Ah, there you are! Come with me, I've prepared a birthday feast all for you! ... No really, I insist! Which dish is your favorite? It's okay, take your time, try them all first, then let me know!"
+  },
+  {
+    "id": 10000114,
+    "name": "Skirk",
+    "icon": "UI_AvatarIcon_SkirkNew",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 11,
+    "day": 5,
+    "line": ""
+  },
+  {
+    "id": 10000101,
+    "name": "Kinich",
+    "icon": "UI_AvatarIcon_Kinich",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 11,
+    "day": 11,
+    "line": "Kinich: Ajaw?\\nAjaw: Alright, alright. Tch, you love bossing people around almost as much as you enjoy taking people's money. Next time, get your own pair of wings and you do the flying... You, yes you. Don't just stand there, climb up onto my back already. A ride through the skies on the back of the Almighty Dragonlord, K'uhul Ajaw is a once-in-a-lifetime honor.\\nKinich: Don't worry, it's just a gentle cruise through the forest. Just follow me. I planned out a route in advance and I promise it's safe.\\nAjaw: Don't forget what you promised me in return!\\nKinich: Alright, now hop on... Happy birthday."
+  },
+  {
+    "id": 10000111,
+    "name": "Varesa",
+    "icon": "UI_AvatarIcon_Varesa",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 11,
+    "day": 15,
+    "line": ""
+  },
+  {
+    "id": 10000042,
+    "name": "Keqing",
+    "icon": "UI_AvatarIcon_Keqing",
+    "rarity": 5,
+    "element": "Electro",
+    "month": 11,
+    "day": 20,
+    "line": "Happy birthday! I've got a very special gift for you. It might look like an ordinary old lantern, but this one runs on Electro energy and stays alight for a really long time. For those times when you need a little extra light in your life."
+  },
+  {
+    "id": 10000132,
+    "name": "Prune",
+    "icon": "UI_AvatarIcon_Prune",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 11,
+    "day": 20,
+    "line": ""
+  },
+  {
+    "id": 10000086,
+    "name": "Wriothesley",
+    "icon": "UI_AvatarIcon_Wriothesley",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 11,
+    "day": 23,
+    "line": "Our tradition says that all children of Fontaine are born amid their parents' wishes and blessings, but I'd like to think that all children are born from such wonderful feelings. Anything that I can say to celebrate your birth would feel a little trivial next to that, right?\\nUnfortunately, I won't be able to reduce your prison sentence if you were to commit a crime — the only thing I would be able to pull off would be a special Welfare Meal for your birthday dinner. With all that in mind, why don't you try to respect the law a bit more around your birthday, so we'll be able to celebrate somewhere nice on the surface?"
+  },
+  {
+    "id": 10000043,
+    "name": "Sucrose",
+    "icon": "UI_AvatarIcon_Sucrose",
+    "rarity": 4,
+    "element": "Anemo",
+    "month": 11,
+    "day": 26,
+    "line": "Happy birthday! I've been running experiments for months, and finally I can give you this potion. It will allow you to relive your most beautiful memories of the past year. I call it \"Bio-Potion No. 3916.\" Huh? No, no, not 3196, it's 3916!"
+  },
+  {
+    "id": 10000015,
+    "name": "Kaeya",
+    "icon": "UI_AvatarIcon_Kaeya",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 11,
+    "day": 30,
+    "line": "Today is a day worth celebrating, I hope this day can bring you true happiness."
+  },
+  {
+    "id": 10000037,
+    "name": "Ganyu",
+    "icon": "UI_AvatarIcon_Ganyu",
+    "rarity": 5,
+    "element": "Cryo",
+    "month": 12,
+    "day": 2,
+    "line": "Many happy returns! After all the times you've looked out for me, I didn't even remember to get you a gift — whoops! Silly me, I... What's that behind my back? Ah. You saw it then. It's a failed attempt at making a Qingxin flower cake... I wanted it to be perfect, but... Oh, you think it tastes good? Do you really?"
+  },
+  {
+    "id": 10000070,
+    "name": "Nilou",
+    "icon": "UI_AvatarIcon_Nilou",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 12,
+    "day": 3,
+    "line": "Umm... Happy birthday! I learned a new dance, and I want to show it to you. Uh, am I nervous? *sigh* You saw right through me. It's because... I wanted to incorporate my feelings into the moves, but then the choreography just got more and more difficult... Anyway, I just wish that your life will always be full of wonder and happiness."
+  },
+  {
+    "id": 10000104,
+    "name": "Chasca",
+    "icon": "UI_AvatarIcon_Chasca",
+    "rarity": 5,
+    "element": "Anemo",
+    "month": 12,
+    "day": 10,
+    "line": "Here, take this gun. It's loaded with six rounds, including an extra-special one. Find an open space and try it out — or better yet, fly up into the sky and do it there.\\nOoh, you got the special round on the first try, huh? Luck's on your side today... That was a whistling birthday firework. I made it myself!\\nHmm? ...What are the other five rounds? More fireworks, of course! But they're the trial runs that I made before the one you just fired off. The color's different, and they're not perfect. Next year, I'll do my best to make a full six top-quality rounds for you."
+  },
+  {
+    "id": 10000087,
+    "name": "Neuvillette",
+    "icon": "UI_AvatarIcon_Neuvillette",
+    "rarity": 5,
+    "element": "Hydro",
+    "month": 12,
+    "day": 18,
+    "line": "Ah, so it's your birthday. Happy birthday. I do not know if rain is in the forecast today, but let me see what I can do."
+  },
+  {
+    "id": 10000074,
+    "name": "Layla",
+    "icon": "UI_AvatarIcon_Layla",
+    "rarity": 4,
+    "element": "Cryo",
+    "month": 12,
+    "day": 19,
+    "line": "Happy birthday. I got you this pocket astrolabe... The same stars witness the fate of the human race today as did yesterday, and as will forever. May they cast their gaze upon you, and may they stay with you always, through the desert and across the ocean, until you reach your destination."
+  },
+  {
+    "id": 10000068,
+    "name": "Dori",
+    "icon": "UI_AvatarIcon_Dori",
+    "rarity": 4,
+    "element": "Electro",
+    "month": 12,
+    "day": 21,
+    "line": "Today I can grant you one wish! After all, I am the great and almighty Dori! Go on, tell me, what do you wish for? But lemme just tell you now that a lifetime supply of Mora is off the table."
+  },
+  {
+    "id": 10000092,
+    "name": "Gaming",
+    "icon": "UI_AvatarIcon_Gaming",
+    "rarity": 4,
+    "element": "Pyro",
+    "month": 12,
+    "day": 22,
+    "line": "So a little birdie told me that it's your birthday today... When were you planning on telling me? Tsk... Anyway, I went ahead and made a reservation at Xinyue Kiosk. Eight dishes, a soup, and as much rice as you can eat, with Longevity Buns and Tong Sui for dessert. Plus I invited all your friends along. Uh, and I also put together a little birthday wushou dance for you — nothing extravagant, just a bit of fun really — but yeah, I hope you like it!"
+  },
+  {
+    "id": 10000127,
+    "name": "Illuga",
+    "icon": "UI_AvatarIcon_Illuga",
+    "rarity": 4,
+    "element": "Geo",
+    "month": 12,
+    "day": 23,
+    "line": ""
+  },
+  {
+    "id": 10000069,
+    "name": "Tighnari",
+    "icon": "UI_AvatarIcon_Tighnari",
+    "rarity": 5,
+    "element": "Dendro",
+    "month": 12,
+    "day": 29,
+    "line": "Happy birthday! I picked out a potted plant in full bloom for you, along with a gardening guide. If anything happens to it, don't hesitate to find me at any time. This plant comes with a Forest Watcher lifetime guarantee.\\nI'll have you know a lot of flowers are in season on your birthday. It took me forever to choose one. I'll get you a different species next year!"
+  },
+  {
+    "id": 10000030,
+    "name": "Zhongli",
+    "icon": "UI_AvatarIcon_Zhongli",
+    "rarity": 5,
+    "element": "Geo",
+    "month": 12,
+    "day": 31,
+    "line": "Happy birthday. This is a dried Glaze Lily that came into bloom on the day of your birth. Long ago, the people of Liyue would say that this flower blooms bearing the weight of the beautiful memories and prayers of the land. I believe this to have applied on the day you were born as well."
+  }
+]

@@ -1,0 +1,263 @@
+{
+  "id": 15501,
+  "name": "Skyward Harp",
+  "rarity": 5,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Dvalin",
+  "description": "A greatbow that symbolizes Dvalin's affiliation with the Anemo Archon. The sound of the bow firing is music to the Anemo Archon's ears. It contains the power of the sky and wind within.",
+  "baseAtk": {
+    "level1": 47.537,
+    "level90": 487.635
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.048,
+    "level90": 0.221
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Echoing Ballad",
+      "description": "Increases CRIT DMG by 20%. Hits have a 60% chance to inflict a small AoE attack, dealing 125% Physical ATK DMG. Can only occur once every 4s.",
+      "values": [
+        0.2,
+        0.6,
+        1.25,
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Echoing Ballad",
+      "description": "Increases CRIT DMG by 25%. Hits have a 70% chance to inflict a small AoE attack, dealing 125% Physical ATK DMG. Can only occur once every 3.5s.",
+      "values": [
+        0.25,
+        0.7,
+        1.25,
+        3.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Echoing Ballad",
+      "description": "Increases CRIT DMG by 30%. Hits have a 80% chance to inflict a small AoE attack, dealing 125% Physical ATK DMG. Can only occur once every 3s.",
+      "values": [
+        0.3,
+        0.8,
+        1.25,
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Echoing Ballad",
+      "description": "Increases CRIT DMG by 35%. Hits have a 90% chance to inflict a small AoE attack, dealing 125% Physical ATK DMG. Can only occur once every 2.5s.",
+      "values": [
+        0.35,
+        0.9,
+        1.25,
+        2.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Echoing Ballad",
+      "description": "Increases CRIT DMG by 40%. Hits have a 100% chance to inflict a small AoE attack, dealing 125% Physical ATK DMG. Can only occur once every 2s.",
+      "values": [
+        0.4,
+        1,
+        1.25,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114005,
+          "name": "Boreal Wolf's Milk Tooth",
+          "icon": "UI_ItemIcon_114005",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112020,
+          "name": "Dead Ley Line Branch",
+          "icon": "UI_ItemIcon_112020",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114006,
+          "name": "Boreal Wolf's Cracked Tooth",
+          "icon": "UI_ItemIcon_114006",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112021,
+          "name": "Dead Ley Line Leaves",
+          "icon": "UI_ItemIcon_112021",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114007,
+          "name": "Boreal Wolf's Broken Fang",
+          "icon": "UI_ItemIcon_114007",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112022,
+          "name": "Ley Line Sprout",
+          "icon": "UI_ItemIcon_112022",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114008,
+          "name": "Boreal Wolf's Nostalgia",
+          "icon": "UI_ItemIcon_114008",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112022,
+          "name": "Ley Line Sprout",
+          "icon": "UI_ItemIcon_112022",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

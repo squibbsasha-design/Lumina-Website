@@ -1,0 +1,48 @@
+{
+  "id": 15028,
+  "name": "Flower of Paradise Lost",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15028_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Secret-Keeper's Magic Bottle",
+      "icon": "UI_RelicIcon_15028_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Wilting Feast",
+      "icon": "UI_RelicIcon_15028_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Amethyst Crown",
+      "icon": "UI_RelicIcon_15028_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Ay-Khanoum's Myriad",
+      "icon": "UI_RelicIcon_15028_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "A Moment Congealed",
+      "icon": "UI_RelicIcon_15028_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Increases Elemental Mastery by 80."
+    },
+    {
+      "pieces": 4,
+      "description": "The equipping character's Bloom, Hyperbloom, and Burgeon reaction DMG are increased by 40%. Additionally, after the equipping character triggers Bloom, Hyperbloom, or Burgeon, they will gain another 25% bonus to the effect mentioned prior. Each stack of this lasts 10s. Max 4 stacks simultaneously. This effect can only be triggered once per second. The character who equips this can still trigger its effects when not on the field."
+    }
+  ]
+}

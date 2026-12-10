@@ -1,0 +1,48 @@
+{
+  "id": 15019,
+  "name": "Shimenawa's Reminiscence",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15019_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Hopeful Heart",
+      "icon": "UI_RelicIcon_15019_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Shaft of Remembrance",
+      "icon": "UI_RelicIcon_15019_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Capricious Visage",
+      "icon": "UI_RelicIcon_15019_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Entangling Bloom",
+      "icon": "UI_RelicIcon_15019_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Morning Dew's Moment",
+      "icon": "UI_RelicIcon_15019_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "When casting an Elemental Skill, if the character has 15 or more Energy, they lose 15 Energy and Normal/Charged/Plunging Attack DMG is increased by 50% for 10s. This effect will not trigger again during that duration."
+    }
+  ]
+}

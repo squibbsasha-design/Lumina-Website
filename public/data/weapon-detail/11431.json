@@ -1,0 +1,263 @@
+{
+  "id": 11431,
+  "name": "Flute of Ezpitzal",
+  "rarity": 4,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Isikhulu",
+  "description": "A peculiarly shaped jade longsword that has been passed down amongst the Masters of the Night-Wind as a \"priestly flute.\"",
+  "baseAtk": {
+    "level1": 41.067,
+    "level90": 298.763
+  },
+  "subStat": {
+    "name": "DEF",
+    "level1": 0.15,
+    "level90": 0.69
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Smoke-and-Mirror Mystery",
+      "description": "Using an Elemental Skill increases DEF by 16% for 15s.",
+      "values": [
+        0.16,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Smoke-and-Mirror Mystery",
+      "description": "Using an Elemental Skill increases DEF by 20% for 15s.",
+      "values": [
+        0.2,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Smoke-and-Mirror Mystery",
+      "description": "Using an Elemental Skill increases DEF by 24% for 15s.",
+      "values": [
+        0.24,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Smoke-and-Mirror Mystery",
+      "description": "Using an Elemental Skill increases DEF by 28% for 15s.",
+      "values": [
+        0.28,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Smoke-and-Mirror Mystery",
+      "description": "Using an Elemental Skill increases DEF by 32% for 15s.",
+      "values": [
+        0.32,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114061,
+          "name": "Blazing Sacrificial Heart's Terror",
+          "icon": "UI_ItemIcon_114061",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112098,
+          "name": "Ruined Hilt",
+          "icon": "UI_ItemIcon_112098",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112098,
+          "name": "Ruined Hilt",
+          "icon": "UI_ItemIcon_112098",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114062,
+          "name": "Blazing Sacrificial Heart's Hesitance",
+          "icon": "UI_ItemIcon_114062",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112099,
+          "name": "Splintered Hilt",
+          "icon": "UI_ItemIcon_112099",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112099,
+          "name": "Splintered Hilt",
+          "icon": "UI_ItemIcon_112099",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114063,
+          "name": "Blazing Sacrificial Heart's Resolve",
+          "icon": "UI_ItemIcon_114063",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112100,
+          "name": "Still-Smoldering Hilt",
+          "icon": "UI_ItemIcon_112100",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114064,
+          "name": "Blazing Sacrificial Heart's Splendor",
+          "icon": "UI_ItemIcon_114064",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112100,
+          "name": "Still-Smoldering Hilt",
+          "icon": "UI_ItemIcon_112100",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

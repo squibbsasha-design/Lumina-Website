@@ -1,0 +1,48 @@
+{
+  "id": 14001,
+  "name": "Blizzard Strayer",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_14001_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Frost-Weaved Dignity",
+      "icon": "UI_RelicIcon_14001_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Icebreaker's Resolve",
+      "icon": "UI_RelicIcon_14001_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Broken Rime's Echo",
+      "icon": "UI_RelicIcon_14001_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Snowswept Memory",
+      "icon": "UI_RelicIcon_14001_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Frozen Homeland's Demise",
+      "icon": "UI_RelicIcon_14001_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Cryo DMG Bonus +15%"
+    },
+    {
+      "pieces": 4,
+      "description": "When a character attacks an opponent affected by Cryo, their CRIT Rate is increased by 20%. If the opponent is Frozen, CRIT Rate is increased by an additional 20%."
+    }
+  ]
+}

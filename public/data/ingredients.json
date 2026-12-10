@@ -1,0 +1,527 @@
+[
+  {
+    "id": 101221,
+    "name": "Ajilenakh Nut",
+    "icon": "UI_ItemIcon_101221",
+    "rarity": 0,
+    "source": "Sumeru — harvested from date palms in the desert (e.g., around Aaru Village and the oasis)."
+  },
+  {
+    "id": 100089,
+    "name": "Almond",
+    "icon": "UI_ItemIcon_100089",
+    "rarity": 0,
+    "source": "Found on almond trees in the wild; also sold by general goods shops."
+  },
+  {
+    "id": 100001,
+    "name": "Apple",
+    "icon": "UI_ItemIcon_100001",
+    "rarity": 0,
+    "source": "Mondstadt — near Dawn Winery and Stormbearer Mountains; sold at shops."
+  },
+  {
+    "id": 110010,
+    "name": "Bacon",
+    "icon": "UI_ItemIcon_110010",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed meat."
+  },
+  {
+    "id": 100091,
+    "name": "Bamboo Shoot",
+    "icon": "UI_ItemIcon_100091",
+    "rarity": 0,
+    "source": "Liyue — near bamboo groves, e.g. by the bamboo forest outside Qingce Village."
+  },
+  {
+    "id": 100051,
+    "name": "Berry",
+    "icon": "UI_ItemIcon_100051",
+    "rarity": 0,
+    "source": "Found in the wilds of Mondstadt; sold at shops."
+  },
+  {
+    "id": 100062,
+    "name": "Bird Egg",
+    "icon": "UI_ItemIcon_100062",
+    "rarity": 0,
+    "source": "Found in nests in the wild across Teyvat."
+  },
+  {
+    "id": 101230,
+    "name": "Bulle Fruit",
+    "icon": "UI_ItemIcon_101230",
+    "rarity": 0,
+    "source": "Fontaine — grows on floating bulle fruit trees near water."
+  },
+  {
+    "id": 110004,
+    "name": "Butter",
+    "icon": "UI_ItemIcon_110004",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed dairy."
+  },
+  {
+    "id": 100018,
+    "name": "Cabbage",
+    "icon": "UI_ItemIcon_100018",
+    "rarity": 0,
+    "source": "Sold at shops; also found growing in fields across Teyvat."
+  },
+  {
+    "id": 101246,
+    "name": "Cacahuatl",
+    "icon": "UI_ItemIcon_101246",
+    "rarity": 0,
+    "source": "Natlan — grows in the wild across the nation."
+  },
+  {
+    "id": 100056,
+    "name": "Calla Lily",
+    "icon": "UI_ItemIcon_100056",
+    "rarity": 0,
+    "source": "Mondstadt — near lakes and rivers (Springvale, Starfell Lake)."
+  },
+  {
+    "id": 100013,
+    "name": "Carrot",
+    "icon": "UI_ItemIcon_100013",
+    "rarity": 0,
+    "source": "Sold at shops; found growing in fields across Teyvat."
+  },
+  {
+    "id": 110009,
+    "name": "Cheese",
+    "icon": "UI_ItemIcon_110009",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed dairy."
+  },
+  {
+    "id": 101242,
+    "name": "Chenyu Adeptea",
+    "icon": "UI_ItemIcon_101242",
+    "rarity": 0,
+    "source": "Liyue — grown in Chenyu Vale."
+  },
+  {
+    "id": 100094,
+    "name": "Chilled Meat",
+    "icon": "UI_ItemIcon_100094",
+    "rarity": 0,
+    "source": "Dragonspine — dropped by boars and foxes on the cold mountain."
+  },
+  {
+    "id": 100098,
+    "name": "Coffee Beans",
+    "icon": "UI_ItemIcon_100098",
+    "rarity": 0,
+    "source": "Sumeru — grown on coffee trees; sold at Port Ormos."
+  },
+  {
+    "id": 100073,
+    "name": "Crab",
+    "icon": "UI_ItemIcon_100073",
+    "rarity": 0,
+    "source": "Found on beaches and riverbanks across Teyvat."
+  },
+  {
+    "id": 100074,
+    "name": "Crab Roe",
+    "icon": "UI_ItemIcon_110007",
+    "rarity": 0,
+    "source": "Processed from crab — catch crabs near the shore."
+  },
+  {
+    "id": 110002,
+    "name": "Cream",
+    "icon": "UI_ItemIcon_110002",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed dairy."
+  },
+  {
+    "id": 100095,
+    "name": "Eel Meat",
+    "icon": "UI_ItemIcon_100095",
+    "rarity": 0,
+    "source": "Wetlands across Teyvat — e.g. Dihua Marsh in Liyue."
+  },
+  {
+    "id": 101251,
+    "name": "Embercore Flower",
+    "icon": "UI_ItemIcon_101251",
+    "rarity": 0,
+    "source": "Natlan — blooms in volcanic and fiery zones."
+  },
+  {
+    "id": 100099,
+    "name": "Fermented Juice",
+    "icon": "UI_ItemIcon_100099",
+    "rarity": 0,
+    "source": "Fontaine — sold at shops; a local beverage ingredient."
+  },
+  {
+    "id": 100084,
+    "name": "Fish",
+    "icon": "UI_ItemIcon_100084",
+    "rarity": 0,
+    "source": "Caught by fishing or found in waters across Teyvat."
+  },
+  {
+    "id": 110001,
+    "name": "Flour",
+    "icon": "UI_ItemIcon_110001",
+    "rarity": 0,
+    "source": "Sold by general goods shops — milled from Wheat."
+  },
+  {
+    "id": 100064,
+    "name": "Fowl",
+    "icon": "UI_ItemIcon_100064",
+    "rarity": 0,
+    "source": "Dropped by hunting wild birds (pigeons, ducks) across Teyvat."
+  },
+  {
+    "id": 100096,
+    "name": "Glabrous Beans",
+    "icon": "UI_ItemIcon_100096",
+    "rarity": 0,
+    "source": "Sumeru — sold at shops; a common Sumeru crop."
+  },
+  {
+    "id": 101243,
+    "name": "Grainfruit",
+    "icon": "UI_ItemIcon_101243",
+    "rarity": 0,
+    "source": "Natlan — grown in fields across the nation."
+  },
+  {
+    "id": 110005,
+    "name": "Ham",
+    "icon": "UI_ItemIcon_110005",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed meat."
+  },
+  {
+    "id": 100032,
+    "name": "Horsetail",
+    "icon": "UI_ItemIcon_100032",
+    "rarity": 0,
+    "source": "Liyue — near wetlands and reeds, e.g. Dihua Marsh."
+  },
+  {
+    "id": 110008,
+    "name": "Jam",
+    "icon": "UI_ItemIcon_110008",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed fruit preserve."
+  },
+  {
+    "id": 100027,
+    "name": "Jueyun Chili",
+    "icon": "UI_ItemIcon_100027",
+    "rarity": 0,
+    "source": "Liyue — grows on cliffs in Jueyun Karst."
+  },
+  {
+    "id": 101211,
+    "name": "Lavender Melon",
+    "icon": "UI_ItemIcon_101211",
+    "rarity": 0,
+    "source": "Inazuma — grows on trees along the coast."
+  },
+  {
+    "id": 100026,
+    "name": "Lotus Head",
+    "icon": "UI_ItemIcon_100026",
+    "rarity": 0,
+    "source": "Liyue — found in ponds and lakes (Dihua Marsh, etc.)."
+  },
+  {
+    "id": 101231,
+    "name": "Marcotte",
+    "icon": "UI_ItemIcon_101231",
+    "rarity": 0,
+    "source": "Fontaine — grows near water throughout the nation."
+  },
+  {
+    "id": 100063,
+    "name": "Matsutake",
+    "icon": "UI_ItemIcon_100063",
+    "rarity": 0,
+    "source": "Mondstadt and Liyue — forests and shady spots; sometimes sold."
+  },
+  {
+    "id": 100078,
+    "name": "Milk",
+    "icon": "UI_ItemIcon_100078",
+    "rarity": 0,
+    "source": "Sold by general goods shops — dairy from cattle."
+  },
+  {
+    "id": 100016,
+    "name": "Mint",
+    "icon": "UI_ItemIcon_100016",
+    "rarity": 0,
+    "source": "Common herb found everywhere across Teyvat."
+  },
+  {
+    "id": 100011,
+    "name": "Mushroom",
+    "icon": "UI_ItemIcon_100011",
+    "rarity": 0,
+    "source": "Found in forests and caves across Teyvat; sold at shops."
+  },
+  {
+    "id": 100097,
+    "name": "Mysterious Meat",
+    "icon": "UI_ItemIcon_100097",
+    "rarity": 0,
+    "source": "Sumeru — dropped by large forest beasts like the Rishboland Tiger."
+  },
+  {
+    "id": 100076,
+    "name": "Onion",
+    "icon": "UI_ItemIcon_100076",
+    "rarity": 0,
+    "source": "Sold by general goods shops."
+  },
+  {
+    "id": 101214,
+    "name": "Padisarah",
+    "icon": "UI_ItemIcon_101214",
+    "rarity": 0,
+    "source": "Sumeru — grows in the City of Sumeru, near the Akademiya."
+  },
+  {
+    "id": 100077,
+    "name": "Pepper",
+    "icon": "UI_ItemIcon_100077",
+    "rarity": 0,
+    "source": "Sold by general goods shops."
+  },
+  {
+    "id": 100020,
+    "name": "Pinecone",
+    "icon": "UI_ItemIcon_100020",
+    "rarity": 0,
+    "source": "Mondstadt — dropped from trees in forests (e.g., Whispering Woods)."
+  },
+  {
+    "id": 100080,
+    "name": "Potato",
+    "icon": "UI_ItemIcon_100080",
+    "rarity": 0,
+    "source": "Sold by general goods shops."
+  },
+  {
+    "id": 100031,
+    "name": "Qingxin",
+    "icon": "UI_ItemIcon_100031",
+    "rarity": 0,
+    "source": "Liyue — blooms on high mountain peaks (Jueyun Karst, Guyun Stone Forest)."
+  },
+  {
+    "id": 101249,
+    "name": "Quenepa Berry",
+    "icon": "UI_ItemIcon_101249",
+    "rarity": 0,
+    "source": "Natlan — grows on quenepa trees in the wild."
+  },
+  {
+    "id": 100014,
+    "name": "Radish",
+    "icon": "UI_ItemIcon_100014",
+    "rarity": 0,
+    "source": "Sold at shops; found in fields across Teyvat."
+  },
+  {
+    "id": 100061,
+    "name": "Raw Meat",
+    "icon": "UI_ItemIcon_100061",
+    "rarity": 0,
+    "source": "Dropped by hunting boars and wild animals across Teyvat."
+  },
+  {
+    "id": 100092,
+    "name": "Rice",
+    "icon": "UI_ItemIcon_100092",
+    "rarity": 0,
+    "source": "Sold by general goods shops."
+  },
+  {
+    "id": 101233,
+    "name": "Romaritime Flower",
+    "icon": "UI_ItemIcon_101233",
+    "rarity": 0,
+    "source": "Fontaine — found underwater and near the coast."
+  },
+  {
+    "id": 101213,
+    "name": "Rukkhashava Mushrooms",
+    "icon": "UI_ItemIcon_101213",
+    "rarity": 0,
+    "source": "Sumeru — under trees in the rainforest."
+  },
+  {
+    "id": 101202,
+    "name": "Sakura Bloom",
+    "icon": "UI_ItemIcon_101202",
+    "rarity": 0,
+    "source": "Inazuma — sakura trees on Narukami Island; collect with Electro."
+  },
+  {
+    "id": 100075,
+    "name": "Salt",
+    "icon": "UI_ItemIcon_100075",
+    "rarity": 0,
+    "source": "Sold by general goods shops."
+  },
+  {
+    "id": 110011,
+    "name": "Sausage",
+    "icon": "UI_ItemIcon_110011",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed meat."
+  },
+  {
+    "id": 101210,
+    "name": "Seagrass",
+    "icon": "UI_ItemIcon_101210",
+    "rarity": 0,
+    "source": "Inazuma — grows in coastal shallows (e.g., Ritou)."
+  },
+  {
+    "id": 100093,
+    "name": "Shrimp Meat",
+    "icon": "UI_ItemIcon_100093",
+    "rarity": 0,
+    "source": "From shrimp caught in the wild; sold at shops."
+  },
+  {
+    "id": 100055,
+    "name": "Small Lamp Grass",
+    "icon": "UI_ItemIcon_100055",
+    "rarity": 0,
+    "source": "Mondstadt — glows at night in the wilds (Stormbearer Mountains)."
+  },
+  {
+    "id": 110003,
+    "name": "Smoked Fowl",
+    "icon": "UI_ItemIcon_110003",
+    "rarity": 0,
+    "source": "Sold by general goods shops — smoked from fowl."
+  },
+  {
+    "id": 100015,
+    "name": "Snapdragon",
+    "icon": "UI_ItemIcon_100015",
+    "rarity": 0,
+    "source": "Mondstadt — grows near water (e.g., near Cider Lake)."
+  },
+  {
+    "id": 110014,
+    "name": "Spice",
+    "icon": "UI_ItemIcon_110014",
+    "rarity": 0,
+    "source": "Sumeru — processed from Harra Fruit via crafting."
+  },
+  {
+    "id": 101245,
+    "name": "Spinel Fruit",
+    "icon": "UI_ItemIcon_101245",
+    "rarity": 0,
+    "source": "Natlan — grows in the wild across the nation."
+  },
+  {
+    "id": 101212,
+    "name": "Starshroom",
+    "icon": "UI_ItemIcon_101212",
+    "rarity": 0,
+    "source": "Sumeru — found underground and in caves (Mawtiyima Forest)."
+  },
+  {
+    "id": 110006,
+    "name": "Sugar",
+    "icon": "UI_ItemIcon_110006",
+    "rarity": 0,
+    "source": "Sold by general goods shops — processed from Sweet Flower."
+  },
+  {
+    "id": 101219,
+    "name": "Sumeru Rose",
+    "icon": "UI_ItemIcon_101219",
+    "rarity": 0,
+    "source": "Sumeru — grows in the City of Sumeru and the rainforest."
+  },
+  {
+    "id": 100002,
+    "name": "Sunsettia",
+    "icon": "UI_ItemIcon_100002",
+    "rarity": 0,
+    "source": "Fruit trees across Teyvat — everywhere."
+  },
+  {
+    "id": 100012,
+    "name": "Sweet Flower",
+    "icon": "UI_ItemIcon_100012",
+    "rarity": 0,
+    "source": "Common flower found everywhere across Teyvat."
+  },
+  {
+    "id": 101234,
+    "name": "Tidalga",
+    "icon": "UI_ItemIcon_101234",
+    "rarity": 0,
+    "source": "Fontaine — grows underwater near the coast."
+  },
+  {
+    "id": 100088,
+    "name": "Tofu",
+    "icon": "UI_ItemIcon_100088",
+    "rarity": 0,
+    "source": "Sold by general goods shops — made from Glabrous Beans."
+  },
+  {
+    "id": 100079,
+    "name": "Tomato",
+    "icon": "UI_ItemIcon_100079",
+    "rarity": 0,
+    "source": "Sold by general goods shops."
+  },
+  {
+    "id": 100022,
+    "name": "Valberry",
+    "icon": "UI_ItemIcon_100022",
+    "rarity": 0,
+    "source": ""
+  },
+  {
+    "id": 100034,
+    "name": "Violetgrass",
+    "icon": "UI_ItemIcon_100034",
+    "rarity": 0,
+    "source": "Liyue — grows on cliffsides near water (Qingce Village, etc.)."
+  },
+  {
+    "id": 100017,
+    "name": "Wheat",
+    "icon": "UI_ItemIcon_100017",
+    "rarity": 0,
+    "source": "Sold at shops; found growing in fields across Teyvat."
+  },
+  {
+    "id": 100021,
+    "name": "Wolfhook",
+    "icon": "UI_ItemIcon_100021",
+    "rarity": 0,
+    "source": "Mondstadt — red berries in Wolvendom."
+  },
+  {
+    "id": 101218,
+    "name": "Zaytun Peach",
+    "icon": "UI_ItemIcon_101218",
+    "rarity": 0,
+    "source": "Sumeru — grows in the rainforest and near settlements."
+  }
+]

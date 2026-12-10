@@ -1,0 +1,263 @@
+{
+  "id": 13426,
+  "name": "Dialogues of the Desert Sages",
+  "rarity": 4,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Caduceus",
+  "description": "A caduceus symbolizing the glory of alchemy, made from special alloys to match its special status. It is exceedingly rigid and heavy, and would probably hurt pretty bad if used as a cudgel.",
+  "baseAtk": {
+    "level1": 42.401,
+    "level90": 354.006
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.09,
+    "level90": 0.413
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Principle of Equilibrium",
+      "description": "When the wielder performs healing, restore 8 Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field.",
+      "values": [
+        8,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Principle of Equilibrium",
+      "description": "When the wielder performs healing, restore 10 Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field.",
+      "values": [
+        10,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Principle of Equilibrium",
+      "description": "When the wielder performs healing, restore 12 Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field.",
+      "values": [
+        12,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Principle of Equilibrium",
+      "description": "When the wielder performs healing, restore 14 Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field.",
+      "values": [
+        14,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Principle of Equilibrium",
+      "description": "When the wielder performs healing, restore 16 Energy. This effect can be triggered once every 10s and can occur even when the character is not on the field.",
+      "values": [
+        16,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114037,
+          "name": "Copper Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114037",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112053,
+          "name": "Spectral Husk",
+          "icon": "UI_ItemIcon_112053",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112054,
+          "name": "Spectral Heart",
+          "icon": "UI_ItemIcon_112054",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114040,
+          "name": "Golden Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114040",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112055,
+          "name": "Spectral Nucleus",
+          "icon": "UI_ItemIcon_112055",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

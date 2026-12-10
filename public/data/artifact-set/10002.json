@@ -1,0 +1,48 @@
+{
+  "id": 10002,
+  "name": "Brave Heart",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10002_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Outset of the Brave",
+      "icon": "UI_RelicIcon_10002_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Prospect of the Brave",
+      "icon": "UI_RelicIcon_10002_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Crown of the Brave",
+      "icon": "UI_RelicIcon_10002_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Medal of the Brave",
+      "icon": "UI_RelicIcon_10002_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Fortitude of the Brave",
+      "icon": "UI_RelicIcon_10002_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "Increases DMG by 30% against opponents with more than 50% HP."
+    }
+  ]
+}

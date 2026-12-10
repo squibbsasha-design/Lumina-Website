@@ -1,0 +1,263 @@
+{
+  "id": 15424,
+  "name": "Scion of the Blazing Sun",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Gurabad",
+  "description": "An ancient longbow that is a remnant of King Deshret's ancient era. An indecipherable ancient text and solemn patterns have been carved into it.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "CRIT Rate",
+    "level1": 0.04,
+    "level90": 0.184
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "The Way of Sunfire",
+      "description": "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing 60% ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take 28% more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s.",
+      "values": [
+        10,
+        0.6,
+        10,
+        0.28,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "The Way of Sunfire",
+      "description": "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing 75% ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take 35% more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s.",
+      "values": [
+        10,
+        0.75,
+        10,
+        0.35,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "The Way of Sunfire",
+      "description": "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing 90% ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take 42% more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s.",
+      "values": [
+        10,
+        0.9,
+        10,
+        0.42,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "The Way of Sunfire",
+      "description": "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing 105% ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take 49% more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s.",
+      "values": [
+        10,
+        1.05,
+        10,
+        0.49,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "The Way of Sunfire",
+      "description": "After a Charged Attack hits an opponent, a Sunfire Arrow will descend upon the opponent hit, dealing 120% ATK as DMG, and applying the Heartsearer effect to the opponent damaged by said Arrow for 10s. Opponents affected by Heartsearer take 56% more Charged Attack DMG from the wielder. A Sunfire Arrow can be triggered once every 10s.",
+      "values": [
+        10,
+        1.2,
+        10,
+        0.56,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114045,
+          "name": "Echo of Scorching Might",
+          "icon": "UI_ItemIcon_114045",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112077,
+          "name": "A Flower Yet to Bloom",
+          "icon": "UI_ItemIcon_112077",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112077,
+          "name": "A Flower Yet to Bloom",
+          "icon": "UI_ItemIcon_112077",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112059,
+          "name": "Fungal Spores",
+          "icon": "UI_ItemIcon_112059",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114046,
+          "name": "Remnant Glow of Scorching Might",
+          "icon": "UI_ItemIcon_114046",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112078,
+          "name": "Treasured Flower",
+          "icon": "UI_ItemIcon_112078",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112078,
+          "name": "Treasured Flower",
+          "icon": "UI_ItemIcon_112078",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112060,
+          "name": "Luminescent Pollen",
+          "icon": "UI_ItemIcon_112060",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114047,
+          "name": "Dream of Scorching Might",
+          "icon": "UI_ItemIcon_114047",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112079,
+          "name": "Wanderer's Blooming Flower",
+          "icon": "UI_ItemIcon_112079",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114048,
+          "name": "Olden Days of Scorching Might",
+          "icon": "UI_ItemIcon_114048",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112079,
+          "name": "Wanderer's Blooming Flower",
+          "icon": "UI_ItemIcon_112079",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112061,
+          "name": "Crystalline Cyst Dust",
+          "icon": "UI_ItemIcon_112061",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

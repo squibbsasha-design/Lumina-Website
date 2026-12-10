@@ -1,0 +1,48 @@
+{
+  "id": 10007,
+  "name": "Instructor",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10007_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Instructor's Tea Cup",
+      "icon": "UI_RelicIcon_10007_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Instructor's Feather Accessory",
+      "icon": "UI_RelicIcon_10007_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Instructor's Cap",
+      "icon": "UI_RelicIcon_10007_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Instructor's Brooch",
+      "icon": "UI_RelicIcon_10007_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Instructor's Pocket Watch",
+      "icon": "UI_RelicIcon_10007_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Increases Elemental Mastery by 80."
+    },
+    {
+      "pieces": 4,
+      "description": "Upon triggering an Elemental Reaction, increases all party members' Elemental Mastery by 120 for 8s."
+    }
+  ]
+}

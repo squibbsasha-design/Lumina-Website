@@ -1,0 +1,48 @@
+{
+  "id": 15035,
+  "name": "Fragment of Harmonic Whimsy",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15035_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Ichor Shower Rhapsody",
+      "icon": "UI_RelicIcon_15035_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Ancient Sea's Nocturnal Musing",
+      "icon": "UI_RelicIcon_15035_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Whimsical Dance of the Withered",
+      "icon": "UI_RelicIcon_15035_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Harmonious Symphony Prelude",
+      "icon": "UI_RelicIcon_15035_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "The Grand Jape of the Turning of Fate",
+      "icon": "UI_RelicIcon_15035_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "When the value of a Bond of Life increases or decreases, this character deals 18% increased DMG for 6s. Max 3 stacks."
+    }
+  ]
+}

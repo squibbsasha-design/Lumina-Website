@@ -1,0 +1,263 @@
+{
+  "id": 12417,
+  "name": "Forest Regalia",
+  "rarity": 4,
+  "weaponType": "Claymore",
+  "icon": "UI_EquipIcon_Claymore_Arakalari",
+  "description": "A weapon you obtained from an Aranara tale. It has taken on the shape of a greatsword that shall cut down the foes of the forest.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "Energy Recharge",
+    "level1": 0.067,
+    "level90": 0.306
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Forest Sanctuary",
+      "description": "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character 60 Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack.",
+      "values": [
+        60,
+        12,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Forest Sanctuary",
+      "description": "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character 75 Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack.",
+      "values": [
+        75,
+        12,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Forest Sanctuary",
+      "description": "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character 90 Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack.",
+      "values": [
+        90,
+        12,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Forest Sanctuary",
+      "description": "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character 105 Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack.",
+      "values": [
+        105,
+        12,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Forest Sanctuary",
+      "description": "After triggering Burning, Quicken, Aggravate, Spread, Bloom, Hyperbloom, or Burgeon, a Leaf of Consciousness will be created around the character for a maximum of 10s. When picked up, the Leaf will grant the character 120 Elemental Mastery for 12s. Only 1 Leaf can be generated this way every 20s. This effect can still be triggered if the character is not on the field. The Leaf of Consciousness' effect cannot stack.",
+      "values": [
+        120,
+        12,
+        20,
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114037,
+          "name": "Copper Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114037",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112068,
+          "name": "Chaos Storage",
+          "icon": "UI_ItemIcon_112068",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112068,
+          "name": "Chaos Storage",
+          "icon": "UI_ItemIcon_112068",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112069,
+          "name": "Chaos Module",
+          "icon": "UI_ItemIcon_112069",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112069,
+          "name": "Chaos Module",
+          "icon": "UI_ItemIcon_112069",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112070,
+          "name": "Chaos Bolt",
+          "icon": "UI_ItemIcon_112070",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114040,
+          "name": "Golden Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114040",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112070,
+          "name": "Chaos Bolt",
+          "icon": "UI_ItemIcon_112070",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

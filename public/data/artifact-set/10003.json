@@ -1,0 +1,48 @@
+{
+  "id": 10003,
+  "name": "Defender's Will",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_10003_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Guardian's Vessel",
+      "icon": "UI_RelicIcon_10003_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Guardian's Sigil",
+      "icon": "UI_RelicIcon_10003_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Guardian's Band",
+      "icon": "UI_RelicIcon_10003_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Guardian's Flower",
+      "icon": "UI_RelicIcon_10003_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Guardian's Clock",
+      "icon": "UI_RelicIcon_10003_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "DEF +30%"
+    },
+    {
+      "pieces": 4,
+      "description": "For each different element present in your own party, the wearer's Elemental RES to that corresponding element is increased by 30%."
+    }
+  ]
+}

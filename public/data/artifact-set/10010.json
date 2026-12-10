@@ -1,0 +1,48 @@
+{
+  "id": 10010,
+  "name": "Adventurer",
+  "rarity": 4,
+  "icon": "UI_RelicIcon_10010_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Adventurer's Golden Goblet",
+      "icon": "UI_RelicIcon_10010_1",
+      "rarity": 4
+    },
+    {
+      "type": "Plume",
+      "name": "Adventurer's Tail Feather",
+      "icon": "UI_RelicIcon_10010_2",
+      "rarity": 4
+    },
+    {
+      "type": "Circlet",
+      "name": "Adventurer's Bandana",
+      "icon": "UI_RelicIcon_10010_3",
+      "rarity": 4
+    },
+    {
+      "type": "Flower",
+      "name": "Adventurer's Flower",
+      "icon": "UI_RelicIcon_10010_4",
+      "rarity": 4
+    },
+    {
+      "type": "Sands",
+      "name": "Adventurer's Pocket Watch",
+      "icon": "UI_RelicIcon_10010_5",
+      "rarity": 4
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "Max HP increased by 1000."
+    },
+    {
+      "pieces": 4,
+      "description": "Opening a chest regenerates 30% Max HP over 5s."
+    }
+  ]
+}

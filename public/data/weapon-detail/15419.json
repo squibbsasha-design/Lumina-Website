@@ -1,0 +1,263 @@
+{
+  "id": 15419,
+  "name": "Ibis Piercer",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Ibis",
+  "description": "A golden bow forged from the description in the story. If you use it as a normal weapon, you can also view it as a part of a fictional world that has made it off the pages.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Secret Wisdom's Favor",
+      "description": "The character's Elemental Mastery will increase by 40 within 6s after Charged Attacks hit opponents. Max 2 stacks. This effect can be triggered once every 0.5s.",
+      "values": [
+        40,
+        6,
+        2,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Secret Wisdom's Favor",
+      "description": "The character's Elemental Mastery will increase by 50 within 6s after Charged Attacks hit opponents. Max 2 stacks. This effect can be triggered once every 0.5s.",
+      "values": [
+        50,
+        6,
+        2,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Secret Wisdom's Favor",
+      "description": "The character's Elemental Mastery will increase by 60 within 6s after Charged Attacks hit opponents. Max 2 stacks. This effect can be triggered once every 0.5s.",
+      "values": [
+        60,
+        6,
+        2,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Secret Wisdom's Favor",
+      "description": "The character's Elemental Mastery will increase by 70 within 6s after Charged Attacks hit opponents. Max 2 stacks. This effect can be triggered once every 0.5s.",
+      "values": [
+        70,
+        6,
+        2,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Secret Wisdom's Favor",
+      "description": "The character's Elemental Mastery will increase by 80 within 6s after Charged Attacks hit opponents. Max 2 stacks. This effect can be triggered once every 0.5s.",
+      "values": [
+        80,
+        6,
+        2,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114037,
+          "name": "Copper Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114037",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112077,
+          "name": "A Flower Yet to Bloom",
+          "icon": "UI_ItemIcon_112077",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112077,
+          "name": "A Flower Yet to Bloom",
+          "icon": "UI_ItemIcon_112077",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112065,
+          "name": "Faded Red Satin",
+          "icon": "UI_ItemIcon_112065",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114038,
+          "name": "Iron Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114038",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112078,
+          "name": "Treasured Flower",
+          "icon": "UI_ItemIcon_112078",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112078,
+          "name": "Treasured Flower",
+          "icon": "UI_ItemIcon_112078",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112066,
+          "name": "Trimmed Red Silk",
+          "icon": "UI_ItemIcon_112066",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114039,
+          "name": "Silver Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114039",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112079,
+          "name": "Wanderer's Blooming Flower",
+          "icon": "UI_ItemIcon_112079",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114040,
+          "name": "Golden Talisman of the Forest Dew",
+          "icon": "UI_ItemIcon_114040",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112079,
+          "name": "Wanderer's Blooming Flower",
+          "icon": "UI_ItemIcon_112079",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112067,
+          "name": "Rich Red Brocade",
+          "icon": "UI_ItemIcon_112067",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}

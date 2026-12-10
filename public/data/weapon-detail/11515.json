@@ -1,0 +1,263 @@
+{
+  "id": 11515,
+  "name": "Absolution",
+  "rarity": 5,
+  "weaponType": "Sword",
+  "icon": "UI_EquipIcon_Sword_Estoc",
+  "description": "A rapier once wielded by a deceiver who had forsaken everything. In the past, it was primarily used as a tool when he had to disguise his identity.",
+  "baseAtk": {
+    "level1": 47.537,
+    "level90": 487.635
+  },
+  "subStat": {
+    "name": "CRIT DMG",
+    "level1": 0.096,
+    "level90": 0.441
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Deathly Pact",
+      "description": "CRIT DMG increased by 20%. Increasing the value of a Bond of Life increases the DMG the equipping character deals by 16% for 6s. Max 3 stacks.",
+      "values": [
+        0.2,
+        0.16,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Deathly Pact",
+      "description": "CRIT DMG increased by 25%. Increasing the value of a Bond of Life increases the DMG the equipping character deals by 20% for 6s. Max 3 stacks.",
+      "values": [
+        0.25,
+        0.2,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Deathly Pact",
+      "description": "CRIT DMG increased by 30%. Increasing the value of a Bond of Life increases the DMG the equipping character deals by 24% for 6s. Max 3 stacks.",
+      "values": [
+        0.3,
+        0.24,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Deathly Pact",
+      "description": "CRIT DMG increased by 35%. Increasing the value of a Bond of Life increases the DMG the equipping character deals by 28% for 6s. Max 3 stacks.",
+      "values": [
+        0.35,
+        0.28,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Deathly Pact",
+      "description": "CRIT DMG increased by 40%. Increasing the value of a Bond of Life increases the DMG the equipping character deals by 32% for 6s. Max 3 stacks.",
+      "values": [
+        0.4,
+        0.32,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114049,
+          "name": "Fragment of an Ancient Chord",
+          "icon": "UI_ItemIcon_114049",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112092,
+          "name": "Old Operative's Pocket Watch",
+          "icon": "UI_ItemIcon_112092",
+          "rarity": 2,
+          "count": 5
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 5
+        },
+        {
+          "id": 112092,
+          "name": "Old Operative's Pocket Watch",
+          "icon": "UI_ItemIcon_112092",
+          "rarity": 2,
+          "count": 18
+        },
+        {
+          "id": 112083,
+          "name": "Meshing Gear",
+          "icon": "UI_ItemIcon_112083",
+          "rarity": 1,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114050,
+          "name": "Chapter of an Ancient Chord",
+          "icon": "UI_ItemIcon_114050",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112093,
+          "name": "Operative's Standard Pocket Watch",
+          "icon": "UI_ItemIcon_112093",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 5
+        },
+        {
+          "id": 112093,
+          "name": "Operative's Standard Pocket Watch",
+          "icon": "UI_ItemIcon_112093",
+          "rarity": 3,
+          "count": 18
+        },
+        {
+          "id": 112084,
+          "name": "Mechanical Spur Gear",
+          "icon": "UI_ItemIcon_112084",
+          "rarity": 2,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114051,
+          "name": "Movement of an Ancient Chord",
+          "icon": "UI_ItemIcon_114051",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112094,
+          "name": "Operative's Constancy",
+          "icon": "UI_ItemIcon_112094",
+          "rarity": 4,
+          "count": 14
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114052,
+          "name": "Echo of an Ancient Chord",
+          "icon": "UI_ItemIcon_114052",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 112094,
+          "name": "Operative's Constancy",
+          "icon": "UI_ItemIcon_112094",
+          "rarity": 4,
+          "count": 27
+        },
+        {
+          "id": 112085,
+          "name": "Artificed Dynamic Gear",
+          "icon": "UI_ItemIcon_112085",
+          "rarity": 3,
+          "count": 18
+        }
+      ]
+    }
+  ]
+}

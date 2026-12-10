@@ -1,0 +1,4105 @@
+{
+  "id": 10000064,
+  "name": "Yun Jin",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Polearm",
+  "icon": "UI_AvatarIcon_Yunjin",
+  "splash": "UI_Gacha_AvatarImg_Yunjin",
+  "description": "",
+  "welcome": "As the saying goes, you never truly know someone until you meet them in person, and at long last, I finally have the great honor of meeting you today. My name is Yun Jin, and I am humbled to be the director of the Yun-Han Opera Troupe. We have been performing at Heyu Tea House as of late, and we'd be honored to have you attend a performance sometime.",
+  "welcomeVoice": "1000",
+  "specialDish": {
+    "id": 108120,
+    "name": "Lotus Seed and Bird Egg Soup",
+    "icon": "UI_ItemIcon_108120",
+    "rarity": 2,
+    "description": "A steamed egg dish. The clear, gold colors of the egg custard have been embellished with several lotus roots. Regardless of whether it is breakfast or a post-meal snack, its superior nutritional value can greatly nourish the body.",
+    "effect": "Decreases all party members' sprinting Stamina consumption by 20% for 900s. In Co-Op Mode, this effect only applies to your own character(s)."
+  },
+  "baseStats": {
+    "hp": 893.6,
+    "atk": 16,
+    "def": 61.6,
+    "critRate": 0.05,
+    "critDmg": 0.5,
+    "chargeEff": 1,
+    "elementMastery": 0
+  },
+  "talents": {
+    "normal": {
+      "name": "Normal Attack: Cloud-Grazing Strike",
+      "description": "Normal Attack\\nPerforms up to 5 consecutive spear strikes.\\n\\nCharged Attack\\nConsumes a certain amount of Stamina to lunge forward, dealing damage to opponents along the way.\\n\\nPlunging Attack\\nPlunges from mid-air to strike the ground below, damaging opponents along the path and dealing AoE DMG upon impact.",
+      "icon": "Skill_A_03",
+      "cdTime": 0,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 6431,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.40506,
+            0.40248,
+            0.22962,
+            0.2752,
+            0.23994,
+            0.2881,
+            0.67338,
+            1.2169,
+            25,
+            0.639324,
+            1.278377,
+            1.596762,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.43803,
+            0.43524,
+            0.24831,
+            0.2976,
+            0.25947,
+            0.31155,
+            0.72819,
+            1.31595,
+            25,
+            0.691362,
+            1.382431,
+            1.726731,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104313,
+              "name": "Teachings of Diligence",
+              "icon": "UI_ItemIcon_104313",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112005,
+              "name": "Damaged Mask",
+              "icon": "UI_ItemIcon_112005",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.471,
+            0.468,
+            0.267,
+            0.32,
+            0.279,
+            0.335,
+            0.783,
+            1.415,
+            25,
+            0.7434,
+            1.486485,
+            1.8567,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.5181,
+            0.5148,
+            0.2937,
+            0.352,
+            0.3069,
+            0.3685,
+            0.8613,
+            1.5565,
+            25,
+            0.81774,
+            1.635134,
+            2.04237,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.55107,
+            0.54756,
+            0.31239,
+            0.3744,
+            0.32643,
+            0.39195,
+            0.91611,
+            1.65555,
+            25,
+            0.869778,
+            1.739187,
+            2.172339,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.58875,
+            0.585,
+            0.33375,
+            0.4,
+            0.34875,
+            0.41875,
+            0.97875,
+            1.76875,
+            25,
+            0.92925,
+            1.858106,
+            2.320875,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.64056,
+            0.63648,
+            0.36312,
+            0.4352,
+            0.37944,
+            0.4556,
+            1.06488,
+            1.9244,
+            25,
+            1.011024,
+            2.02162,
+            2.525112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.69237,
+            0.68796,
+            0.39249,
+            0.4704,
+            0.41013,
+            0.49245,
+            1.15101,
+            2.08005,
+            25,
+            1.092798,
+            2.185133,
+            2.729349,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.74418,
+            0.73944,
+            0.42186,
+            0.5056,
+            0.44082,
+            0.5293,
+            1.23714,
+            2.2357,
+            25,
+            1.174572,
+            2.348646,
+            2.933586,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.8007,
+            0.7956,
+            0.4539,
+            0.544,
+            0.4743,
+            0.5695,
+            1.3311,
+            2.4055,
+            25,
+            1.26378,
+            2.527025,
+            3.15639,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.85722,
+            0.85176,
+            0.48594,
+            0.5824,
+            0.50778,
+            0.6097,
+            1.42506,
+            2.600062,
+            25,
+            1.352988,
+            2.705403,
+            3.379194,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.91374,
+            0.90792,
+            0.51798,
+            0.6208,
+            0.54126,
+            0.6499,
+            1.51902,
+            2.828868,
+            25,
+            1.442196,
+            2.883781,
+            3.601998,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.97026,
+            0.96408,
+            0.55002,
+            0.6592,
+            0.57474,
+            0.6901,
+            1.61298,
+            3.057673,
+            25,
+            1.531404,
+            3.062159,
+            3.824802,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.02678,
+            1.02024,
+            0.58206,
+            0.6976,
+            0.60822,
+            0.7303,
+            1.70694,
+            3.286479,
+            25,
+            1.620612,
+            3.240537,
+            4.047606,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "1-Hit DMG|{param1:F1P}",
+            "2-Hit DMG|{param2:F1P}",
+            "3-Hit DMG|{param3:F1P}+{param4:F1P}",
+            "4-Hit DMG|{param5:F1P}+{param6:F1P}",
+            "5-Hit DMG|{param7:F1P}",
+            "Charged Attack|{param8:F1P}",
+            "Charged Attack Stamina Cost|{param9:F1}",
+            "Plunge DMG|{param10:F1P}",
+            "Low/High Plunge DMG|{param11:P}/{param12:P}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            1.0833,
+            1.0764,
+            0.6141,
+            0.736,
+            0.6417,
+            0.7705,
+            1.8009,
+            3.536085,
+            25,
+            1.70982,
+            3.418915,
+            4.27041,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "skill": {
+      "name": "Opening Flourish",
+      "description": "#Ms. Yun may just be acting out fights on stage, but her skills with the spear are real enough to defend against her foes.\\n\\n{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press}\\nFlourishes her polearm in a cloud-grasping stance, dealing Geo DMG.\\n\\nHold\\nTakes up the Opening Flourish stance and charges up, forming a shield. DMG Absorption is based on Yun Jin's Max HP and has 150% effectiveness against all Elemental DMG and Physical DMG. The shield lasts until she finishes unleashing her Elemental Skill.\\nWhen the skill is released, when its duration ends, or when the shield breaks, Yun Jin will unleash the charged energy as an attack, dealing Geo DMG.\\nBased on the time spent charging, it will either unleash an attack at Charge Level 1 or Level 2.\\n\\nOne glorious moment on-stage, a decade of preparation behind it.",
+      "icon": "Skill_S_Yunjin_01",
+      "cdTime": 9,
+      "costElemVal": 0,
+      "costStamina": 0,
+      "proudSkillGroupId": 6432,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.12,
+            1155.4323,
+            1.4912,
+            2.6096,
+            3.728,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.129,
+            1270.9916,
+            1.60304,
+            2.80532,
+            4.0076,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104313,
+              "name": "Teachings of Diligence",
+              "icon": "UI_ItemIcon_104313",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112005,
+              "name": "Damaged Mask",
+              "icon": "UI_ItemIcon_112005",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.138,
+            1396.1808,
+            1.71488,
+            3.00104,
+            4.2872,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.15,
+            1531,
+            1.864,
+            3.262,
+            4.66,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.159,
+            1675.4491,
+            1.97584,
+            3.45772,
+            4.9396,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.168,
+            1829.5282,
+            2.08768,
+            3.65344,
+            5.2192,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.18,
+            1993.2372,
+            2.2368,
+            3.9144,
+            5.592,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.192,
+            2166.5762,
+            2.38592,
+            4.17536,
+            5.9648,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.204,
+            2349.545,
+            2.53504,
+            4.43632,
+            6.3376,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.216,
+            2542.1438,
+            2.68416,
+            4.69728,
+            6.7104,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.228,
+            2744.3726,
+            2.83328,
+            4.95824,
+            7.0832,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.24,
+            2956.2312,
+            2.9824,
+            5.2192,
+            7.456,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.255,
+            3177.72,
+            3.1688,
+            5.5454,
+            7.922,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.27,
+            3408.8384,
+            3.3552,
+            5.8716,
+            8.388,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "#{LAYOUT_MOBILE#Tap}{LAYOUT_PC#Press}{LAYOUT_PS#Press} DMG|{param3:F1P} DEF",
+            "Charge Level 1 DMG|{param4:F1P} DEF",
+            "Charge Level 2 DMG|{param5:F1P} DEF",
+            "Shield DMG Absorption|{param1:P} Max HP+{param2:I}",
+            "CD|{param6:F1}s",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            0.285,
+            3649.587,
+            3.5416,
+            6.1978,
+            8.854,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    },
+    "burst": {
+      "name": "Cliffbreaker's Banner",
+      "description": "Deals AoE Geo DMG and grants all nearby party members a Flying Cloud Flag Formation.\\n\\nFlying Cloud Flag Formation\\nWhen Normal Attack DMG is dealt to opponents, Bonus DMG will be dealt based on Yun Jin's current DEF.\\n\\nThe effects of this skill will be cleared after a set duration or after being triggered a specific number of times.\\nWhen one Normal Attack hits multiple opponents, the effect is triggered multiple times according to the number of opponents hit. The number of times that the effect is triggered is counted independently for each member of the party with Flying Cloud Flag Formation.\\n\\nAs the drums resound, as swords and halberds weave and clash, the doyenne is transformed into a mighty general.\\nAs the instruments on stage strum in unison, lo, see how she vanquishes these demons!",
+      "icon": "Skill_E_Yunjin_01",
+      "cdTime": 15,
+      "costElemVal": 60,
+      "costStamina": 0,
+      "proudSkillGroupId": 6439,
+      "levels": [
+        {
+          "level": 1,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.44,
+            0.3216,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 2,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.623,
+            0.34572,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 12500,
+          "costItems": [
+            {
+              "id": 104313,
+              "name": "Teachings of Diligence",
+              "icon": "UI_ItemIcon_104313",
+              "rarity": 2,
+              "count": 3
+            },
+            {
+              "id": 112005,
+              "name": "Damaged Mask",
+              "icon": "UI_ItemIcon_112005",
+              "rarity": 1,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            2.806,
+            0.36984,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 17500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 2
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 3
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.05,
+            0.402,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 25000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.233,
+            0.42612,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 30000,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.416,
+            0.45024,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 37500,
+          "costItems": [
+            {
+              "id": 104314,
+              "name": "Guide to Diligence",
+              "icon": "UI_ItemIcon_104314",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 112006,
+              "name": "Stained Mask",
+              "icon": "UI_ItemIcon_112006",
+              "rarity": 2,
+              "count": 9
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.66,
+            0.4824,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 120000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 4
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 4
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            3.904,
+            0.51456,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 260000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 6
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 6
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.148,
+            0.54672,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 450000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 12
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 9
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.392,
+            0.57888,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 700000,
+          "costItems": [
+            {
+              "id": 104315,
+              "name": "Philosophies of Diligence",
+              "icon": "UI_ItemIcon_104315",
+              "rarity": 4,
+              "count": 16
+            },
+            {
+              "id": 112007,
+              "name": "Ominous Mask",
+              "icon": "UI_ItemIcon_112007",
+              "rarity": 3,
+              "count": 12
+            },
+            {
+              "id": 113027,
+              "name": "Ashen Heart",
+              "icon": "UI_ItemIcon_113027",
+              "rarity": 5,
+              "count": 2
+            },
+            {
+              "id": 104319,
+              "name": "Crown of Insight",
+              "icon": "UI_ItemIcon_104319",
+              "rarity": 5,
+              "count": 1
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.636,
+            0.61104,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 12,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            4.88,
+            0.6432,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 13,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.185,
+            0.6834,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 14,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.49,
+            0.7236,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        },
+        {
+          "level": 15,
+          "params": [
+            "Skill DMG|{param1:P}",
+            "DMG Increase|{param2:P} DEF",
+            "Duration|{param3:F1}s",
+            "Trigger Quota|{param6:I}",
+            "CD|{param4:F1}s",
+            "Energy Cost|{param5:I}",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "values": [
+            5.795,
+            0.7638,
+            12,
+            15,
+            60,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coinCost": 0,
+          "costItems": []
+        }
+      ],
+      "maxMaterials": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "materials": {
+    "ascension": [
+      {
+        "id": 104171,
+        "name": "Prithiva Topaz Sliver",
+        "icon": "UI_ItemIcon_104171",
+        "rarity": 2,
+        "count": 1
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 3
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 3
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 3
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 2
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 10
+      },
+      {
+        "id": 112005,
+        "name": "Damaged Mask",
+        "icon": "UI_ItemIcon_112005",
+        "rarity": 1,
+        "count": 15
+      },
+      {
+        "id": 104172,
+        "name": "Prithiva Topaz Fragment",
+        "icon": "UI_ItemIcon_104172",
+        "rarity": 3,
+        "count": 6
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 4
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 20
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 12
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 3
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 8
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 30
+      },
+      {
+        "id": 112006,
+        "name": "Stained Mask",
+        "icon": "UI_ItemIcon_112006",
+        "rarity": 2,
+        "count": 18
+      },
+      {
+        "id": 104173,
+        "name": "Prithiva Topaz Chunk",
+        "icon": "UI_ItemIcon_104173",
+        "rarity": 4,
+        "count": 6
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 12
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 45
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 12
+      },
+      {
+        "id": 104174,
+        "name": "Prithiva Topaz Gemstone",
+        "icon": "UI_ItemIcon_104174",
+        "rarity": 5,
+        "count": 6
+      },
+      {
+        "id": 113030,
+        "name": "Riftborn Regalia",
+        "icon": "UI_ItemIcon_113030",
+        "rarity": 4,
+        "count": 20
+      },
+      {
+        "id": 100030,
+        "name": "Glaze Lily",
+        "icon": "UI_ItemIcon_100030",
+        "rarity": 0,
+        "count": 60
+      },
+      {
+        "id": 112007,
+        "name": "Ominous Mask",
+        "icon": "UI_ItemIcon_112007",
+        "rarity": 3,
+        "count": 24
+      }
+    ],
+    "talents": {
+      "normal": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "skill": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ],
+      "burst": [
+        {
+          "id": 104313,
+          "name": "Teachings of Diligence",
+          "icon": "UI_ItemIcon_104313",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 4
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 6
+        },
+        {
+          "id": 104314,
+          "name": "Guide to Diligence",
+          "icon": "UI_ItemIcon_104314",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 9
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 1
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 9
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104315,
+          "name": "Philosophies of Diligence",
+          "icon": "UI_ItemIcon_104315",
+          "rarity": 4,
+          "count": 16
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 113027,
+          "name": "Ashen Heart",
+          "icon": "UI_ItemIcon_113027",
+          "rarity": 5,
+          "count": 2
+        },
+        {
+          "id": 104319,
+          "name": "Crown of Insight",
+          "icon": "UI_ItemIcon_104319",
+          "rarity": 5,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "passives": [
+    {
+      "name": "True to Oneself",
+      "description": "Using Opening Flourish at the precise moment when Yun Jin is attacked will unleash its Level 2 Charged (Hold) form.",
+      "icon": "UI_Talent_S_Yunjin_05",
+      "unlockPromote": 1
+    },
+    {
+      "name": "Breaking Conventions",
+      "description": "The Normal Attack DMG Bonus granted by Flying Cloud Flag Formation is further increased by 2.5%/5%/7.5%/11.5% of Yun Jin's DEF when the party contains characters of 1/2/3/4 Elemental Types, respectively.",
+      "icon": "UI_Talent_S_Yunjin_06",
+      "unlockPromote": 4
+    },
+    {
+      "name": "Light Nourishment",
+      "description": "When Perfect Cooking is achieved on Food with Adventure-related effects, there is a 12% chance to obtain double the product.",
+      "icon": "UI_Talent_S_Yunjin_07",
+      "unlockPromote": 0
+    }
+  ],
+  "constellations": [
+    {
+      "name": "Thespian Gallop",
+      "description": "Opening Flourish's CD is decreased by 18%.",
+      "icon": "UI_Talent_S_Yunjin_01"
+    },
+    {
+      "name": "Myriad Mise-En-Scène",
+      "description": "After Cliffbreaker's Banner is unleashed, all nearby party members' Normal Attack DMG is increased by 15% for 12s.",
+      "icon": "UI_Talent_S_Yunjin_02"
+    },
+    {
+      "name": "Seafaring General",
+      "description": "Increases the Level of Cliffbreaker's Banner by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Yunjin_01"
+    },
+    {
+      "name": "Flower and a Fighter",
+      "description": "When Yun Jin triggers the Crystallize Reaction, her DEF is increased by 20% for 12s.",
+      "icon": "UI_Talent_S_Yunjin_03"
+    },
+    {
+      "name": "Famed Throughout the Land",
+      "description": "Increases the Level of Opening Flourish by 3.\\nMaximum upgrade level is 15.",
+      "icon": "UI_Talent_U_Yunjin_02"
+    },
+    {
+      "name": "Decorous Harmony",
+      "description": "Characters under the effects of the Flying Cloud Flag Formation have their Normal ATK SPD increased by 12%.",
+      "icon": "UI_Talent_S_Yunjin_04"
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "bonus": [],
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 667.532
+        },
+        {
+          "name": "DEF",
+          "value": 45.999
+        },
+        {
+          "name": "ATK",
+          "value": 11.973
+        }
+      ],
+      "materials": [
+        {
+          "id": 104171,
+          "name": "Prithiva Topaz Sliver",
+          "icon": "UI_ItemIcon_104171",
+          "rarity": 2,
+          "count": 1
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 3
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1141.83
+        },
+        {
+          "name": "DEF",
+          "value": 78.683
+        },
+        {
+          "name": "ATK",
+          "value": 20.481
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.067
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 10
+        },
+        {
+          "id": 112005,
+          "name": "Damaged Mask",
+          "icon": "UI_ItemIcon_112005",
+          "rarity": 1,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 1774.228
+        },
+        {
+          "name": "DEF",
+          "value": 122.261
+        },
+        {
+          "name": "ATK",
+          "value": 31.824
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.133
+        }
+      ],
+      "materials": [
+        {
+          "id": 104172,
+          "name": "Prithiva Topaz Fragment",
+          "icon": "UI_ItemIcon_104172",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 20
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2248.527
+        },
+        {
+          "name": "DEF",
+          "value": 154.944
+        },
+        {
+          "name": "ATK",
+          "value": 40.332
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.133
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 8
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 30
+        },
+        {
+          "id": 112006,
+          "name": "Stained Mask",
+          "icon": "UI_ItemIcon_112006",
+          "rarity": 2,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 2722.826
+        },
+        {
+          "name": "DEF",
+          "value": 187.628
+        },
+        {
+          "name": "ATK",
+          "value": 48.839
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.2
+        }
+      ],
+      "materials": [
+        {
+          "id": 104173,
+          "name": "Prithiva Topaz Chunk",
+          "icon": "UI_ItemIcon_104173",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 45
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "bonus": [
+        {
+          "name": "HP",
+          "value": 3197.125
+        },
+        {
+          "name": "DEF",
+          "value": 220.311
+        },
+        {
+          "name": "ATK",
+          "value": 57.346
+        },
+        {
+          "name": "Energy Recharge",
+          "value": 0.267
+        }
+      ],
+      "materials": [
+        {
+          "id": 104174,
+          "name": "Prithiva Topaz Gemstone",
+          "icon": "UI_ItemIcon_104174",
+          "rarity": 5,
+          "count": 6
+        },
+        {
+          "id": 113030,
+          "name": "Riftborn Regalia",
+          "icon": "UI_ItemIcon_113030",
+          "rarity": 4,
+          "count": 20
+        },
+        {
+          "id": 100030,
+          "name": "Glaze Lily",
+          "icon": "UI_ItemIcon_100030",
+          "rarity": 0,
+          "count": 60
+        },
+        {
+          "id": 112007,
+          "name": "Ominous Mask",
+          "icon": "UI_ItemIcon_112007",
+          "rarity": 3,
+          "count": 24
+        }
+      ]
+    }
+  ]
+}

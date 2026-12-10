@@ -1,0 +1,263 @@
+{
+  "id": 13303,
+  "name": "Black Tassel",
+  "rarity": 3,
+  "weaponType": "Polearm",
+  "icon": "UI_EquipIcon_Pole_Noire",
+  "description": "An exceptionally powerful polearm that also offers a simple but elegant solution to the issue of the easily stained white tassel.",
+  "baseAtk": {
+    "level1": 37.608,
+    "level90": 237.679
+  },
+  "subStat": {
+    "name": "HP",
+    "level1": 0.102,
+    "level90": 0.469
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Bane of the Soft",
+      "description": "Increases DMG against slimes by 40%.",
+      "values": [
+        0.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Bane of the Soft",
+      "description": "Increases DMG against slimes by 50%.",
+      "values": [
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Bane of the Soft",
+      "description": "Increases DMG against slimes by 60%.",
+      "values": [
+        0.6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Bane of the Soft",
+      "description": "Increases DMG against slimes by 70%.",
+      "values": [
+        0.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Bane of the Soft",
+      "description": "Increases DMG against slimes by 80%.",
+      "values": [
+        0.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114021,
+          "name": "Grain of Aerosiderite",
+          "icon": "UI_ItemIcon_114021",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 2
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 2
+        },
+        {
+          "id": 112041,
+          "name": "Fragile Bone Shard",
+          "icon": "UI_ItemIcon_112041",
+          "rarity": 2,
+          "count": 8
+        },
+        {
+          "id": 112011,
+          "name": "Firm Arrowhead",
+          "icon": "UI_ItemIcon_112011",
+          "rarity": 1,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114022,
+          "name": "Piece of Aerosiderite",
+          "icon": "UI_ItemIcon_114022",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 4
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 2
+        },
+        {
+          "id": 112042,
+          "name": "Sturdy Bone Shard",
+          "icon": "UI_ItemIcon_112042",
+          "rarity": 3,
+          "count": 8
+        },
+        {
+          "id": 112012,
+          "name": "Sharp Arrowhead",
+          "icon": "UI_ItemIcon_112012",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114023,
+          "name": "Bit of Aerosiderite",
+          "icon": "UI_ItemIcon_114023",
+          "rarity": 4,
+          "count": 4
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114024,
+          "name": "Chunk of Aerosiderite",
+          "icon": "UI_ItemIcon_114024",
+          "rarity": 5,
+          "count": 3
+        },
+        {
+          "id": 112043,
+          "name": "Fossilized Bone Shard",
+          "icon": "UI_ItemIcon_112043",
+          "rarity": 4,
+          "count": 12
+        },
+        {
+          "id": 112013,
+          "name": "Weathered Arrowhead",
+          "icon": "UI_ItemIcon_112013",
+          "rarity": 3,
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

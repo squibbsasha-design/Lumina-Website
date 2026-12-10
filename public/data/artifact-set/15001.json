@@ -1,0 +1,48 @@
+{
+  "id": 15001,
+  "name": "Gladiator's Finale",
+  "rarity": 5,
+  "icon": "UI_RelicIcon_15001_4",
+  "pieces": [
+    {
+      "type": "Goblet",
+      "name": "Gladiator's Intoxication",
+      "icon": "UI_RelicIcon_15001_1",
+      "rarity": 5
+    },
+    {
+      "type": "Plume",
+      "name": "Gladiator's Destiny",
+      "icon": "UI_RelicIcon_15001_2",
+      "rarity": 5
+    },
+    {
+      "type": "Circlet",
+      "name": "Gladiator's Triumphus",
+      "icon": "UI_RelicIcon_15001_3",
+      "rarity": 5
+    },
+    {
+      "type": "Flower",
+      "name": "Gladiator's Nostalgia",
+      "icon": "UI_RelicIcon_15001_4",
+      "rarity": 5
+    },
+    {
+      "type": "Sands",
+      "name": "Gladiator's Longing",
+      "icon": "UI_RelicIcon_15001_5",
+      "rarity": 5
+    }
+  ],
+  "bonuses": [
+    {
+      "pieces": 2,
+      "description": "ATK +18%."
+    },
+    {
+      "pieces": 4,
+      "description": "If the wielder of this artifact set uses a Sword, Claymore or Polearm, increases their Normal Attack DMG by 35%."
+    }
+  ]
+}

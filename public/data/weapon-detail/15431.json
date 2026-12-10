@@ -1,0 +1,263 @@
+{
+  "id": 15431,
+  "name": "Chain Breaker",
+  "rarity": 4,
+  "weaponType": "Bow",
+  "icon": "UI_EquipIcon_Bow_Isikhulu",
+  "description": "A jade-adorned longbow. The gentle winds always seem to swirl gently about its string. Legends claim that this weapon was made in a far more ancient era by a dragon artisan.",
+  "baseAtk": {
+    "level1": 43.735,
+    "level90": 409.184
+  },
+  "subStat": {
+    "name": "ATK",
+    "level1": 0.06,
+    "level90": 0.276
+  },
+  "refinement": [
+    {
+      "level": 1,
+      "name": "Flower-Feather Song",
+      "description": "For every party member from Natlan or who has a different Elemental Type from the equipping character, the equipping character gains 4.8% increased ATK. When there are no less than 3 of the aforementioned characters, the equipping character gains 24 Elemental Mastery.",
+      "values": [
+        0.048,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Flower-Feather Song",
+      "description": "For every party member from Natlan or who has a different Elemental Type from the equipping character, the equipping character gains 6% increased ATK. When there are no less than 3 of the aforementioned characters, the equipping character gains 30 Elemental Mastery.",
+      "values": [
+        0.06,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Flower-Feather Song",
+      "description": "For every party member from Natlan or who has a different Elemental Type from the equipping character, the equipping character gains 7.2% increased ATK. When there are no less than 3 of the aforementioned characters, the equipping character gains 36 Elemental Mastery.",
+      "values": [
+        0.072,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Flower-Feather Song",
+      "description": "For every party member from Natlan or who has a different Elemental Type from the equipping character, the equipping character gains 8.4% increased ATK. When there are no less than 3 of the aforementioned characters, the equipping character gains 42 Elemental Mastery.",
+      "values": [
+        0.084,
+        42,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Flower-Feather Song",
+      "description": "For every party member from Natlan or who has a different Elemental Type from the equipping character, the equipping character gains 9.6% increased ATK. When there are no less than 3 of the aforementioned characters, the equipping character gains 48 Elemental Mastery.",
+      "values": [
+        0.096,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "ascension": [
+    {
+      "level": 0,
+      "unlockMaxLevel": 20,
+      "materials": []
+    },
+    {
+      "level": 1,
+      "unlockMaxLevel": 40,
+      "materials": [
+        {
+          "id": 114069,
+          "name": "Night-Wind's Mystic Consideration",
+          "icon": "UI_ItemIcon_114069",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 3
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "unlockMaxLevel": 50,
+      "materials": [
+        {
+          "id": 114070,
+          "name": "Night-Wind's Mystic Premonition",
+          "icon": "UI_ItemIcon_114070",
+          "rarity": 3,
+          "count": 3
+        },
+        {
+          "id": 112095,
+          "name": "Feathery Fin",
+          "icon": "UI_ItemIcon_112095",
+          "rarity": 2,
+          "count": 12
+        },
+        {
+          "id": 112101,
+          "name": "Juvenile Fang",
+          "icon": "UI_ItemIcon_112101",
+          "rarity": 1,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "unlockMaxLevel": 60,
+      "materials": [
+        {
+          "id": 114070,
+          "name": "Night-Wind's Mystic Premonition",
+          "icon": "UI_ItemIcon_114070",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 6
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "unlockMaxLevel": 70,
+      "materials": [
+        {
+          "id": 114071,
+          "name": "Night-Wind's Mystic Augury",
+          "icon": "UI_ItemIcon_114071",
+          "rarity": 4,
+          "count": 3
+        },
+        {
+          "id": 112096,
+          "name": "Lunar Fin",
+          "icon": "UI_ItemIcon_112096",
+          "rarity": 3,
+          "count": 12
+        },
+        {
+          "id": 112102,
+          "name": "Seasoned Fang",
+          "icon": "UI_ItemIcon_112102",
+          "rarity": 2,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "unlockMaxLevel": 80,
+      "materials": [
+        {
+          "id": 114071,
+          "name": "Night-Wind's Mystic Augury",
+          "icon": "UI_ItemIcon_114071",
+          "rarity": 4,
+          "count": 6
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 9
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "unlockMaxLevel": 90,
+      "materials": [
+        {
+          "id": 114072,
+          "name": "Night-Wind's Mystic Revelation",
+          "icon": "UI_ItemIcon_114072",
+          "rarity": 5,
+          "count": 4
+        },
+        {
+          "id": 112097,
+          "name": "Chasmlight Fin",
+          "icon": "UI_ItemIcon_112097",
+          "rarity": 4,
+          "count": 18
+        },
+        {
+          "id": 112103,
+          "name": "Tyrant's Fang",
+          "icon": "UI_ItemIcon_112103",
+          "rarity": 3,
+          "count": 12
+        }
+      ]
+    }
+  ]
+}
